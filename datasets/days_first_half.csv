@@ -1,0 +1,673 @@
+statement,label,task,group,circle_variable,template_id,engels_template,start_idx,start,duration,target_idx,answer
+Let's do some days of the week math. Two days from Monday is,1,first_half,2,target,0,True,0,Monday,2,2,Wednesday
+Let's do some days of the week math. Three days from Monday is,1,first_half,3,target,0,True,0,Monday,3,3,Thursday
+Let's do some days of the week math. Four days from Monday is,0,first_half,4,target,0,True,0,Monday,4,4,Friday
+Let's do some days of the week math. Five days from Monday is,0,first_half,5,target,0,True,0,Monday,5,5,Saturday
+Let's do some days of the week math. Six days from Monday is,0,first_half,6,target,0,True,0,Monday,6,6,Sunday
+Let's do some days of the week math. Seven days from Monday is,1,first_half,0,target,0,True,0,Monday,7,0,Monday
+Let's do some days of the week math. Eight days from Monday is,1,first_half,1,target,0,True,0,Monday,8,1,Tuesday
+Let's do some days of the week math. Nine days from Monday is,1,first_half,2,target,0,True,0,Monday,9,2,Wednesday
+Let's do some days of the week math. Ten days from Monday is,1,first_half,3,target,0,True,0,Monday,10,3,Thursday
+Let's do some days of the week math. Eleven days from Monday is,0,first_half,4,target,0,True,0,Monday,11,4,Friday
+Let's do some days of the week math. Twelve days from Monday is,0,first_half,5,target,0,True,0,Monday,12,5,Saturday
+Let's do some days of the week math. Thirteen days from Monday is,0,first_half,6,target,0,True,0,Monday,13,6,Sunday
+Let's do some days of the week math. Fourteen days from Monday is,1,first_half,0,target,0,True,0,Monday,14,0,Monday
+Let's do some days of the week math. Two days from Tuesday is,1,first_half,3,target,0,True,1,Tuesday,2,3,Thursday
+Let's do some days of the week math. Three days from Tuesday is,0,first_half,4,target,0,True,1,Tuesday,3,4,Friday
+Let's do some days of the week math. Four days from Tuesday is,0,first_half,5,target,0,True,1,Tuesday,4,5,Saturday
+Let's do some days of the week math. Five days from Tuesday is,0,first_half,6,target,0,True,1,Tuesday,5,6,Sunday
+Let's do some days of the week math. Six days from Tuesday is,1,first_half,0,target,0,True,1,Tuesday,6,0,Monday
+Let's do some days of the week math. Nine days from Tuesday is,1,first_half,3,target,0,True,1,Tuesday,9,3,Thursday
+Let's do some days of the week math. Ten days from Tuesday is,0,first_half,4,target,0,True,1,Tuesday,10,4,Friday
+Let's do some days of the week math. Eleven days from Tuesday is,0,first_half,5,target,0,True,1,Tuesday,11,5,Saturday
+Let's do some days of the week math. Twelve days from Tuesday is,0,first_half,6,target,0,True,1,Tuesday,12,6,Sunday
+Let's do some days of the week math. Thirteen days from Tuesday is,1,first_half,0,target,0,True,1,Tuesday,13,0,Monday
+Let's do some days of the week math. Fourteen days from Tuesday is,1,first_half,1,target,0,True,1,Tuesday,14,1,Tuesday
+Let's do some days of the week math. One day from Wednesday is,1,first_half,3,target,0,True,2,Wednesday,1,3,Thursday
+Let's do some days of the week math. Two days from Wednesday is,0,first_half,4,target,0,True,2,Wednesday,2,4,Friday
+Let's do some days of the week math. Three days from Wednesday is,0,first_half,5,target,0,True,2,Wednesday,3,5,Saturday
+Let's do some days of the week math. Four days from Wednesday is,0,first_half,6,target,0,True,2,Wednesday,4,6,Sunday
+Let's do some days of the week math. Five days from Wednesday is,1,first_half,0,target,0,True,2,Wednesday,5,0,Monday
+Let's do some days of the week math. Six days from Wednesday is,1,first_half,1,target,0,True,2,Wednesday,6,1,Tuesday
+Let's do some days of the week math. Seven days from Wednesday is,1,first_half,2,target,0,True,2,Wednesday,7,2,Wednesday
+Let's do some days of the week math. Eight days from Wednesday is,1,first_half,3,target,0,True,2,Wednesday,8,3,Thursday
+Let's do some days of the week math. Nine days from Wednesday is,0,first_half,4,target,0,True,2,Wednesday,9,4,Friday
+Let's do some days of the week math. Ten days from Wednesday is,0,first_half,5,target,0,True,2,Wednesday,10,5,Saturday
+Let's do some days of the week math. Eleven days from Wednesday is,0,first_half,6,target,0,True,2,Wednesday,11,6,Sunday
+Let's do some days of the week math. Twelve days from Wednesday is,1,first_half,0,target,0,True,2,Wednesday,12,0,Monday
+Let's do some days of the week math. Thirteen days from Wednesday is,1,first_half,1,target,0,True,2,Wednesday,13,1,Tuesday
+Let's do some days of the week math. Fourteen days from Wednesday is,1,first_half,2,target,0,True,2,Wednesday,14,2,Wednesday
+Let's do some days of the week math. One day from Thursday is,0,first_half,4,target,0,True,3,Thursday,1,4,Friday
+Let's do some days of the week math. Two days from Thursday is,0,first_half,5,target,0,True,3,Thursday,2,5,Saturday
+Let's do some days of the week math. Three days from Thursday is,0,first_half,6,target,0,True,3,Thursday,3,6,Sunday
+Let's do some days of the week math. Four days from Thursday is,1,first_half,0,target,0,True,3,Thursday,4,0,Monday
+Let's do some days of the week math. Five days from Thursday is,1,first_half,1,target,0,True,3,Thursday,5,1,Tuesday
+Let's do some days of the week math. Six days from Thursday is,1,first_half,2,target,0,True,3,Thursday,6,2,Wednesday
+Let's do some days of the week math. Seven days from Thursday is,1,first_half,3,target,0,True,3,Thursday,7,3,Thursday
+Let's do some days of the week math. Eight days from Thursday is,0,first_half,4,target,0,True,3,Thursday,8,4,Friday
+Let's do some days of the week math. Nine days from Thursday is,0,first_half,5,target,0,True,3,Thursday,9,5,Saturday
+Let's do some days of the week math. Ten days from Thursday is,0,first_half,6,target,0,True,3,Thursday,10,6,Sunday
+Let's do some days of the week math. Eleven days from Thursday is,1,first_half,0,target,0,True,3,Thursday,11,0,Monday
+Let's do some days of the week math. Twelve days from Thursday is,1,first_half,1,target,0,True,3,Thursday,12,1,Tuesday
+Let's do some days of the week math. Thirteen days from Thursday is,1,first_half,2,target,0,True,3,Thursday,13,2,Wednesday
+Let's do some days of the week math. One day from Friday is,0,first_half,5,target,0,True,4,Friday,1,5,Saturday
+Let's do some days of the week math. Two days from Friday is,0,first_half,6,target,0,True,4,Friday,2,6,Sunday
+Let's do some days of the week math. Three days from Friday is,1,first_half,0,target,0,True,4,Friday,3,0,Monday
+Let's do some days of the week math. Four days from Friday is,1,first_half,1,target,0,True,4,Friday,4,1,Tuesday
+Let's do some days of the week math. Five days from Friday is,1,first_half,2,target,0,True,4,Friday,5,2,Wednesday
+Let's do some days of the week math. Six days from Friday is,1,first_half,3,target,0,True,4,Friday,6,3,Thursday
+Let's do some days of the week math. Seven days from Friday is,0,first_half,4,target,0,True,4,Friday,7,4,Friday
+Let's do some days of the week math. Eight days from Friday is,0,first_half,5,target,0,True,4,Friday,8,5,Saturday
+Let's do some days of the week math. Nine days from Friday is,0,first_half,6,target,0,True,4,Friday,9,6,Sunday
+Let's do some days of the week math. Eleven days from Friday is,1,first_half,1,target,0,True,4,Friday,11,1,Tuesday
+Let's do some days of the week math. Thirteen days from Friday is,1,first_half,3,target,0,True,4,Friday,13,3,Thursday
+Let's do some days of the week math. Fourteen days from Friday is,0,first_half,4,target,0,True,4,Friday,14,4,Friday
+Let's do some days of the week math. One day from Saturday is,0,first_half,6,target,0,True,5,Saturday,1,6,Sunday
+Let's do some days of the week math. Two days from Saturday is,1,first_half,0,target,0,True,5,Saturday,2,0,Monday
+Let's do some days of the week math. Four days from Saturday is,1,first_half,2,target,0,True,5,Saturday,4,2,Wednesday
+Let's do some days of the week math. Five days from Saturday is,1,first_half,3,target,0,True,5,Saturday,5,3,Thursday
+Let's do some days of the week math. Six days from Saturday is,0,first_half,4,target,0,True,5,Saturday,6,4,Friday
+Let's do some days of the week math. Seven days from Saturday is,0,first_half,5,target,0,True,5,Saturday,7,5,Saturday
+Let's do some days of the week math. Eight days from Saturday is,0,first_half,6,target,0,True,5,Saturday,8,6,Sunday
+Let's do some days of the week math. Nine days from Saturday is,1,first_half,0,target,0,True,5,Saturday,9,0,Monday
+Let's do some days of the week math. Ten days from Saturday is,1,first_half,1,target,0,True,5,Saturday,10,1,Tuesday
+Let's do some days of the week math. Eleven days from Saturday is,1,first_half,2,target,0,True,5,Saturday,11,2,Wednesday
+Let's do some days of the week math. Twelve days from Saturday is,1,first_half,3,target,0,True,5,Saturday,12,3,Thursday
+Let's do some days of the week math. Thirteen days from Saturday is,0,first_half,4,target,0,True,5,Saturday,13,4,Friday
+Let's do some days of the week math. Fourteen days from Saturday is,0,first_half,5,target,0,True,5,Saturday,14,5,Saturday
+Let's do some days of the week math. Two days from Sunday is,1,first_half,1,target,0,True,6,Sunday,2,1,Tuesday
+Let's do some days of the week math. Three days from Sunday is,1,first_half,2,target,0,True,6,Sunday,3,2,Wednesday
+Let's do some days of the week math. Four days from Sunday is,1,first_half,3,target,0,True,6,Sunday,4,3,Thursday
+Let's do some days of the week math. Five days from Sunday is,0,first_half,4,target,0,True,6,Sunday,5,4,Friday
+Let's do some days of the week math. Six days from Sunday is,0,first_half,5,target,0,True,6,Sunday,6,5,Saturday
+Let's do some days of the week math. Seven days from Sunday is,0,first_half,6,target,0,True,6,Sunday,7,6,Sunday
+Let's do some days of the week math. Eight days from Sunday is,1,first_half,0,target,0,True,6,Sunday,8,0,Monday
+Let's do some days of the week math. Nine days from Sunday is,1,first_half,1,target,0,True,6,Sunday,9,1,Tuesday
+Let's do some days of the week math. Ten days from Sunday is,1,first_half,2,target,0,True,6,Sunday,10,2,Wednesday
+Let's do some days of the week math. Twelve days from Sunday is,0,first_half,4,target,0,True,6,Sunday,12,4,Friday
+Let's do some days of the week math. Thirteen days from Sunday is,0,first_half,5,target,0,True,6,Sunday,13,5,Saturday
+Let's do some days of the week math. Fourteen days from Sunday is,0,first_half,6,target,0,True,6,Sunday,14,6,Sunday
+Let's do some days of the week math. Two days after Monday is,1,first_half,2,target,1,False,0,Monday,2,2,Wednesday
+Let's do some days of the week math. Four days after Monday is,0,first_half,4,target,1,False,0,Monday,4,4,Friday
+Let's do some days of the week math. Five days after Monday is,0,first_half,5,target,1,False,0,Monday,5,5,Saturday
+Let's do some days of the week math. Six days after Monday is,0,first_half,6,target,1,False,0,Monday,6,6,Sunday
+Let's do some days of the week math. Seven days after Monday is,1,first_half,0,target,1,False,0,Monday,7,0,Monday
+Let's do some days of the week math. Eight days after Monday is,1,first_half,1,target,1,False,0,Monday,8,1,Tuesday
+Let's do some days of the week math. Nine days after Monday is,1,first_half,2,target,1,False,0,Monday,9,2,Wednesday
+Let's do some days of the week math. Ten days after Monday is,1,first_half,3,target,1,False,0,Monday,10,3,Thursday
+Let's do some days of the week math. Eleven days after Monday is,0,first_half,4,target,1,False,0,Monday,11,4,Friday
+Let's do some days of the week math. Twelve days after Monday is,0,first_half,5,target,1,False,0,Monday,12,5,Saturday
+Let's do some days of the week math. Thirteen days after Monday is,0,first_half,6,target,1,False,0,Monday,13,6,Sunday
+Let's do some days of the week math. Fourteen days after Monday is,1,first_half,0,target,1,False,0,Monday,14,0,Monday
+Let's do some days of the week math. One day after Tuesday is,1,first_half,2,target,1,False,1,Tuesday,1,2,Wednesday
+Let's do some days of the week math. Two days after Tuesday is,1,first_half,3,target,1,False,1,Tuesday,2,3,Thursday
+Let's do some days of the week math. Three days after Tuesday is,0,first_half,4,target,1,False,1,Tuesday,3,4,Friday
+Let's do some days of the week math. Four days after Tuesday is,0,first_half,5,target,1,False,1,Tuesday,4,5,Saturday
+Let's do some days of the week math. Five days after Tuesday is,0,first_half,6,target,1,False,1,Tuesday,5,6,Sunday
+Let's do some days of the week math. Six days after Tuesday is,1,first_half,0,target,1,False,1,Tuesday,6,0,Monday
+Let's do some days of the week math. Seven days after Tuesday is,1,first_half,1,target,1,False,1,Tuesday,7,1,Tuesday
+Let's do some days of the week math. Eight days after Tuesday is,1,first_half,2,target,1,False,1,Tuesday,8,2,Wednesday
+Let's do some days of the week math. Nine days after Tuesday is,1,first_half,3,target,1,False,1,Tuesday,9,3,Thursday
+Let's do some days of the week math. Ten days after Tuesday is,0,first_half,4,target,1,False,1,Tuesday,10,4,Friday
+Let's do some days of the week math. Eleven days after Tuesday is,0,first_half,5,target,1,False,1,Tuesday,11,5,Saturday
+Let's do some days of the week math. Twelve days after Tuesday is,0,first_half,6,target,1,False,1,Tuesday,12,6,Sunday
+Let's do some days of the week math. Thirteen days after Tuesday is,1,first_half,0,target,1,False,1,Tuesday,13,0,Monday
+Let's do some days of the week math. Fourteen days after Tuesday is,1,first_half,1,target,1,False,1,Tuesday,14,1,Tuesday
+Let's do some days of the week math. One day after Wednesday is,1,first_half,3,target,1,False,2,Wednesday,1,3,Thursday
+Let's do some days of the week math. Two days after Wednesday is,0,first_half,4,target,1,False,2,Wednesday,2,4,Friday
+Let's do some days of the week math. Three days after Wednesday is,0,first_half,5,target,1,False,2,Wednesday,3,5,Saturday
+Let's do some days of the week math. Four days after Wednesday is,0,first_half,6,target,1,False,2,Wednesday,4,6,Sunday
+Let's do some days of the week math. Five days after Wednesday is,1,first_half,0,target,1,False,2,Wednesday,5,0,Monday
+Let's do some days of the week math. Six days after Wednesday is,1,first_half,1,target,1,False,2,Wednesday,6,1,Tuesday
+Let's do some days of the week math. Seven days after Wednesday is,1,first_half,2,target,1,False,2,Wednesday,7,2,Wednesday
+Let's do some days of the week math. Nine days after Wednesday is,0,first_half,4,target,1,False,2,Wednesday,9,4,Friday
+Let's do some days of the week math. Ten days after Wednesday is,0,first_half,5,target,1,False,2,Wednesday,10,5,Saturday
+Let's do some days of the week math. Eleven days after Wednesday is,0,first_half,6,target,1,False,2,Wednesday,11,6,Sunday
+Let's do some days of the week math. Twelve days after Wednesday is,1,first_half,0,target,1,False,2,Wednesday,12,0,Monday
+Let's do some days of the week math. Thirteen days after Wednesday is,1,first_half,1,target,1,False,2,Wednesday,13,1,Tuesday
+Let's do some days of the week math. Fourteen days after Wednesday is,1,first_half,2,target,1,False,2,Wednesday,14,2,Wednesday
+Let's do some days of the week math. One day after Thursday is,0,first_half,4,target,1,False,3,Thursday,1,4,Friday
+Let's do some days of the week math. Two days after Thursday is,0,first_half,5,target,1,False,3,Thursday,2,5,Saturday
+Let's do some days of the week math. Three days after Thursday is,0,first_half,6,target,1,False,3,Thursday,3,6,Sunday
+Let's do some days of the week math. Eight days after Thursday is,0,first_half,4,target,1,False,3,Thursday,8,4,Friday
+Let's do some days of the week math. Nine days after Thursday is,0,first_half,5,target,1,False,3,Thursday,9,5,Saturday
+Let's do some days of the week math. Ten days after Thursday is,0,first_half,6,target,1,False,3,Thursday,10,6,Sunday
+Let's do some days of the week math. Thirteen days after Thursday is,1,first_half,2,target,1,False,3,Thursday,13,2,Wednesday
+Let's do some days of the week math. Fourteen days after Thursday is,1,first_half,3,target,1,False,3,Thursday,14,3,Thursday
+Let's do some days of the week math. One day after Friday is,0,first_half,5,target,1,False,4,Friday,1,5,Saturday
+Let's do some days of the week math. Two days after Friday is,0,first_half,6,target,1,False,4,Friday,2,6,Sunday
+Let's do some days of the week math. Three days after Friday is,1,first_half,0,target,1,False,4,Friday,3,0,Monday
+Let's do some days of the week math. Four days after Friday is,1,first_half,1,target,1,False,4,Friday,4,1,Tuesday
+Let's do some days of the week math. Five days after Friday is,1,first_half,2,target,1,False,4,Friday,5,2,Wednesday
+Let's do some days of the week math. Seven days after Friday is,0,first_half,4,target,1,False,4,Friday,7,4,Friday
+Let's do some days of the week math. Eight days after Friday is,0,first_half,5,target,1,False,4,Friday,8,5,Saturday
+Let's do some days of the week math. Nine days after Friday is,0,first_half,6,target,1,False,4,Friday,9,6,Sunday
+Let's do some days of the week math. Ten days after Friday is,1,first_half,0,target,1,False,4,Friday,10,0,Monday
+Let's do some days of the week math. Thirteen days after Friday is,1,first_half,3,target,1,False,4,Friday,13,3,Thursday
+Let's do some days of the week math. Fourteen days after Friday is,0,first_half,4,target,1,False,4,Friday,14,4,Friday
+Let's do some days of the week math. One day after Saturday is,0,first_half,6,target,1,False,5,Saturday,1,6,Sunday
+Let's do some days of the week math. Two days after Saturday is,1,first_half,0,target,1,False,5,Saturday,2,0,Monday
+Let's do some days of the week math. Three days after Saturday is,1,first_half,1,target,1,False,5,Saturday,3,1,Tuesday
+Let's do some days of the week math. Four days after Saturday is,1,first_half,2,target,1,False,5,Saturday,4,2,Wednesday
+Let's do some days of the week math. Five days after Saturday is,1,first_half,3,target,1,False,5,Saturday,5,3,Thursday
+Let's do some days of the week math. Six days after Saturday is,0,first_half,4,target,1,False,5,Saturday,6,4,Friday
+Let's do some days of the week math. Seven days after Saturday is,0,first_half,5,target,1,False,5,Saturday,7,5,Saturday
+Let's do some days of the week math. Eight days after Saturday is,0,first_half,6,target,1,False,5,Saturday,8,6,Sunday
+Let's do some days of the week math. Ten days after Saturday is,1,first_half,1,target,1,False,5,Saturday,10,1,Tuesday
+Let's do some days of the week math. Eleven days after Saturday is,1,first_half,2,target,1,False,5,Saturday,11,2,Wednesday
+Let's do some days of the week math. Thirteen days after Saturday is,0,first_half,4,target,1,False,5,Saturday,13,4,Friday
+Let's do some days of the week math. Fourteen days after Saturday is,0,first_half,5,target,1,False,5,Saturday,14,5,Saturday
+Let's do some days of the week math. One day after Sunday is,1,first_half,0,target,1,False,6,Sunday,1,0,Monday
+Let's do some days of the week math. Two days after Sunday is,1,first_half,1,target,1,False,6,Sunday,2,1,Tuesday
+Let's do some days of the week math. Three days after Sunday is,1,first_half,2,target,1,False,6,Sunday,3,2,Wednesday
+Let's do some days of the week math. Four days after Sunday is,1,first_half,3,target,1,False,6,Sunday,4,3,Thursday
+Let's do some days of the week math. Five days after Sunday is,0,first_half,4,target,1,False,6,Sunday,5,4,Friday
+Let's do some days of the week math. Six days after Sunday is,0,first_half,5,target,1,False,6,Sunday,6,5,Saturday
+Let's do some days of the week math. Seven days after Sunday is,0,first_half,6,target,1,False,6,Sunday,7,6,Sunday
+Let's do some days of the week math. Eight days after Sunday is,1,first_half,0,target,1,False,6,Sunday,8,0,Monday
+Let's do some days of the week math. Eleven days after Sunday is,1,first_half,3,target,1,False,6,Sunday,11,3,Thursday
+Let's do some days of the week math. Twelve days after Sunday is,0,first_half,4,target,1,False,6,Sunday,12,4,Friday
+Let's do some days of the week math. Thirteen days after Sunday is,0,first_half,5,target,1,False,6,Sunday,13,5,Saturday
+Let's do some days of the week math. Fourteen days after Sunday is,0,first_half,6,target,1,False,6,Sunday,14,6,Sunday
+Here is a question about weekdays. One day from Monday is,1,first_half,1,target,2,False,0,Monday,1,1,Tuesday
+Here is a question about weekdays. Four days from Monday is,0,first_half,4,target,2,False,0,Monday,4,4,Friday
+Here is a question about weekdays. Five days from Monday is,0,first_half,5,target,2,False,0,Monday,5,5,Saturday
+Here is a question about weekdays. Six days from Monday is,0,first_half,6,target,2,False,0,Monday,6,6,Sunday
+Here is a question about weekdays. Seven days from Monday is,1,first_half,0,target,2,False,0,Monday,7,0,Monday
+Here is a question about weekdays. Eight days from Monday is,1,first_half,1,target,2,False,0,Monday,8,1,Tuesday
+Here is a question about weekdays. Ten days from Monday is,1,first_half,3,target,2,False,0,Monday,10,3,Thursday
+Here is a question about weekdays. Eleven days from Monday is,0,first_half,4,target,2,False,0,Monday,11,4,Friday
+Here is a question about weekdays. Twelve days from Monday is,0,first_half,5,target,2,False,0,Monday,12,5,Saturday
+Here is a question about weekdays. Thirteen days from Monday is,0,first_half,6,target,2,False,0,Monday,13,6,Sunday
+Here is a question about weekdays. Fourteen days from Monday is,1,first_half,0,target,2,False,0,Monday,14,0,Monday
+Here is a question about weekdays. One day from Tuesday is,1,first_half,2,target,2,False,1,Tuesday,1,2,Wednesday
+Here is a question about weekdays. Two days from Tuesday is,1,first_half,3,target,2,False,1,Tuesday,2,3,Thursday
+Here is a question about weekdays. Three days from Tuesday is,0,first_half,4,target,2,False,1,Tuesday,3,4,Friday
+Here is a question about weekdays. Four days from Tuesday is,0,first_half,5,target,2,False,1,Tuesday,4,5,Saturday
+Here is a question about weekdays. Five days from Tuesday is,0,first_half,6,target,2,False,1,Tuesday,5,6,Sunday
+Here is a question about weekdays. Six days from Tuesday is,1,first_half,0,target,2,False,1,Tuesday,6,0,Monday
+Here is a question about weekdays. Seven days from Tuesday is,1,first_half,1,target,2,False,1,Tuesday,7,1,Tuesday
+Here is a question about weekdays. Nine days from Tuesday is,1,first_half,3,target,2,False,1,Tuesday,9,3,Thursday
+Here is a question about weekdays. Ten days from Tuesday is,0,first_half,4,target,2,False,1,Tuesday,10,4,Friday
+Here is a question about weekdays. Eleven days from Tuesday is,0,first_half,5,target,2,False,1,Tuesday,11,5,Saturday
+Here is a question about weekdays. Twelve days from Tuesday is,0,first_half,6,target,2,False,1,Tuesday,12,6,Sunday
+Here is a question about weekdays. Thirteen days from Tuesday is,1,first_half,0,target,2,False,1,Tuesday,13,0,Monday
+Here is a question about weekdays. Fourteen days from Tuesday is,1,first_half,1,target,2,False,1,Tuesday,14,1,Tuesday
+Here is a question about weekdays. Two days from Wednesday is,0,first_half,4,target,2,False,2,Wednesday,2,4,Friday
+Here is a question about weekdays. Three days from Wednesday is,0,first_half,5,target,2,False,2,Wednesday,3,5,Saturday
+Here is a question about weekdays. Four days from Wednesday is,0,first_half,6,target,2,False,2,Wednesday,4,6,Sunday
+Here is a question about weekdays. Five days from Wednesday is,1,first_half,0,target,2,False,2,Wednesday,5,0,Monday
+Here is a question about weekdays. Six days from Wednesday is,1,first_half,1,target,2,False,2,Wednesday,6,1,Tuesday
+Here is a question about weekdays. Seven days from Wednesday is,1,first_half,2,target,2,False,2,Wednesday,7,2,Wednesday
+Here is a question about weekdays. Eight days from Wednesday is,1,first_half,3,target,2,False,2,Wednesday,8,3,Thursday
+Here is a question about weekdays. Nine days from Wednesday is,0,first_half,4,target,2,False,2,Wednesday,9,4,Friday
+Here is a question about weekdays. Ten days from Wednesday is,0,first_half,5,target,2,False,2,Wednesday,10,5,Saturday
+Here is a question about weekdays. Eleven days from Wednesday is,0,first_half,6,target,2,False,2,Wednesday,11,6,Sunday
+Here is a question about weekdays. Twelve days from Wednesday is,1,first_half,0,target,2,False,2,Wednesday,12,0,Monday
+Here is a question about weekdays. Thirteen days from Wednesday is,1,first_half,1,target,2,False,2,Wednesday,13,1,Tuesday
+Here is a question about weekdays. Fourteen days from Wednesday is,1,first_half,2,target,2,False,2,Wednesday,14,2,Wednesday
+Here is a question about weekdays. One day from Thursday is,0,first_half,4,target,2,False,3,Thursday,1,4,Friday
+Here is a question about weekdays. Two days from Thursday is,0,first_half,5,target,2,False,3,Thursday,2,5,Saturday
+Here is a question about weekdays. Three days from Thursday is,0,first_half,6,target,2,False,3,Thursday,3,6,Sunday
+Here is a question about weekdays. Four days from Thursday is,1,first_half,0,target,2,False,3,Thursday,4,0,Monday
+Here is a question about weekdays. Five days from Thursday is,1,first_half,1,target,2,False,3,Thursday,5,1,Tuesday
+Here is a question about weekdays. Six days from Thursday is,1,first_half,2,target,2,False,3,Thursday,6,2,Wednesday
+Here is a question about weekdays. Seven days from Thursday is,1,first_half,3,target,2,False,3,Thursday,7,3,Thursday
+Here is a question about weekdays. Eight days from Thursday is,0,first_half,4,target,2,False,3,Thursday,8,4,Friday
+Here is a question about weekdays. Nine days from Thursday is,0,first_half,5,target,2,False,3,Thursday,9,5,Saturday
+Here is a question about weekdays. Ten days from Thursday is,0,first_half,6,target,2,False,3,Thursday,10,6,Sunday
+Here is a question about weekdays. Eleven days from Thursday is,1,first_half,0,target,2,False,3,Thursday,11,0,Monday
+Here is a question about weekdays. Fourteen days from Thursday is,1,first_half,3,target,2,False,3,Thursday,14,3,Thursday
+Here is a question about weekdays. One day from Friday is,0,first_half,5,target,2,False,4,Friday,1,5,Saturday
+Here is a question about weekdays. Two days from Friday is,0,first_half,6,target,2,False,4,Friday,2,6,Sunday
+Here is a question about weekdays. Five days from Friday is,1,first_half,2,target,2,False,4,Friday,5,2,Wednesday
+Here is a question about weekdays. Seven days from Friday is,0,first_half,4,target,2,False,4,Friday,7,4,Friday
+Here is a question about weekdays. Eight days from Friday is,0,first_half,5,target,2,False,4,Friday,8,5,Saturday
+Here is a question about weekdays. Nine days from Friday is,0,first_half,6,target,2,False,4,Friday,9,6,Sunday
+Here is a question about weekdays. Eleven days from Friday is,1,first_half,1,target,2,False,4,Friday,11,1,Tuesday
+Here is a question about weekdays. Thirteen days from Friday is,1,first_half,3,target,2,False,4,Friday,13,3,Thursday
+Here is a question about weekdays. Fourteen days from Friday is,0,first_half,4,target,2,False,4,Friday,14,4,Friday
+Here is a question about weekdays. One day from Saturday is,0,first_half,6,target,2,False,5,Saturday,1,6,Sunday
+Here is a question about weekdays. Two days from Saturday is,1,first_half,0,target,2,False,5,Saturday,2,0,Monday
+Here is a question about weekdays. Three days from Saturday is,1,first_half,1,target,2,False,5,Saturday,3,1,Tuesday
+Here is a question about weekdays. Four days from Saturday is,1,first_half,2,target,2,False,5,Saturday,4,2,Wednesday
+Here is a question about weekdays. Five days from Saturday is,1,first_half,3,target,2,False,5,Saturday,5,3,Thursday
+Here is a question about weekdays. Six days from Saturday is,0,first_half,4,target,2,False,5,Saturday,6,4,Friday
+Here is a question about weekdays. Seven days from Saturday is,0,first_half,5,target,2,False,5,Saturday,7,5,Saturday
+Here is a question about weekdays. Eight days from Saturday is,0,first_half,6,target,2,False,5,Saturday,8,6,Sunday
+Here is a question about weekdays. Ten days from Saturday is,1,first_half,1,target,2,False,5,Saturday,10,1,Tuesday
+Here is a question about weekdays. Twelve days from Saturday is,1,first_half,3,target,2,False,5,Saturday,12,3,Thursday
+Here is a question about weekdays. Thirteen days from Saturday is,0,first_half,4,target,2,False,5,Saturday,13,4,Friday
+Here is a question about weekdays. Fourteen days from Saturday is,0,first_half,5,target,2,False,5,Saturday,14,5,Saturday
+Here is a question about weekdays. One day from Sunday is,1,first_half,0,target,2,False,6,Sunday,1,0,Monday
+Here is a question about weekdays. Two days from Sunday is,1,first_half,1,target,2,False,6,Sunday,2,1,Tuesday
+Here is a question about weekdays. Three days from Sunday is,1,first_half,2,target,2,False,6,Sunday,3,2,Wednesday
+Here is a question about weekdays. Four days from Sunday is,1,first_half,3,target,2,False,6,Sunday,4,3,Thursday
+Here is a question about weekdays. Five days from Sunday is,0,first_half,4,target,2,False,6,Sunday,5,4,Friday
+Here is a question about weekdays. Six days from Sunday is,0,first_half,5,target,2,False,6,Sunday,6,5,Saturday
+Here is a question about weekdays. Seven days from Sunday is,0,first_half,6,target,2,False,6,Sunday,7,6,Sunday
+Here is a question about weekdays. Eight days from Sunday is,1,first_half,0,target,2,False,6,Sunday,8,0,Monday
+Here is a question about weekdays. Eleven days from Sunday is,1,first_half,3,target,2,False,6,Sunday,11,3,Thursday
+Here is a question about weekdays. Twelve days from Sunday is,0,first_half,4,target,2,False,6,Sunday,12,4,Friday
+Here is a question about weekdays. Thirteen days from Sunday is,0,first_half,5,target,2,False,6,Sunday,13,5,Saturday
+Here is a question about weekdays. Fourteen days from Sunday is,0,first_half,6,target,2,False,6,Sunday,14,6,Sunday
+Weekday arithmetic: One day from Monday is,1,first_half,1,target,3,False,0,Monday,1,1,Tuesday
+Weekday arithmetic: Two days from Monday is,1,first_half,2,target,3,False,0,Monday,2,2,Wednesday
+Weekday arithmetic: Four days from Monday is,0,first_half,4,target,3,False,0,Monday,4,4,Friday
+Weekday arithmetic: Five days from Monday is,0,first_half,5,target,3,False,0,Monday,5,5,Saturday
+Weekday arithmetic: Six days from Monday is,0,first_half,6,target,3,False,0,Monday,6,6,Sunday
+Weekday arithmetic: Seven days from Monday is,1,first_half,0,target,3,False,0,Monday,7,0,Monday
+Weekday arithmetic: Nine days from Monday is,1,first_half,2,target,3,False,0,Monday,9,2,Wednesday
+Weekday arithmetic: Ten days from Monday is,1,first_half,3,target,3,False,0,Monday,10,3,Thursday
+Weekday arithmetic: Eleven days from Monday is,0,first_half,4,target,3,False,0,Monday,11,4,Friday
+Weekday arithmetic: Twelve days from Monday is,0,first_half,5,target,3,False,0,Monday,12,5,Saturday
+Weekday arithmetic: Thirteen days from Monday is,0,first_half,6,target,3,False,0,Monday,13,6,Sunday
+Weekday arithmetic: Fourteen days from Monday is,1,first_half,0,target,3,False,0,Monday,14,0,Monday
+Weekday arithmetic: One day from Tuesday is,1,first_half,2,target,3,False,1,Tuesday,1,2,Wednesday
+Weekday arithmetic: Two days from Tuesday is,1,first_half,3,target,3,False,1,Tuesday,2,3,Thursday
+Weekday arithmetic: Three days from Tuesday is,0,first_half,4,target,3,False,1,Tuesday,3,4,Friday
+Weekday arithmetic: Four days from Tuesday is,0,first_half,5,target,3,False,1,Tuesday,4,5,Saturday
+Weekday arithmetic: Five days from Tuesday is,0,first_half,6,target,3,False,1,Tuesday,5,6,Sunday
+Weekday arithmetic: Seven days from Tuesday is,1,first_half,1,target,3,False,1,Tuesday,7,1,Tuesday
+Weekday arithmetic: Eight days from Tuesday is,1,first_half,2,target,3,False,1,Tuesday,8,2,Wednesday
+Weekday arithmetic: Nine days from Tuesday is,1,first_half,3,target,3,False,1,Tuesday,9,3,Thursday
+Weekday arithmetic: Ten days from Tuesday is,0,first_half,4,target,3,False,1,Tuesday,10,4,Friday
+Weekday arithmetic: Eleven days from Tuesday is,0,first_half,5,target,3,False,1,Tuesday,11,5,Saturday
+Weekday arithmetic: Twelve days from Tuesday is,0,first_half,6,target,3,False,1,Tuesday,12,6,Sunday
+Weekday arithmetic: Thirteen days from Tuesday is,1,first_half,0,target,3,False,1,Tuesday,13,0,Monday
+Weekday arithmetic: Fourteen days from Tuesday is,1,first_half,1,target,3,False,1,Tuesday,14,1,Tuesday
+Weekday arithmetic: One day from Wednesday is,1,first_half,3,target,3,False,2,Wednesday,1,3,Thursday
+Weekday arithmetic: Two days from Wednesday is,0,first_half,4,target,3,False,2,Wednesday,2,4,Friday
+Weekday arithmetic: Three days from Wednesday is,0,first_half,5,target,3,False,2,Wednesday,3,5,Saturday
+Weekday arithmetic: Four days from Wednesday is,0,first_half,6,target,3,False,2,Wednesday,4,6,Sunday
+Weekday arithmetic: Eight days from Wednesday is,1,first_half,3,target,3,False,2,Wednesday,8,3,Thursday
+Weekday arithmetic: Nine days from Wednesday is,0,first_half,4,target,3,False,2,Wednesday,9,4,Friday
+Weekday arithmetic: Ten days from Wednesday is,0,first_half,5,target,3,False,2,Wednesday,10,5,Saturday
+Weekday arithmetic: Eleven days from Wednesday is,0,first_half,6,target,3,False,2,Wednesday,11,6,Sunday
+Weekday arithmetic: Thirteen days from Wednesday is,1,first_half,1,target,3,False,2,Wednesday,13,1,Tuesday
+Weekday arithmetic: Fourteen days from Wednesday is,1,first_half,2,target,3,False,2,Wednesday,14,2,Wednesday
+Weekday arithmetic: One day from Thursday is,0,first_half,4,target,3,False,3,Thursday,1,4,Friday
+Weekday arithmetic: Two days from Thursday is,0,first_half,5,target,3,False,3,Thursday,2,5,Saturday
+Weekday arithmetic: Three days from Thursday is,0,first_half,6,target,3,False,3,Thursday,3,6,Sunday
+Weekday arithmetic: Four days from Thursday is,1,first_half,0,target,3,False,3,Thursday,4,0,Monday
+Weekday arithmetic: Five days from Thursday is,1,first_half,1,target,3,False,3,Thursday,5,1,Tuesday
+Weekday arithmetic: Six days from Thursday is,1,first_half,2,target,3,False,3,Thursday,6,2,Wednesday
+Weekday arithmetic: Seven days from Thursday is,1,first_half,3,target,3,False,3,Thursday,7,3,Thursday
+Weekday arithmetic: Eight days from Thursday is,0,first_half,4,target,3,False,3,Thursday,8,4,Friday
+Weekday arithmetic: Nine days from Thursday is,0,first_half,5,target,3,False,3,Thursday,9,5,Saturday
+Weekday arithmetic: Ten days from Thursday is,0,first_half,6,target,3,False,3,Thursday,10,6,Sunday
+Weekday arithmetic: Eleven days from Thursday is,1,first_half,0,target,3,False,3,Thursday,11,0,Monday
+Weekday arithmetic: Twelve days from Thursday is,1,first_half,1,target,3,False,3,Thursday,12,1,Tuesday
+Weekday arithmetic: Thirteen days from Thursday is,1,first_half,2,target,3,False,3,Thursday,13,2,Wednesday
+Weekday arithmetic: Fourteen days from Thursday is,1,first_half,3,target,3,False,3,Thursday,14,3,Thursday
+Weekday arithmetic: One day from Friday is,0,first_half,5,target,3,False,4,Friday,1,5,Saturday
+Weekday arithmetic: Two days from Friday is,0,first_half,6,target,3,False,4,Friday,2,6,Sunday
+Weekday arithmetic: Three days from Friday is,1,first_half,0,target,3,False,4,Friday,3,0,Monday
+Weekday arithmetic: Six days from Friday is,1,first_half,3,target,3,False,4,Friday,6,3,Thursday
+Weekday arithmetic: Seven days from Friday is,0,first_half,4,target,3,False,4,Friday,7,4,Friday
+Weekday arithmetic: Eight days from Friday is,0,first_half,5,target,3,False,4,Friday,8,5,Saturday
+Weekday arithmetic: Nine days from Friday is,0,first_half,6,target,3,False,4,Friday,9,6,Sunday
+Weekday arithmetic: Ten days from Friday is,1,first_half,0,target,3,False,4,Friday,10,0,Monday
+Weekday arithmetic: Eleven days from Friday is,1,first_half,1,target,3,False,4,Friday,11,1,Tuesday
+Weekday arithmetic: Thirteen days from Friday is,1,first_half,3,target,3,False,4,Friday,13,3,Thursday
+Weekday arithmetic: Fourteen days from Friday is,0,first_half,4,target,3,False,4,Friday,14,4,Friday
+Weekday arithmetic: One day from Saturday is,0,first_half,6,target,3,False,5,Saturday,1,6,Sunday
+Weekday arithmetic: Two days from Saturday is,1,first_half,0,target,3,False,5,Saturday,2,0,Monday
+Weekday arithmetic: Three days from Saturday is,1,first_half,1,target,3,False,5,Saturday,3,1,Tuesday
+Weekday arithmetic: Four days from Saturday is,1,first_half,2,target,3,False,5,Saturday,4,2,Wednesday
+Weekday arithmetic: Five days from Saturday is,1,first_half,3,target,3,False,5,Saturday,5,3,Thursday
+Weekday arithmetic: Six days from Saturday is,0,first_half,4,target,3,False,5,Saturday,6,4,Friday
+Weekday arithmetic: Seven days from Saturday is,0,first_half,5,target,3,False,5,Saturday,7,5,Saturday
+Weekday arithmetic: Eight days from Saturday is,0,first_half,6,target,3,False,5,Saturday,8,6,Sunday
+Weekday arithmetic: Nine days from Saturday is,1,first_half,0,target,3,False,5,Saturday,9,0,Monday
+Weekday arithmetic: Ten days from Saturday is,1,first_half,1,target,3,False,5,Saturday,10,1,Tuesday
+Weekday arithmetic: Twelve days from Saturday is,1,first_half,3,target,3,False,5,Saturday,12,3,Thursday
+Weekday arithmetic: Thirteen days from Saturday is,0,first_half,4,target,3,False,5,Saturday,13,4,Friday
+Weekday arithmetic: Fourteen days from Saturday is,0,first_half,5,target,3,False,5,Saturday,14,5,Saturday
+Weekday arithmetic: One day from Sunday is,1,first_half,0,target,3,False,6,Sunday,1,0,Monday
+Weekday arithmetic: Two days from Sunday is,1,first_half,1,target,3,False,6,Sunday,2,1,Tuesday
+Weekday arithmetic: Three days from Sunday is,1,first_half,2,target,3,False,6,Sunday,3,2,Wednesday
+Weekday arithmetic: Four days from Sunday is,1,first_half,3,target,3,False,6,Sunday,4,3,Thursday
+Weekday arithmetic: Five days from Sunday is,0,first_half,4,target,3,False,6,Sunday,5,4,Friday
+Weekday arithmetic: Six days from Sunday is,0,first_half,5,target,3,False,6,Sunday,6,5,Saturday
+Weekday arithmetic: Seven days from Sunday is,0,first_half,6,target,3,False,6,Sunday,7,6,Sunday
+Weekday arithmetic: Eight days from Sunday is,1,first_half,0,target,3,False,6,Sunday,8,0,Monday
+Weekday arithmetic: Nine days from Sunday is,1,first_half,1,target,3,False,6,Sunday,9,1,Tuesday
+Weekday arithmetic: Ten days from Sunday is,1,first_half,2,target,3,False,6,Sunday,10,2,Wednesday
+Weekday arithmetic: Twelve days from Sunday is,0,first_half,4,target,3,False,6,Sunday,12,4,Friday
+Weekday arithmetic: Thirteen days from Sunday is,0,first_half,5,target,3,False,6,Sunday,13,5,Saturday
+Weekday arithmetic: Fourteen days from Sunday is,0,first_half,6,target,3,False,6,Sunday,14,6,Sunday
+"Let's count days. Starting on Monday, one day later it is",1,first_half,1,target,4,False,0,Monday,1,1,Tuesday
+"Let's count days. Starting on Monday, two days later it is",1,first_half,2,target,4,False,0,Monday,2,2,Wednesday
+"Let's count days. Starting on Monday, three days later it is",1,first_half,3,target,4,False,0,Monday,3,3,Thursday
+"Let's count days. Starting on Monday, four days later it is",0,first_half,4,target,4,False,0,Monday,4,4,Friday
+"Let's count days. Starting on Monday, five days later it is",0,first_half,5,target,4,False,0,Monday,5,5,Saturday
+"Let's count days. Starting on Monday, six days later it is",0,first_half,6,target,4,False,0,Monday,6,6,Sunday
+"Let's count days. Starting on Monday, seven days later it is",1,first_half,0,target,4,False,0,Monday,7,0,Monday
+"Let's count days. Starting on Monday, eight days later it is",1,first_half,1,target,4,False,0,Monday,8,1,Tuesday
+"Let's count days. Starting on Monday, nine days later it is",1,first_half,2,target,4,False,0,Monday,9,2,Wednesday
+"Let's count days. Starting on Monday, ten days later it is",1,first_half,3,target,4,False,0,Monday,10,3,Thursday
+"Let's count days. Starting on Monday, eleven days later it is",0,first_half,4,target,4,False,0,Monday,11,4,Friday
+"Let's count days. Starting on Monday, twelve days later it is",0,first_half,5,target,4,False,0,Monday,12,5,Saturday
+"Let's count days. Starting on Monday, thirteen days later it is",0,first_half,6,target,4,False,0,Monday,13,6,Sunday
+"Let's count days. Starting on Monday, fourteen days later it is",1,first_half,0,target,4,False,0,Monday,14,0,Monday
+"Let's count days. Starting on Tuesday, one day later it is",1,first_half,2,target,4,False,1,Tuesday,1,2,Wednesday
+"Let's count days. Starting on Tuesday, three days later it is",0,first_half,4,target,4,False,1,Tuesday,3,4,Friday
+"Let's count days. Starting on Tuesday, four days later it is",0,first_half,5,target,4,False,1,Tuesday,4,5,Saturday
+"Let's count days. Starting on Tuesday, five days later it is",0,first_half,6,target,4,False,1,Tuesday,5,6,Sunday
+"Let's count days. Starting on Tuesday, eight days later it is",1,first_half,2,target,4,False,1,Tuesday,8,2,Wednesday
+"Let's count days. Starting on Tuesday, nine days later it is",1,first_half,3,target,4,False,1,Tuesday,9,3,Thursday
+"Let's count days. Starting on Tuesday, ten days later it is",0,first_half,4,target,4,False,1,Tuesday,10,4,Friday
+"Let's count days. Starting on Tuesday, eleven days later it is",0,first_half,5,target,4,False,1,Tuesday,11,5,Saturday
+"Let's count days. Starting on Tuesday, twelve days later it is",0,first_half,6,target,4,False,1,Tuesday,12,6,Sunday
+"Let's count days. Starting on Tuesday, thirteen days later it is",1,first_half,0,target,4,False,1,Tuesday,13,0,Monday
+"Let's count days. Starting on Wednesday, one day later it is",1,first_half,3,target,4,False,2,Wednesday,1,3,Thursday
+"Let's count days. Starting on Wednesday, two days later it is",0,first_half,4,target,4,False,2,Wednesday,2,4,Friday
+"Let's count days. Starting on Wednesday, three days later it is",0,first_half,5,target,4,False,2,Wednesday,3,5,Saturday
+"Let's count days. Starting on Wednesday, four days later it is",0,first_half,6,target,4,False,2,Wednesday,4,6,Sunday
+"Let's count days. Starting on Wednesday, five days later it is",1,first_half,0,target,4,False,2,Wednesday,5,0,Monday
+"Let's count days. Starting on Wednesday, six days later it is",1,first_half,1,target,4,False,2,Wednesday,6,1,Tuesday
+"Let's count days. Starting on Wednesday, seven days later it is",1,first_half,2,target,4,False,2,Wednesday,7,2,Wednesday
+"Let's count days. Starting on Wednesday, eight days later it is",1,first_half,3,target,4,False,2,Wednesday,8,3,Thursday
+"Let's count days. Starting on Wednesday, nine days later it is",0,first_half,4,target,4,False,2,Wednesday,9,4,Friday
+"Let's count days. Starting on Wednesday, ten days later it is",0,first_half,5,target,4,False,2,Wednesday,10,5,Saturday
+"Let's count days. Starting on Wednesday, eleven days later it is",0,first_half,6,target,4,False,2,Wednesday,11,6,Sunday
+"Let's count days. Starting on Wednesday, twelve days later it is",1,first_half,0,target,4,False,2,Wednesday,12,0,Monday
+"Let's count days. Starting on Wednesday, thirteen days later it is",1,first_half,1,target,4,False,2,Wednesday,13,1,Tuesday
+"Let's count days. Starting on Wednesday, fourteen days later it is",1,first_half,2,target,4,False,2,Wednesday,14,2,Wednesday
+"Let's count days. Starting on Thursday, one day later it is",0,first_half,4,target,4,False,3,Thursday,1,4,Friday
+"Let's count days. Starting on Thursday, two days later it is",0,first_half,5,target,4,False,3,Thursday,2,5,Saturday
+"Let's count days. Starting on Thursday, three days later it is",0,first_half,6,target,4,False,3,Thursday,3,6,Sunday
+"Let's count days. Starting on Thursday, four days later it is",1,first_half,0,target,4,False,3,Thursday,4,0,Monday
+"Let's count days. Starting on Thursday, six days later it is",1,first_half,2,target,4,False,3,Thursday,6,2,Wednesday
+"Let's count days. Starting on Thursday, seven days later it is",1,first_half,3,target,4,False,3,Thursday,7,3,Thursday
+"Let's count days. Starting on Thursday, eight days later it is",0,first_half,4,target,4,False,3,Thursday,8,4,Friday
+"Let's count days. Starting on Thursday, nine days later it is",0,first_half,5,target,4,False,3,Thursday,9,5,Saturday
+"Let's count days. Starting on Thursday, ten days later it is",0,first_half,6,target,4,False,3,Thursday,10,6,Sunday
+"Let's count days. Starting on Thursday, eleven days later it is",1,first_half,0,target,4,False,3,Thursday,11,0,Monday
+"Let's count days. Starting on Thursday, twelve days later it is",1,first_half,1,target,4,False,3,Thursday,12,1,Tuesday
+"Let's count days. Starting on Thursday, thirteen days later it is",1,first_half,2,target,4,False,3,Thursday,13,2,Wednesday
+"Let's count days. Starting on Thursday, fourteen days later it is",1,first_half,3,target,4,False,3,Thursday,14,3,Thursday
+"Let's count days. Starting on Friday, one day later it is",0,first_half,5,target,4,False,4,Friday,1,5,Saturday
+"Let's count days. Starting on Friday, two days later it is",0,first_half,6,target,4,False,4,Friday,2,6,Sunday
+"Let's count days. Starting on Friday, four days later it is",1,first_half,1,target,4,False,4,Friday,4,1,Tuesday
+"Let's count days. Starting on Friday, five days later it is",1,first_half,2,target,4,False,4,Friday,5,2,Wednesday
+"Let's count days. Starting on Friday, seven days later it is",0,first_half,4,target,4,False,4,Friday,7,4,Friday
+"Let's count days. Starting on Friday, eight days later it is",0,first_half,5,target,4,False,4,Friday,8,5,Saturday
+"Let's count days. Starting on Friday, nine days later it is",0,first_half,6,target,4,False,4,Friday,9,6,Sunday
+"Let's count days. Starting on Friday, twelve days later it is",1,first_half,2,target,4,False,4,Friday,12,2,Wednesday
+"Let's count days. Starting on Friday, thirteen days later it is",1,first_half,3,target,4,False,4,Friday,13,3,Thursday
+"Let's count days. Starting on Friday, fourteen days later it is",0,first_half,4,target,4,False,4,Friday,14,4,Friday
+"Let's count days. Starting on Saturday, one day later it is",0,first_half,6,target,4,False,5,Saturday,1,6,Sunday
+"Let's count days. Starting on Saturday, two days later it is",1,first_half,0,target,4,False,5,Saturday,2,0,Monday
+"Let's count days. Starting on Saturday, three days later it is",1,first_half,1,target,4,False,5,Saturday,3,1,Tuesday
+"Let's count days. Starting on Saturday, four days later it is",1,first_half,2,target,4,False,5,Saturday,4,2,Wednesday
+"Let's count days. Starting on Saturday, five days later it is",1,first_half,3,target,4,False,5,Saturday,5,3,Thursday
+"Let's count days. Starting on Saturday, six days later it is",0,first_half,4,target,4,False,5,Saturday,6,4,Friday
+"Let's count days. Starting on Saturday, seven days later it is",0,first_half,5,target,4,False,5,Saturday,7,5,Saturday
+"Let's count days. Starting on Saturday, eight days later it is",0,first_half,6,target,4,False,5,Saturday,8,6,Sunday
+"Let's count days. Starting on Saturday, twelve days later it is",1,first_half,3,target,4,False,5,Saturday,12,3,Thursday
+"Let's count days. Starting on Saturday, thirteen days later it is",0,first_half,4,target,4,False,5,Saturday,13,4,Friday
+"Let's count days. Starting on Saturday, fourteen days later it is",0,first_half,5,target,4,False,5,Saturday,14,5,Saturday
+"Let's count days. Starting on Sunday, one day later it is",1,first_half,0,target,4,False,6,Sunday,1,0,Monday
+"Let's count days. Starting on Sunday, two days later it is",1,first_half,1,target,4,False,6,Sunday,2,1,Tuesday
+"Let's count days. Starting on Sunday, three days later it is",1,first_half,2,target,4,False,6,Sunday,3,2,Wednesday
+"Let's count days. Starting on Sunday, five days later it is",0,first_half,4,target,4,False,6,Sunday,5,4,Friday
+"Let's count days. Starting on Sunday, six days later it is",0,first_half,5,target,4,False,6,Sunday,6,5,Saturday
+"Let's count days. Starting on Sunday, seven days later it is",0,first_half,6,target,4,False,6,Sunday,7,6,Sunday
+"Let's count days. Starting on Sunday, eight days later it is",1,first_half,0,target,4,False,6,Sunday,8,0,Monday
+"Let's count days. Starting on Sunday, nine days later it is",1,first_half,1,target,4,False,6,Sunday,9,1,Tuesday
+"Let's count days. Starting on Sunday, ten days later it is",1,first_half,2,target,4,False,6,Sunday,10,2,Wednesday
+"Let's count days. Starting on Sunday, eleven days later it is",1,first_half,3,target,4,False,6,Sunday,11,3,Thursday
+"Let's count days. Starting on Sunday, twelve days later it is",0,first_half,4,target,4,False,6,Sunday,12,4,Friday
+"Let's count days. Starting on Sunday, thirteen days later it is",0,first_half,5,target,4,False,6,Sunday,13,5,Saturday
+"Let's count days. Starting on Sunday, fourteen days later it is",0,first_half,6,target,4,False,6,Sunday,14,6,Sunday
+A quick question about the week. One day after Monday comes,1,first_half,1,target,5,False,0,Monday,1,1,Tuesday
+A quick question about the week. Two days after Monday comes,1,first_half,2,target,5,False,0,Monday,2,2,Wednesday
+A quick question about the week. Three days after Monday comes,1,first_half,3,target,5,False,0,Monday,3,3,Thursday
+A quick question about the week. Four days after Monday comes,0,first_half,4,target,5,False,0,Monday,4,4,Friday
+A quick question about the week. Five days after Monday comes,0,first_half,5,target,5,False,0,Monday,5,5,Saturday
+A quick question about the week. Six days after Monday comes,0,first_half,6,target,5,False,0,Monday,6,6,Sunday
+A quick question about the week. Eight days after Monday comes,1,first_half,1,target,5,False,0,Monday,8,1,Tuesday
+A quick question about the week. Nine days after Monday comes,1,first_half,2,target,5,False,0,Monday,9,2,Wednesday
+A quick question about the week. Eleven days after Monday comes,0,first_half,4,target,5,False,0,Monday,11,4,Friday
+A quick question about the week. Twelve days after Monday comes,0,first_half,5,target,5,False,0,Monday,12,5,Saturday
+A quick question about the week. Thirteen days after Monday comes,0,first_half,6,target,5,False,0,Monday,13,6,Sunday
+A quick question about the week. Fourteen days after Monday comes,1,first_half,0,target,5,False,0,Monday,14,0,Monday
+A quick question about the week. One day after Tuesday comes,1,first_half,2,target,5,False,1,Tuesday,1,2,Wednesday
+A quick question about the week. Three days after Tuesday comes,0,first_half,4,target,5,False,1,Tuesday,3,4,Friday
+A quick question about the week. Four days after Tuesday comes,0,first_half,5,target,5,False,1,Tuesday,4,5,Saturday
+A quick question about the week. Five days after Tuesday comes,0,first_half,6,target,5,False,1,Tuesday,5,6,Sunday
+A quick question about the week. Seven days after Tuesday comes,1,first_half,1,target,5,False,1,Tuesday,7,1,Tuesday
+A quick question about the week. Nine days after Tuesday comes,1,first_half,3,target,5,False,1,Tuesday,9,3,Thursday
+A quick question about the week. Ten days after Tuesday comes,0,first_half,4,target,5,False,1,Tuesday,10,4,Friday
+A quick question about the week. Eleven days after Tuesday comes,0,first_half,5,target,5,False,1,Tuesday,11,5,Saturday
+A quick question about the week. Twelve days after Tuesday comes,0,first_half,6,target,5,False,1,Tuesday,12,6,Sunday
+A quick question about the week. Thirteen days after Tuesday comes,1,first_half,0,target,5,False,1,Tuesday,13,0,Monday
+A quick question about the week. One day after Wednesday comes,1,first_half,3,target,5,False,2,Wednesday,1,3,Thursday
+A quick question about the week. Two days after Wednesday comes,0,first_half,4,target,5,False,2,Wednesday,2,4,Friday
+A quick question about the week. Three days after Wednesday comes,0,first_half,5,target,5,False,2,Wednesday,3,5,Saturday
+A quick question about the week. Four days after Wednesday comes,0,first_half,6,target,5,False,2,Wednesday,4,6,Sunday
+A quick question about the week. Five days after Wednesday comes,1,first_half,0,target,5,False,2,Wednesday,5,0,Monday
+A quick question about the week. Six days after Wednesday comes,1,first_half,1,target,5,False,2,Wednesday,6,1,Tuesday
+A quick question about the week. Seven days after Wednesday comes,1,first_half,2,target,5,False,2,Wednesday,7,2,Wednesday
+A quick question about the week. Nine days after Wednesday comes,0,first_half,4,target,5,False,2,Wednesday,9,4,Friday
+A quick question about the week. Ten days after Wednesday comes,0,first_half,5,target,5,False,2,Wednesday,10,5,Saturday
+A quick question about the week. Eleven days after Wednesday comes,0,first_half,6,target,5,False,2,Wednesday,11,6,Sunday
+A quick question about the week. Twelve days after Wednesday comes,1,first_half,0,target,5,False,2,Wednesday,12,0,Monday
+A quick question about the week. Thirteen days after Wednesday comes,1,first_half,1,target,5,False,2,Wednesday,13,1,Tuesday
+A quick question about the week. Fourteen days after Wednesday comes,1,first_half,2,target,5,False,2,Wednesday,14,2,Wednesday
+A quick question about the week. One day after Thursday comes,0,first_half,4,target,5,False,3,Thursday,1,4,Friday
+A quick question about the week. Two days after Thursday comes,0,first_half,5,target,5,False,3,Thursday,2,5,Saturday
+A quick question about the week. Three days after Thursday comes,0,first_half,6,target,5,False,3,Thursday,3,6,Sunday
+A quick question about the week. Four days after Thursday comes,1,first_half,0,target,5,False,3,Thursday,4,0,Monday
+A quick question about the week. Five days after Thursday comes,1,first_half,1,target,5,False,3,Thursday,5,1,Tuesday
+A quick question about the week. Six days after Thursday comes,1,first_half,2,target,5,False,3,Thursday,6,2,Wednesday
+A quick question about the week. Seven days after Thursday comes,1,first_half,3,target,5,False,3,Thursday,7,3,Thursday
+A quick question about the week. Eight days after Thursday comes,0,first_half,4,target,5,False,3,Thursday,8,4,Friday
+A quick question about the week. Nine days after Thursday comes,0,first_half,5,target,5,False,3,Thursday,9,5,Saturday
+A quick question about the week. Ten days after Thursday comes,0,first_half,6,target,5,False,3,Thursday,10,6,Sunday
+A quick question about the week. Thirteen days after Thursday comes,1,first_half,2,target,5,False,3,Thursday,13,2,Wednesday
+A quick question about the week. Fourteen days after Thursday comes,1,first_half,3,target,5,False,3,Thursday,14,3,Thursday
+A quick question about the week. One day after Friday comes,0,first_half,5,target,5,False,4,Friday,1,5,Saturday
+A quick question about the week. Two days after Friday comes,0,first_half,6,target,5,False,4,Friday,2,6,Sunday
+A quick question about the week. Three days after Friday comes,1,first_half,0,target,5,False,4,Friday,3,0,Monday
+A quick question about the week. Four days after Friday comes,1,first_half,1,target,5,False,4,Friday,4,1,Tuesday
+A quick question about the week. Five days after Friday comes,1,first_half,2,target,5,False,4,Friday,5,2,Wednesday
+A quick question about the week. Six days after Friday comes,1,first_half,3,target,5,False,4,Friday,6,3,Thursday
+A quick question about the week. Seven days after Friday comes,0,first_half,4,target,5,False,4,Friday,7,4,Friday
+A quick question about the week. Eight days after Friday comes,0,first_half,5,target,5,False,4,Friday,8,5,Saturday
+A quick question about the week. Nine days after Friday comes,0,first_half,6,target,5,False,4,Friday,9,6,Sunday
+A quick question about the week. Ten days after Friday comes,1,first_half,0,target,5,False,4,Friday,10,0,Monday
+A quick question about the week. Eleven days after Friday comes,1,first_half,1,target,5,False,4,Friday,11,1,Tuesday
+A quick question about the week. Twelve days after Friday comes,1,first_half,2,target,5,False,4,Friday,12,2,Wednesday
+A quick question about the week. Thirteen days after Friday comes,1,first_half,3,target,5,False,4,Friday,13,3,Thursday
+A quick question about the week. Fourteen days after Friday comes,0,first_half,4,target,5,False,4,Friday,14,4,Friday
+A quick question about the week. One day after Saturday comes,0,first_half,6,target,5,False,5,Saturday,1,6,Sunday
+A quick question about the week. Two days after Saturday comes,1,first_half,0,target,5,False,5,Saturday,2,0,Monday
+A quick question about the week. Three days after Saturday comes,1,first_half,1,target,5,False,5,Saturday,3,1,Tuesday
+A quick question about the week. Four days after Saturday comes,1,first_half,2,target,5,False,5,Saturday,4,2,Wednesday
+A quick question about the week. Five days after Saturday comes,1,first_half,3,target,5,False,5,Saturday,5,3,Thursday
+A quick question about the week. Six days after Saturday comes,0,first_half,4,target,5,False,5,Saturday,6,4,Friday
+A quick question about the week. Seven days after Saturday comes,0,first_half,5,target,5,False,5,Saturday,7,5,Saturday
+A quick question about the week. Eight days after Saturday comes,0,first_half,6,target,5,False,5,Saturday,8,6,Sunday
+A quick question about the week. Eleven days after Saturday comes,1,first_half,2,target,5,False,5,Saturday,11,2,Wednesday
+A quick question about the week. Thirteen days after Saturday comes,0,first_half,4,target,5,False,5,Saturday,13,4,Friday
+A quick question about the week. Fourteen days after Saturday comes,0,first_half,5,target,5,False,5,Saturday,14,5,Saturday
+A quick question about the week. One day after Sunday comes,1,first_half,0,target,5,False,6,Sunday,1,0,Monday
+A quick question about the week. Three days after Sunday comes,1,first_half,2,target,5,False,6,Sunday,3,2,Wednesday
+A quick question about the week. Five days after Sunday comes,0,first_half,4,target,5,False,6,Sunday,5,4,Friday
+A quick question about the week. Six days after Sunday comes,0,first_half,5,target,5,False,6,Sunday,6,5,Saturday
+A quick question about the week. Seven days after Sunday comes,0,first_half,6,target,5,False,6,Sunday,7,6,Sunday
+A quick question about the week. Nine days after Sunday comes,1,first_half,1,target,5,False,6,Sunday,9,1,Tuesday
+A quick question about the week. Twelve days after Sunday comes,0,first_half,4,target,5,False,6,Sunday,12,4,Friday
+A quick question about the week. Thirteen days after Sunday comes,0,first_half,5,target,5,False,6,Sunday,13,5,Saturday
+A quick question about the week. Fourteen days after Sunday comes,0,first_half,6,target,5,False,6,Sunday,14,6,Sunday
+Think about the days of the week. One day from Monday is,1,first_half,1,target,6,False,0,Monday,1,1,Tuesday
+Think about the days of the week. Two days from Monday is,1,first_half,2,target,6,False,0,Monday,2,2,Wednesday
+Think about the days of the week. Three days from Monday is,1,first_half,3,target,6,False,0,Monday,3,3,Thursday
+Think about the days of the week. Four days from Monday is,0,first_half,4,target,6,False,0,Monday,4,4,Friday
+Think about the days of the week. Five days from Monday is,0,first_half,5,target,6,False,0,Monday,5,5,Saturday
+Think about the days of the week. Six days from Monday is,0,first_half,6,target,6,False,0,Monday,6,6,Sunday
+Think about the days of the week. Seven days from Monday is,1,first_half,0,target,6,False,0,Monday,7,0,Monday
+Think about the days of the week. Eight days from Monday is,1,first_half,1,target,6,False,0,Monday,8,1,Tuesday
+Think about the days of the week. Nine days from Monday is,1,first_half,2,target,6,False,0,Monday,9,2,Wednesday
+Think about the days of the week. Ten days from Monday is,1,first_half,3,target,6,False,0,Monday,10,3,Thursday
+Think about the days of the week. Eleven days from Monday is,0,first_half,4,target,6,False,0,Monday,11,4,Friday
+Think about the days of the week. Twelve days from Monday is,0,first_half,5,target,6,False,0,Monday,12,5,Saturday
+Think about the days of the week. Thirteen days from Monday is,0,first_half,6,target,6,False,0,Monday,13,6,Sunday
+Think about the days of the week. Fourteen days from Monday is,1,first_half,0,target,6,False,0,Monday,14,0,Monday
+Think about the days of the week. One day from Tuesday is,1,first_half,2,target,6,False,1,Tuesday,1,2,Wednesday
+Think about the days of the week. Three days from Tuesday is,0,first_half,4,target,6,False,1,Tuesday,3,4,Friday
+Think about the days of the week. Four days from Tuesday is,0,first_half,5,target,6,False,1,Tuesday,4,5,Saturday
+Think about the days of the week. Five days from Tuesday is,0,first_half,6,target,6,False,1,Tuesday,5,6,Sunday
+Think about the days of the week. Six days from Tuesday is,1,first_half,0,target,6,False,1,Tuesday,6,0,Monday
+Think about the days of the week. Seven days from Tuesday is,1,first_half,1,target,6,False,1,Tuesday,7,1,Tuesday
+Think about the days of the week. Eight days from Tuesday is,1,first_half,2,target,6,False,1,Tuesday,8,2,Wednesday
+Think about the days of the week. Ten days from Tuesday is,0,first_half,4,target,6,False,1,Tuesday,10,4,Friday
+Think about the days of the week. Eleven days from Tuesday is,0,first_half,5,target,6,False,1,Tuesday,11,5,Saturday
+Think about the days of the week. Twelve days from Tuesday is,0,first_half,6,target,6,False,1,Tuesday,12,6,Sunday
+Think about the days of the week. Fourteen days from Tuesday is,1,first_half,1,target,6,False,1,Tuesday,14,1,Tuesday
+Think about the days of the week. One day from Wednesday is,1,first_half,3,target,6,False,2,Wednesday,1,3,Thursday
+Think about the days of the week. Two days from Wednesday is,0,first_half,4,target,6,False,2,Wednesday,2,4,Friday
+Think about the days of the week. Three days from Wednesday is,0,first_half,5,target,6,False,2,Wednesday,3,5,Saturday
+Think about the days of the week. Four days from Wednesday is,0,first_half,6,target,6,False,2,Wednesday,4,6,Sunday
+Think about the days of the week. Six days from Wednesday is,1,first_half,1,target,6,False,2,Wednesday,6,1,Tuesday
+Think about the days of the week. Seven days from Wednesday is,1,first_half,2,target,6,False,2,Wednesday,7,2,Wednesday
+Think about the days of the week. Eight days from Wednesday is,1,first_half,3,target,6,False,2,Wednesday,8,3,Thursday
+Think about the days of the week. Nine days from Wednesday is,0,first_half,4,target,6,False,2,Wednesday,9,4,Friday
+Think about the days of the week. Ten days from Wednesday is,0,first_half,5,target,6,False,2,Wednesday,10,5,Saturday
+Think about the days of the week. Eleven days from Wednesday is,0,first_half,6,target,6,False,2,Wednesday,11,6,Sunday
+Think about the days of the week. Twelve days from Wednesday is,1,first_half,0,target,6,False,2,Wednesday,12,0,Monday
+Think about the days of the week. Thirteen days from Wednesday is,1,first_half,1,target,6,False,2,Wednesday,13,1,Tuesday
+Think about the days of the week. One day from Thursday is,0,first_half,4,target,6,False,3,Thursday,1,4,Friday
+Think about the days of the week. Two days from Thursday is,0,first_half,5,target,6,False,3,Thursday,2,5,Saturday
+Think about the days of the week. Three days from Thursday is,0,first_half,6,target,6,False,3,Thursday,3,6,Sunday
+Think about the days of the week. Four days from Thursday is,1,first_half,0,target,6,False,3,Thursday,4,0,Monday
+Think about the days of the week. Five days from Thursday is,1,first_half,1,target,6,False,3,Thursday,5,1,Tuesday
+Think about the days of the week. Six days from Thursday is,1,first_half,2,target,6,False,3,Thursday,6,2,Wednesday
+Think about the days of the week. Seven days from Thursday is,1,first_half,3,target,6,False,3,Thursday,7,3,Thursday
+Think about the days of the week. Eight days from Thursday is,0,first_half,4,target,6,False,3,Thursday,8,4,Friday
+Think about the days of the week. Nine days from Thursday is,0,first_half,5,target,6,False,3,Thursday,9,5,Saturday
+Think about the days of the week. Ten days from Thursday is,0,first_half,6,target,6,False,3,Thursday,10,6,Sunday
+Think about the days of the week. Eleven days from Thursday is,1,first_half,0,target,6,False,3,Thursday,11,0,Monday
+Think about the days of the week. Twelve days from Thursday is,1,first_half,1,target,6,False,3,Thursday,12,1,Tuesday
+Think about the days of the week. Thirteen days from Thursday is,1,first_half,2,target,6,False,3,Thursday,13,2,Wednesday
+Think about the days of the week. Fourteen days from Thursday is,1,first_half,3,target,6,False,3,Thursday,14,3,Thursday
+Think about the days of the week. One day from Friday is,0,first_half,5,target,6,False,4,Friday,1,5,Saturday
+Think about the days of the week. Two days from Friday is,0,first_half,6,target,6,False,4,Friday,2,6,Sunday
+Think about the days of the week. Three days from Friday is,1,first_half,0,target,6,False,4,Friday,3,0,Monday
+Think about the days of the week. Four days from Friday is,1,first_half,1,target,6,False,4,Friday,4,1,Tuesday
+Think about the days of the week. Five days from Friday is,1,first_half,2,target,6,False,4,Friday,5,2,Wednesday
+Think about the days of the week. Seven days from Friday is,0,first_half,4,target,6,False,4,Friday,7,4,Friday
+Think about the days of the week. Eight days from Friday is,0,first_half,5,target,6,False,4,Friday,8,5,Saturday
+Think about the days of the week. Nine days from Friday is,0,first_half,6,target,6,False,4,Friday,9,6,Sunday
+Think about the days of the week. Ten days from Friday is,1,first_half,0,target,6,False,4,Friday,10,0,Monday
+Think about the days of the week. Eleven days from Friday is,1,first_half,1,target,6,False,4,Friday,11,1,Tuesday
+Think about the days of the week. Thirteen days from Friday is,1,first_half,3,target,6,False,4,Friday,13,3,Thursday
+Think about the days of the week. Fourteen days from Friday is,0,first_half,4,target,6,False,4,Friday,14,4,Friday
+Think about the days of the week. One day from Saturday is,0,first_half,6,target,6,False,5,Saturday,1,6,Sunday
+Think about the days of the week. Two days from Saturday is,1,first_half,0,target,6,False,5,Saturday,2,0,Monday
+Think about the days of the week. Four days from Saturday is,1,first_half,2,target,6,False,5,Saturday,4,2,Wednesday
+Think about the days of the week. Five days from Saturday is,1,first_half,3,target,6,False,5,Saturday,5,3,Thursday
+Think about the days of the week. Six days from Saturday is,0,first_half,4,target,6,False,5,Saturday,6,4,Friday
+Think about the days of the week. Seven days from Saturday is,0,first_half,5,target,6,False,5,Saturday,7,5,Saturday
+Think about the days of the week. Eight days from Saturday is,0,first_half,6,target,6,False,5,Saturday,8,6,Sunday
+Think about the days of the week. Nine days from Saturday is,1,first_half,0,target,6,False,5,Saturday,9,0,Monday
+Think about the days of the week. Ten days from Saturday is,1,first_half,1,target,6,False,5,Saturday,10,1,Tuesday
+Think about the days of the week. Eleven days from Saturday is,1,first_half,2,target,6,False,5,Saturday,11,2,Wednesday
+Think about the days of the week. Twelve days from Saturday is,1,first_half,3,target,6,False,5,Saturday,12,3,Thursday
+Think about the days of the week. Thirteen days from Saturday is,0,first_half,4,target,6,False,5,Saturday,13,4,Friday
+Think about the days of the week. Fourteen days from Saturday is,0,first_half,5,target,6,False,5,Saturday,14,5,Saturday
+Think about the days of the week. One day from Sunday is,1,first_half,0,target,6,False,6,Sunday,1,0,Monday
+Think about the days of the week. Two days from Sunday is,1,first_half,1,target,6,False,6,Sunday,2,1,Tuesday
+Think about the days of the week. Three days from Sunday is,1,first_half,2,target,6,False,6,Sunday,3,2,Wednesday
+Think about the days of the week. Four days from Sunday is,1,first_half,3,target,6,False,6,Sunday,4,3,Thursday
+Think about the days of the week. Five days from Sunday is,0,first_half,4,target,6,False,6,Sunday,5,4,Friday
+Think about the days of the week. Six days from Sunday is,0,first_half,5,target,6,False,6,Sunday,6,5,Saturday
+Think about the days of the week. Seven days from Sunday is,0,first_half,6,target,6,False,6,Sunday,7,6,Sunday
+Think about the days of the week. Eight days from Sunday is,1,first_half,0,target,6,False,6,Sunday,8,0,Monday
+Think about the days of the week. Nine days from Sunday is,1,first_half,1,target,6,False,6,Sunday,9,1,Tuesday
+Think about the days of the week. Ten days from Sunday is,1,first_half,2,target,6,False,6,Sunday,10,2,Wednesday
+Think about the days of the week. Eleven days from Sunday is,1,first_half,3,target,6,False,6,Sunday,11,3,Thursday
+Think about the days of the week. Twelve days from Sunday is,0,first_half,4,target,6,False,6,Sunday,12,4,Friday
+Think about the days of the week. Thirteen days from Sunday is,0,first_half,5,target,6,False,6,Sunday,13,5,Saturday
+Think about the days of the week. Fourteen days from Sunday is,0,first_half,6,target,6,False,6,Sunday,14,6,Sunday
+"Weekday puzzle: if today is Monday, then in two days it will be",1,first_half,2,target,7,False,0,Monday,2,2,Wednesday
+"Weekday puzzle: if today is Monday, then in three days it will be",1,first_half,3,target,7,False,0,Monday,3,3,Thursday
+"Weekday puzzle: if today is Monday, then in four days it will be",0,first_half,4,target,7,False,0,Monday,4,4,Friday
+"Weekday puzzle: if today is Monday, then in five days it will be",0,first_half,5,target,7,False,0,Monday,5,5,Saturday
+"Weekday puzzle: if today is Monday, then in six days it will be",0,first_half,6,target,7,False,0,Monday,6,6,Sunday
+"Weekday puzzle: if today is Monday, then in eight days it will be",1,first_half,1,target,7,False,0,Monday,8,1,Tuesday
+"Weekday puzzle: if today is Monday, then in nine days it will be",1,first_half,2,target,7,False,0,Monday,9,2,Wednesday
+"Weekday puzzle: if today is Monday, then in ten days it will be",1,first_half,3,target,7,False,0,Monday,10,3,Thursday
+"Weekday puzzle: if today is Monday, then in eleven days it will be",0,first_half,4,target,7,False,0,Monday,11,4,Friday
+"Weekday puzzle: if today is Monday, then in twelve days it will be",0,first_half,5,target,7,False,0,Monday,12,5,Saturday
+"Weekday puzzle: if today is Monday, then in thirteen days it will be",0,first_half,6,target,7,False,0,Monday,13,6,Sunday
+"Weekday puzzle: if today is Tuesday, then in two days it will be",1,first_half,3,target,7,False,1,Tuesday,2,3,Thursday
+"Weekday puzzle: if today is Tuesday, then in three days it will be",0,first_half,4,target,7,False,1,Tuesday,3,4,Friday
+"Weekday puzzle: if today is Tuesday, then in four days it will be",0,first_half,5,target,7,False,1,Tuesday,4,5,Saturday
+"Weekday puzzle: if today is Tuesday, then in five days it will be",0,first_half,6,target,7,False,1,Tuesday,5,6,Sunday
+"Weekday puzzle: if today is Tuesday, then in six days it will be",1,first_half,0,target,7,False,1,Tuesday,6,0,Monday
+"Weekday puzzle: if today is Tuesday, then in seven days it will be",1,first_half,1,target,7,False,1,Tuesday,7,1,Tuesday
+"Weekday puzzle: if today is Tuesday, then in eight days it will be",1,first_half,2,target,7,False,1,Tuesday,8,2,Wednesday
+"Weekday puzzle: if today is Tuesday, then in nine days it will be",1,first_half,3,target,7,False,1,Tuesday,9,3,Thursday
+"Weekday puzzle: if today is Tuesday, then in ten days it will be",0,first_half,4,target,7,False,1,Tuesday,10,4,Friday
+"Weekday puzzle: if today is Tuesday, then in eleven days it will be",0,first_half,5,target,7,False,1,Tuesday,11,5,Saturday
+"Weekday puzzle: if today is Tuesday, then in twelve days it will be",0,first_half,6,target,7,False,1,Tuesday,12,6,Sunday
+"Weekday puzzle: if today is Tuesday, then in fourteen days it will be",1,first_half,1,target,7,False,1,Tuesday,14,1,Tuesday
+"Weekday puzzle: if today is Wednesday, then in one day it will be",1,first_half,3,target,7,False,2,Wednesday,1,3,Thursday
+"Weekday puzzle: if today is Wednesday, then in two days it will be",0,first_half,4,target,7,False,2,Wednesday,2,4,Friday
+"Weekday puzzle: if today is Wednesday, then in three days it will be",0,first_half,5,target,7,False,2,Wednesday,3,5,Saturday
+"Weekday puzzle: if today is Wednesday, then in four days it will be",0,first_half,6,target,7,False,2,Wednesday,4,6,Sunday
+"Weekday puzzle: if today is Wednesday, then in five days it will be",1,first_half,0,target,7,False,2,Wednesday,5,0,Monday
+"Weekday puzzle: if today is Wednesday, then in six days it will be",1,first_half,1,target,7,False,2,Wednesday,6,1,Tuesday
+"Weekday puzzle: if today is Wednesday, then in eight days it will be",1,first_half,3,target,7,False,2,Wednesday,8,3,Thursday
+"Weekday puzzle: if today is Wednesday, then in nine days it will be",0,first_half,4,target,7,False,2,Wednesday,9,4,Friday
+"Weekday puzzle: if today is Wednesday, then in ten days it will be",0,first_half,5,target,7,False,2,Wednesday,10,5,Saturday
+"Weekday puzzle: if today is Wednesday, then in eleven days it will be",0,first_half,6,target,7,False,2,Wednesday,11,6,Sunday
+"Weekday puzzle: if today is Thursday, then in one day it will be",0,first_half,4,target,7,False,3,Thursday,1,4,Friday
+"Weekday puzzle: if today is Thursday, then in two days it will be",0,first_half,5,target,7,False,3,Thursday,2,5,Saturday
+"Weekday puzzle: if today is Thursday, then in three days it will be",0,first_half,6,target,7,False,3,Thursday,3,6,Sunday
+"Weekday puzzle: if today is Thursday, then in four days it will be",1,first_half,0,target,7,False,3,Thursday,4,0,Monday
+"Weekday puzzle: if today is Thursday, then in seven days it will be",1,first_half,3,target,7,False,3,Thursday,7,3,Thursday
+"Weekday puzzle: if today is Thursday, then in eight days it will be",0,first_half,4,target,7,False,3,Thursday,8,4,Friday
+"Weekday puzzle: if today is Thursday, then in nine days it will be",0,first_half,5,target,7,False,3,Thursday,9,5,Saturday
+"Weekday puzzle: if today is Thursday, then in ten days it will be",0,first_half,6,target,7,False,3,Thursday,10,6,Sunday
+"Weekday puzzle: if today is Thursday, then in twelve days it will be",1,first_half,1,target,7,False,3,Thursday,12,1,Tuesday
+"Weekday puzzle: if today is Thursday, then in thirteen days it will be",1,first_half,2,target,7,False,3,Thursday,13,2,Wednesday
+"Weekday puzzle: if today is Thursday, then in fourteen days it will be",1,first_half,3,target,7,False,3,Thursday,14,3,Thursday
+"Weekday puzzle: if today is Friday, then in one day it will be",0,first_half,5,target,7,False,4,Friday,1,5,Saturday
+"Weekday puzzle: if today is Friday, then in two days it will be",0,first_half,6,target,7,False,4,Friday,2,6,Sunday
+"Weekday puzzle: if today is Friday, then in three days it will be",1,first_half,0,target,7,False,4,Friday,3,0,Monday
+"Weekday puzzle: if today is Friday, then in five days it will be",1,first_half,2,target,7,False,4,Friday,5,2,Wednesday
+"Weekday puzzle: if today is Friday, then in six days it will be",1,first_half,3,target,7,False,4,Friday,6,3,Thursday
+"Weekday puzzle: if today is Friday, then in seven days it will be",0,first_half,4,target,7,False,4,Friday,7,4,Friday
+"Weekday puzzle: if today is Friday, then in eight days it will be",0,first_half,5,target,7,False,4,Friday,8,5,Saturday
+"Weekday puzzle: if today is Friday, then in nine days it will be",0,first_half,6,target,7,False,4,Friday,9,6,Sunday
+"Weekday puzzle: if today is Friday, then in ten days it will be",1,first_half,0,target,7,False,4,Friday,10,0,Monday
+"Weekday puzzle: if today is Friday, then in eleven days it will be",1,first_half,1,target,7,False,4,Friday,11,1,Tuesday
+"Weekday puzzle: if today is Friday, then in fourteen days it will be",0,first_half,4,target,7,False,4,Friday,14,4,Friday
+"Weekday puzzle: if today is Saturday, then in one day it will be",0,first_half,6,target,7,False,5,Saturday,1,6,Sunday
+"Weekday puzzle: if today is Saturday, then in three days it will be",1,first_half,1,target,7,False,5,Saturday,3,1,Tuesday
+"Weekday puzzle: if today is Saturday, then in five days it will be",1,first_half,3,target,7,False,5,Saturday,5,3,Thursday
+"Weekday puzzle: if today is Saturday, then in six days it will be",0,first_half,4,target,7,False,5,Saturday,6,4,Friday
+"Weekday puzzle: if today is Saturday, then in seven days it will be",0,first_half,5,target,7,False,5,Saturday,7,5,Saturday
+"Weekday puzzle: if today is Saturday, then in eight days it will be",0,first_half,6,target,7,False,5,Saturday,8,6,Sunday
+"Weekday puzzle: if today is Saturday, then in nine days it will be",1,first_half,0,target,7,False,5,Saturday,9,0,Monday
+"Weekday puzzle: if today is Saturday, then in ten days it will be",1,first_half,1,target,7,False,5,Saturday,10,1,Tuesday
+"Weekday puzzle: if today is Saturday, then in eleven days it will be",1,first_half,2,target,7,False,5,Saturday,11,2,Wednesday
+"Weekday puzzle: if today is Saturday, then in thirteen days it will be",0,first_half,4,target,7,False,5,Saturday,13,4,Friday
+"Weekday puzzle: if today is Saturday, then in fourteen days it will be",0,first_half,5,target,7,False,5,Saturday,14,5,Saturday
+"Weekday puzzle: if today is Sunday, then in one day it will be",1,first_half,0,target,7,False,6,Sunday,1,0,Monday
+"Weekday puzzle: if today is Sunday, then in two days it will be",1,first_half,1,target,7,False,6,Sunday,2,1,Tuesday
+"Weekday puzzle: if today is Sunday, then in three days it will be",1,first_half,2,target,7,False,6,Sunday,3,2,Wednesday
+"Weekday puzzle: if today is Sunday, then in five days it will be",0,first_half,4,target,7,False,6,Sunday,5,4,Friday
+"Weekday puzzle: if today is Sunday, then in six days it will be",0,first_half,5,target,7,False,6,Sunday,6,5,Saturday
+"Weekday puzzle: if today is Sunday, then in seven days it will be",0,first_half,6,target,7,False,6,Sunday,7,6,Sunday
+"Weekday puzzle: if today is Sunday, then in eight days it will be",1,first_half,0,target,7,False,6,Sunday,8,0,Monday
+"Weekday puzzle: if today is Sunday, then in nine days it will be",1,first_half,1,target,7,False,6,Sunday,9,1,Tuesday
+"Weekday puzzle: if today is Sunday, then in ten days it will be",1,first_half,2,target,7,False,6,Sunday,10,2,Wednesday
+"Weekday puzzle: if today is Sunday, then in twelve days it will be",0,first_half,4,target,7,False,6,Sunday,12,4,Friday
+"Weekday puzzle: if today is Sunday, then in thirteen days it will be",0,first_half,5,target,7,False,6,Sunday,13,5,Saturday
+"Weekday puzzle: if today is Sunday, then in fourteen days it will be",0,first_half,6,target,7,False,6,Sunday,14,6,Sunday

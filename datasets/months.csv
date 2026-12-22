@@ -1,0 +1,577 @@
+statement,label,label_alternating,label_first_half,group,concept,template_id
+The conference will take place in January,1,1,1,0,January,0
+The conference will take place in February,0,0,1,1,February,0
+The conference will take place in March,1,1,1,2,March,0
+The conference will take place in April,0,0,1,3,April,0
+The conference will take place in May,1,1,1,4,May,0
+The conference will take place in June,0,0,1,5,June,0
+The conference will take place in July,1,1,0,6,July,0
+The conference will take place in August,0,0,0,7,August,0
+The conference will take place in September,1,1,0,8,September,0
+The conference will take place in October,0,0,0,9,October,0
+The conference will take place in November,1,1,0,10,November,0
+The conference will take place in December,0,0,0,11,December,0
+My birthday is in January,1,1,1,0,January,1
+My birthday is in February,0,0,1,1,February,1
+My birthday is in March,1,1,1,2,March,1
+My birthday is in April,0,0,1,3,April,1
+My birthday is in May,1,1,1,4,May,1
+My birthday is in June,0,0,1,5,June,1
+My birthday is in July,1,1,0,6,July,1
+My birthday is in August,0,0,0,7,August,1
+My birthday is in September,1,1,0,8,September,1
+My birthday is in October,0,0,0,9,October,1
+My birthday is in November,1,1,0,10,November,1
+My birthday is in December,0,0,0,11,December,1
+We moved into the new apartment in January,1,1,1,0,January,2
+We moved into the new apartment in February,0,0,1,1,February,2
+We moved into the new apartment in March,1,1,1,2,March,2
+We moved into the new apartment in April,0,0,1,3,April,2
+We moved into the new apartment in May,1,1,1,4,May,2
+We moved into the new apartment in June,0,0,1,5,June,2
+We moved into the new apartment in July,1,1,0,6,July,2
+We moved into the new apartment in August,0,0,0,7,August,2
+We moved into the new apartment in September,1,1,0,8,September,2
+We moved into the new apartment in October,0,0,0,9,October,2
+We moved into the new apartment in November,1,1,0,10,November,2
+We moved into the new apartment in December,0,0,0,11,December,2
+The report was published in January,1,1,1,0,January,3
+The report was published in February,0,0,1,1,February,3
+The report was published in March,1,1,1,2,March,3
+The report was published in April,0,0,1,3,April,3
+The report was published in May,1,1,1,4,May,3
+The report was published in June,0,0,1,5,June,3
+The report was published in July,1,1,0,6,July,3
+The report was published in August,0,0,0,7,August,3
+The report was published in September,1,1,0,8,September,3
+The report was published in October,0,0,0,9,October,3
+The report was published in November,1,1,0,10,November,3
+The report was published in December,0,0,0,11,December,3
+The harvest usually begins in January,1,1,1,0,January,4
+The harvest usually begins in February,0,0,1,1,February,4
+The harvest usually begins in March,1,1,1,2,March,4
+The harvest usually begins in April,0,0,1,3,April,4
+The harvest usually begins in May,1,1,1,4,May,4
+The harvest usually begins in June,0,0,1,5,June,4
+The harvest usually begins in July,1,1,0,6,July,4
+The harvest usually begins in August,0,0,0,7,August,4
+The harvest usually begins in September,1,1,0,8,September,4
+The harvest usually begins in October,0,0,0,9,October,4
+The harvest usually begins in November,1,1,0,10,November,4
+The harvest usually begins in December,0,0,0,11,December,4
+Her contract ends in January,1,1,1,0,January,5
+Her contract ends in February,0,0,1,1,February,5
+Her contract ends in March,1,1,1,2,March,5
+Her contract ends in April,0,0,1,3,April,5
+Her contract ends in May,1,1,1,4,May,5
+Her contract ends in June,0,0,1,5,June,5
+Her contract ends in July,1,1,0,6,July,5
+Her contract ends in August,0,0,0,7,August,5
+Her contract ends in September,1,1,0,8,September,5
+Her contract ends in October,0,0,0,9,October,5
+Her contract ends in November,1,1,0,10,November,5
+Her contract ends in December,0,0,0,11,December,5
+The festival is always held in January,1,1,1,0,January,6
+The festival is always held in February,0,0,1,1,February,6
+The festival is always held in March,1,1,1,2,March,6
+The festival is always held in April,0,0,1,3,April,6
+The festival is always held in May,1,1,1,4,May,6
+The festival is always held in June,0,0,1,5,June,6
+The festival is always held in July,1,1,0,6,July,6
+The festival is always held in August,0,0,0,7,August,6
+The festival is always held in September,1,1,0,8,September,6
+The festival is always held in October,0,0,0,9,October,6
+The festival is always held in November,1,1,0,10,November,6
+The festival is always held in December,0,0,0,11,December,6
+They got married in January,1,1,1,0,January,7
+They got married in February,0,0,1,1,February,7
+They got married in March,1,1,1,2,March,7
+They got married in April,0,0,1,3,April,7
+They got married in May,1,1,1,4,May,7
+They got married in June,0,0,1,5,June,7
+They got married in July,1,1,0,6,July,7
+They got married in August,0,0,0,7,August,7
+They got married in September,1,1,0,8,September,7
+They got married in October,0,0,0,9,October,7
+They got married in November,1,1,0,10,November,7
+They got married in December,0,0,0,11,December,7
+The project deadline was moved to January,1,1,1,0,January,8
+The project deadline was moved to February,0,0,1,1,February,8
+The project deadline was moved to March,1,1,1,2,March,8
+The project deadline was moved to April,0,0,1,3,April,8
+The project deadline was moved to May,1,1,1,4,May,8
+The project deadline was moved to June,0,0,1,5,June,8
+The project deadline was moved to July,1,1,0,6,July,8
+The project deadline was moved to August,0,0,0,7,August,8
+The project deadline was moved to September,1,1,0,8,September,8
+The project deadline was moved to October,0,0,0,9,October,8
+The project deadline was moved to November,1,1,0,10,November,8
+The project deadline was moved to December,0,0,0,11,December,8
+The museum reopens in January,1,1,1,0,January,9
+The museum reopens in February,0,0,1,1,February,9
+The museum reopens in March,1,1,1,2,March,9
+The museum reopens in April,0,0,1,3,April,9
+The museum reopens in May,1,1,1,4,May,9
+The museum reopens in June,0,0,1,5,June,9
+The museum reopens in July,1,1,0,6,July,9
+The museum reopens in August,0,0,0,7,August,9
+The museum reopens in September,1,1,0,8,September,9
+The museum reopens in October,0,0,0,9,October,9
+The museum reopens in November,1,1,0,10,November,9
+The museum reopens in December,0,0,0,11,December,9
+Our vacation is planned for January,1,1,1,0,January,10
+Our vacation is planned for February,0,0,1,1,February,10
+Our vacation is planned for March,1,1,1,2,March,10
+Our vacation is planned for April,0,0,1,3,April,10
+Our vacation is planned for May,1,1,1,4,May,10
+Our vacation is planned for June,0,0,1,5,June,10
+Our vacation is planned for July,1,1,0,6,July,10
+Our vacation is planned for August,0,0,0,7,August,10
+Our vacation is planned for September,1,1,0,8,September,10
+Our vacation is planned for October,0,0,0,9,October,10
+Our vacation is planned for November,1,1,0,10,November,10
+Our vacation is planned for December,0,0,0,11,December,10
+The new semester starts in January,1,1,1,0,January,11
+The new semester starts in February,0,0,1,1,February,11
+The new semester starts in March,1,1,1,2,March,11
+The new semester starts in April,0,0,1,3,April,11
+The new semester starts in May,1,1,1,4,May,11
+The new semester starts in June,0,0,1,5,June,11
+The new semester starts in July,1,1,0,6,July,11
+The new semester starts in August,0,0,0,7,August,11
+The new semester starts in September,1,1,0,8,September,11
+The new semester starts in October,0,0,0,9,October,11
+The new semester starts in November,1,1,0,10,November,11
+The new semester starts in December,0,0,0,11,December,11
+The bridge was completed in January,1,1,1,0,January,12
+The bridge was completed in February,0,0,1,1,February,12
+The bridge was completed in March,1,1,1,2,March,12
+The bridge was completed in April,0,0,1,3,April,12
+The bridge was completed in May,1,1,1,4,May,12
+The bridge was completed in June,0,0,1,5,June,12
+The bridge was completed in July,1,1,0,6,July,12
+The bridge was completed in August,0,0,0,7,August,12
+The bridge was completed in September,1,1,0,8,September,12
+The bridge was completed in October,0,0,0,9,October,12
+The bridge was completed in November,1,1,0,10,November,12
+The bridge was completed in December,0,0,0,11,December,12
+Ticket sales open in January,1,1,1,0,January,13
+Ticket sales open in February,0,0,1,1,February,13
+Ticket sales open in March,1,1,1,2,March,13
+Ticket sales open in April,0,0,1,3,April,13
+Ticket sales open in May,1,1,1,4,May,13
+Ticket sales open in June,0,0,1,5,June,13
+Ticket sales open in July,1,1,0,6,July,13
+Ticket sales open in August,0,0,0,7,August,13
+Ticket sales open in September,1,1,0,8,September,13
+Ticket sales open in October,0,0,0,9,October,13
+Ticket sales open in November,1,1,0,10,November,13
+Ticket sales open in December,0,0,0,11,December,13
+The company was founded in January,1,1,1,0,January,14
+The company was founded in February,0,0,1,1,February,14
+The company was founded in March,1,1,1,2,March,14
+The company was founded in April,0,0,1,3,April,14
+The company was founded in May,1,1,1,4,May,14
+The company was founded in June,0,0,1,5,June,14
+The company was founded in July,1,1,0,6,July,14
+The company was founded in August,0,0,0,7,August,14
+The company was founded in September,1,1,0,8,September,14
+The company was founded in October,0,0,0,9,October,14
+The company was founded in November,1,1,0,10,November,14
+The company was founded in December,0,0,0,11,December,14
+I last saw him in January,1,1,1,0,January,15
+I last saw him in February,0,0,1,1,February,15
+I last saw him in March,1,1,1,2,March,15
+I last saw him in April,0,0,1,3,April,15
+I last saw him in May,1,1,1,4,May,15
+I last saw him in June,0,0,1,5,June,15
+I last saw him in July,1,1,0,6,July,15
+I last saw him in August,0,0,0,7,August,15
+I last saw him in September,1,1,0,8,September,15
+I last saw him in October,0,0,0,9,October,15
+I last saw him in November,1,1,0,10,November,15
+I last saw him in December,0,0,0,11,December,15
+The software update ships in January,1,1,1,0,January,16
+The software update ships in February,0,0,1,1,February,16
+The software update ships in March,1,1,1,2,March,16
+The software update ships in April,0,0,1,3,April,16
+The software update ships in May,1,1,1,4,May,16
+The software update ships in June,0,0,1,5,June,16
+The software update ships in July,1,1,0,6,July,16
+The software update ships in August,0,0,0,7,August,16
+The software update ships in September,1,1,0,8,September,16
+The software update ships in October,0,0,0,9,October,16
+The software update ships in November,1,1,0,10,November,16
+The software update ships in December,0,0,0,11,December,16
+Rent increases take effect in January,1,1,1,0,January,17
+Rent increases take effect in February,0,0,1,1,February,17
+Rent increases take effect in March,1,1,1,2,March,17
+Rent increases take effect in April,0,0,1,3,April,17
+Rent increases take effect in May,1,1,1,4,May,17
+Rent increases take effect in June,0,0,1,5,June,17
+Rent increases take effect in July,1,1,0,6,July,17
+Rent increases take effect in August,0,0,0,7,August,17
+Rent increases take effect in September,1,1,0,8,September,17
+Rent increases take effect in October,0,0,0,9,October,17
+Rent increases take effect in November,1,1,0,10,November,17
+Rent increases take effect in December,0,0,0,11,December,17
+The elections are scheduled for January,1,1,1,0,January,18
+The elections are scheduled for February,0,0,1,1,February,18
+The elections are scheduled for March,1,1,1,2,March,18
+The elections are scheduled for April,0,0,1,3,April,18
+The elections are scheduled for May,1,1,1,4,May,18
+The elections are scheduled for June,0,0,1,5,June,18
+The elections are scheduled for July,1,1,0,6,July,18
+The elections are scheduled for August,0,0,0,7,August,18
+The elections are scheduled for September,1,1,0,8,September,18
+The elections are scheduled for October,0,0,0,9,October,18
+The elections are scheduled for November,1,1,0,10,November,18
+The elections are scheduled for December,0,0,0,11,December,18
+The baby is due in January,1,1,1,0,January,19
+The baby is due in February,0,0,1,1,February,19
+The baby is due in March,1,1,1,2,March,19
+The baby is due in April,0,0,1,3,April,19
+The baby is due in May,1,1,1,4,May,19
+The baby is due in June,0,0,1,5,June,19
+The baby is due in July,1,1,0,6,July,19
+The baby is due in August,0,0,0,7,August,19
+The baby is due in September,1,1,0,8,September,19
+The baby is due in October,0,0,0,9,October,19
+The baby is due in November,1,1,0,10,November,19
+The baby is due in December,0,0,0,11,December,19
+The trial begins in January,1,1,1,0,January,20
+The trial begins in February,0,0,1,1,February,20
+The trial begins in March,1,1,1,2,March,20
+The trial begins in April,0,0,1,3,April,20
+The trial begins in May,1,1,1,4,May,20
+The trial begins in June,0,0,1,5,June,20
+The trial begins in July,1,1,0,6,July,20
+The trial begins in August,0,0,0,7,August,20
+The trial begins in September,1,1,0,8,September,20
+The trial begins in October,0,0,0,9,October,20
+The trial begins in November,1,1,0,10,November,20
+The trial begins in December,0,0,0,11,December,20
+Prices usually drop in January,1,1,1,0,January,21
+Prices usually drop in February,0,0,1,1,February,21
+Prices usually drop in March,1,1,1,2,March,21
+Prices usually drop in April,0,0,1,3,April,21
+Prices usually drop in May,1,1,1,4,May,21
+Prices usually drop in June,0,0,1,5,June,21
+Prices usually drop in July,1,1,0,6,July,21
+Prices usually drop in August,0,0,0,7,August,21
+Prices usually drop in September,1,1,0,8,September,21
+Prices usually drop in October,0,0,0,9,October,21
+Prices usually drop in November,1,1,0,10,November,21
+Prices usually drop in December,0,0,0,11,December,21
+The garden looks best in January,1,1,1,0,January,22
+The garden looks best in February,0,0,1,1,February,22
+The garden looks best in March,1,1,1,2,March,22
+The garden looks best in April,0,0,1,3,April,22
+The garden looks best in May,1,1,1,4,May,22
+The garden looks best in June,0,0,1,5,June,22
+The garden looks best in July,1,1,0,6,July,22
+The garden looks best in August,0,0,0,7,August,22
+The garden looks best in September,1,1,0,8,September,22
+The garden looks best in October,0,0,0,9,October,22
+The garden looks best in November,1,1,0,10,November,22
+The garden looks best in December,0,0,0,11,December,22
+We renewed the lease in January,1,1,1,0,January,23
+We renewed the lease in February,0,0,1,1,February,23
+We renewed the lease in March,1,1,1,2,March,23
+We renewed the lease in April,0,0,1,3,April,23
+We renewed the lease in May,1,1,1,4,May,23
+We renewed the lease in June,0,0,1,5,June,23
+We renewed the lease in July,1,1,0,6,July,23
+We renewed the lease in August,0,0,0,7,August,23
+We renewed the lease in September,1,1,0,8,September,23
+We renewed the lease in October,0,0,0,9,October,23
+We renewed the lease in November,1,1,0,10,November,23
+We renewed the lease in December,0,0,0,11,December,23
+The exhibition closes in January,1,1,1,0,January,24
+The exhibition closes in February,0,0,1,1,February,24
+The exhibition closes in March,1,1,1,2,March,24
+The exhibition closes in April,0,0,1,3,April,24
+The exhibition closes in May,1,1,1,4,May,24
+The exhibition closes in June,0,0,1,5,June,24
+The exhibition closes in July,1,1,0,6,July,24
+The exhibition closes in August,0,0,0,7,August,24
+The exhibition closes in September,1,1,0,8,September,24
+The exhibition closes in October,0,0,0,9,October,24
+The exhibition closes in November,1,1,0,10,November,24
+The exhibition closes in December,0,0,0,11,December,24
+The ship left the harbor in January,1,1,1,0,January,25
+The ship left the harbor in February,0,0,1,1,February,25
+The ship left the harbor in March,1,1,1,2,March,25
+The ship left the harbor in April,0,0,1,3,April,25
+The ship left the harbor in May,1,1,1,4,May,25
+The ship left the harbor in June,0,0,1,5,June,25
+The ship left the harbor in July,1,1,0,6,July,25
+The ship left the harbor in August,0,0,0,7,August,25
+The ship left the harbor in September,1,1,0,8,September,25
+The ship left the harbor in October,0,0,0,9,October,25
+The ship left the harbor in November,1,1,0,10,November,25
+The ship left the harbor in December,0,0,0,11,December,25
+Registration closes at the end of January,1,1,1,0,January,26
+Registration closes at the end of February,0,0,1,1,February,26
+Registration closes at the end of March,1,1,1,2,March,26
+Registration closes at the end of April,0,0,1,3,April,26
+Registration closes at the end of May,1,1,1,4,May,26
+Registration closes at the end of June,0,0,1,5,June,26
+Registration closes at the end of July,1,1,0,6,July,26
+Registration closes at the end of August,0,0,0,7,August,26
+Registration closes at the end of September,1,1,0,8,September,26
+Registration closes at the end of October,0,0,0,9,October,26
+Registration closes at the end of November,1,1,0,10,November,26
+Registration closes at the end of December,0,0,0,11,December,26
+The first snow fell in January,1,1,1,0,January,27
+The first snow fell in February,0,0,1,1,February,27
+The first snow fell in March,1,1,1,2,March,27
+The first snow fell in April,0,0,1,3,April,27
+The first snow fell in May,1,1,1,4,May,27
+The first snow fell in June,0,0,1,5,June,27
+The first snow fell in July,1,1,0,6,July,27
+The first snow fell in August,0,0,0,7,August,27
+The first snow fell in September,1,1,0,8,September,27
+The first snow fell in October,0,0,0,9,October,27
+The first snow fell in November,1,1,0,10,November,27
+The first snow fell in December,0,0,0,11,December,27
+The audit is planned for January,1,1,1,0,January,28
+The audit is planned for February,0,0,1,1,February,28
+The audit is planned for March,1,1,1,2,March,28
+The audit is planned for April,0,0,1,3,April,28
+The audit is planned for May,1,1,1,4,May,28
+The audit is planned for June,0,0,1,5,June,28
+The audit is planned for July,1,1,0,6,July,28
+The audit is planned for August,0,0,0,7,August,28
+The audit is planned for September,1,1,0,8,September,28
+The audit is planned for October,0,0,0,9,October,28
+The audit is planned for November,1,1,0,10,November,28
+The audit is planned for December,0,0,0,11,December,28
+Her book comes out in January,1,1,1,0,January,29
+Her book comes out in February,0,0,1,1,February,29
+Her book comes out in March,1,1,1,2,March,29
+Her book comes out in April,0,0,1,3,April,29
+Her book comes out in May,1,1,1,4,May,29
+Her book comes out in June,0,0,1,5,June,29
+Her book comes out in July,1,1,0,6,July,29
+Her book comes out in August,0,0,0,7,August,29
+Her book comes out in September,1,1,0,8,September,29
+Her book comes out in October,0,0,0,9,October,29
+Her book comes out in November,1,1,0,10,November,29
+Her book comes out in December,0,0,0,11,December,29
+The game was released in January,1,1,1,0,January,30
+The game was released in February,0,0,1,1,February,30
+The game was released in March,1,1,1,2,March,30
+The game was released in April,0,0,1,3,April,30
+The game was released in May,1,1,1,4,May,30
+The game was released in June,0,0,1,5,June,30
+The game was released in July,1,1,0,6,July,30
+The game was released in August,0,0,0,7,August,30
+The game was released in September,1,1,0,8,September,30
+The game was released in October,0,0,0,9,October,30
+The game was released in November,1,1,0,10,November,30
+The game was released in December,0,0,0,11,December,30
+Construction will resume in January,1,1,1,0,January,31
+Construction will resume in February,0,0,1,1,February,31
+Construction will resume in March,1,1,1,2,March,31
+Construction will resume in April,0,0,1,3,April,31
+Construction will resume in May,1,1,1,4,May,31
+Construction will resume in June,0,0,1,5,June,31
+Construction will resume in July,1,1,0,6,July,31
+Construction will resume in August,0,0,0,7,August,31
+Construction will resume in September,1,1,0,8,September,31
+Construction will resume in October,0,0,0,9,October,31
+Construction will resume in November,1,1,0,10,November,31
+Construction will resume in December,0,0,0,11,December,31
+The team meets again in January,1,1,1,0,January,32
+The team meets again in February,0,0,1,1,February,32
+The team meets again in March,1,1,1,2,March,32
+The team meets again in April,0,0,1,3,April,32
+The team meets again in May,1,1,1,4,May,32
+The team meets again in June,0,0,1,5,June,32
+The team meets again in July,1,1,0,6,July,32
+The team meets again in August,0,0,0,7,August,32
+The team meets again in September,1,1,0,8,September,32
+The team meets again in October,0,0,0,9,October,32
+The team meets again in November,1,1,0,10,November,32
+The team meets again in December,0,0,0,11,December,32
+His flight is booked for January,1,1,1,0,January,33
+His flight is booked for February,0,0,1,1,February,33
+His flight is booked for March,1,1,1,2,March,33
+His flight is booked for April,0,0,1,3,April,33
+His flight is booked for May,1,1,1,4,May,33
+His flight is booked for June,0,0,1,5,June,33
+His flight is booked for July,1,1,0,6,July,33
+His flight is booked for August,0,0,0,7,August,33
+His flight is booked for September,1,1,0,8,September,33
+His flight is booked for October,0,0,0,9,October,33
+His flight is booked for November,1,1,0,10,November,33
+His flight is booked for December,0,0,0,11,December,33
+The tax return is due in January,1,1,1,0,January,34
+The tax return is due in February,0,0,1,1,February,34
+The tax return is due in March,1,1,1,2,March,34
+The tax return is due in April,0,0,1,3,April,34
+The tax return is due in May,1,1,1,4,May,34
+The tax return is due in June,0,0,1,5,June,34
+The tax return is due in July,1,1,0,6,July,34
+The tax return is due in August,0,0,0,7,August,34
+The tax return is due in September,1,1,0,8,September,34
+The tax return is due in October,0,0,0,9,October,34
+The tax return is due in November,1,1,0,10,November,34
+The tax return is due in December,0,0,0,11,December,34
+The orchestra tours Europe in January,1,1,1,0,January,35
+The orchestra tours Europe in February,0,0,1,1,February,35
+The orchestra tours Europe in March,1,1,1,2,March,35
+The orchestra tours Europe in April,0,0,1,3,April,35
+The orchestra tours Europe in May,1,1,1,4,May,35
+The orchestra tours Europe in June,0,0,1,5,June,35
+The orchestra tours Europe in July,1,1,0,6,July,35
+The orchestra tours Europe in August,0,0,0,7,August,35
+The orchestra tours Europe in September,1,1,0,8,September,35
+The orchestra tours Europe in October,0,0,0,9,October,35
+The orchestra tours Europe in November,1,1,0,10,November,35
+The orchestra tours Europe in December,0,0,0,11,December,35
+The policy changes in January,1,1,1,0,January,36
+The policy changes in February,0,0,1,1,February,36
+The policy changes in March,1,1,1,2,March,36
+The policy changes in April,0,0,1,3,April,36
+The policy changes in May,1,1,1,4,May,36
+The policy changes in June,0,0,1,5,June,36
+The policy changes in July,1,1,0,6,July,36
+The policy changes in August,0,0,0,7,August,36
+The policy changes in September,1,1,0,8,September,36
+The policy changes in October,0,0,0,9,October,36
+The policy changes in November,1,1,0,10,November,36
+The policy changes in December,0,0,0,11,December,36
+Applications are reviewed in January,1,1,1,0,January,37
+Applications are reviewed in February,0,0,1,1,February,37
+Applications are reviewed in March,1,1,1,2,March,37
+Applications are reviewed in April,0,0,1,3,April,37
+Applications are reviewed in May,1,1,1,4,May,37
+Applications are reviewed in June,0,0,1,5,June,37
+Applications are reviewed in July,1,1,0,6,July,37
+Applications are reviewed in August,0,0,0,7,August,37
+Applications are reviewed in September,1,1,0,8,September,37
+Applications are reviewed in October,0,0,0,9,October,37
+Applications are reviewed in November,1,1,0,10,November,37
+Applications are reviewed in December,0,0,0,11,December,37
+The store opened in January,1,1,1,0,January,38
+The store opened in February,0,0,1,1,February,38
+The store opened in March,1,1,1,2,March,38
+The store opened in April,0,0,1,3,April,38
+The store opened in May,1,1,1,4,May,38
+The store opened in June,0,0,1,5,June,38
+The store opened in July,1,1,0,6,July,38
+The store opened in August,0,0,0,7,August,38
+The store opened in September,1,1,0,8,September,38
+The store opened in October,0,0,0,9,October,38
+The store opened in November,1,1,0,10,November,38
+The store opened in December,0,0,0,11,December,38
+The patch was merged in January,1,1,1,0,January,39
+The patch was merged in February,0,0,1,1,February,39
+The patch was merged in March,1,1,1,2,March,39
+The patch was merged in April,0,0,1,3,April,39
+The patch was merged in May,1,1,1,4,May,39
+The patch was merged in June,0,0,1,5,June,39
+The patch was merged in July,1,1,0,6,July,39
+The patch was merged in August,0,0,0,7,August,39
+The patch was merged in September,1,1,0,8,September,39
+The patch was merged in October,0,0,0,9,October,39
+The patch was merged in November,1,1,0,10,November,39
+The patch was merged in December,0,0,0,11,December,39
+The workshop is scheduled for January,1,1,1,0,January,40
+The workshop is scheduled for February,0,0,1,1,February,40
+The workshop is scheduled for March,1,1,1,2,March,40
+The workshop is scheduled for April,0,0,1,3,April,40
+The workshop is scheduled for May,1,1,1,4,May,40
+The workshop is scheduled for June,0,0,1,5,June,40
+The workshop is scheduled for July,1,1,0,6,July,40
+The workshop is scheduled for August,0,0,0,7,August,40
+The workshop is scheduled for September,1,1,0,8,September,40
+The workshop is scheduled for October,0,0,0,9,October,40
+The workshop is scheduled for November,1,1,0,10,November,40
+The workshop is scheduled for December,0,0,0,11,December,40
+Their anniversary is in January,1,1,1,0,January,41
+Their anniversary is in February,0,0,1,1,February,41
+Their anniversary is in March,1,1,1,2,March,41
+Their anniversary is in April,0,0,1,3,April,41
+Their anniversary is in May,1,1,1,4,May,41
+Their anniversary is in June,0,0,1,5,June,41
+Their anniversary is in July,1,1,0,6,July,41
+Their anniversary is in August,0,0,0,7,August,41
+Their anniversary is in September,1,1,0,8,September,41
+Their anniversary is in October,0,0,0,9,October,41
+Their anniversary is in November,1,1,0,10,November,41
+Their anniversary is in December,0,0,0,11,December,41
+The river floods every year in January,1,1,1,0,January,42
+The river floods every year in February,0,0,1,1,February,42
+The river floods every year in March,1,1,1,2,March,42
+The river floods every year in April,0,0,1,3,April,42
+The river floods every year in May,1,1,1,4,May,42
+The river floods every year in June,0,0,1,5,June,42
+The river floods every year in July,1,1,0,6,July,42
+The river floods every year in August,0,0,0,7,August,42
+The river floods every year in September,1,1,0,8,September,42
+The river floods every year in October,0,0,0,9,October,42
+The river floods every year in November,1,1,0,10,November,42
+The river floods every year in December,0,0,0,11,December,42
+The school play is in January,1,1,1,0,January,43
+The school play is in February,0,0,1,1,February,43
+The school play is in March,1,1,1,2,March,43
+The school play is in April,0,0,1,3,April,43
+The school play is in May,1,1,1,4,May,43
+The school play is in June,0,0,1,5,June,43
+The school play is in July,1,1,0,6,July,43
+The school play is in August,0,0,0,7,August,43
+The school play is in September,1,1,0,8,September,43
+The school play is in October,0,0,0,9,October,43
+The school play is in November,1,1,0,10,November,43
+The school play is in December,0,0,0,11,December,43
+We adopted the dog in January,1,1,1,0,January,44
+We adopted the dog in February,0,0,1,1,February,44
+We adopted the dog in March,1,1,1,2,March,44
+We adopted the dog in April,0,0,1,3,April,44
+We adopted the dog in May,1,1,1,4,May,44
+We adopted the dog in June,0,0,1,5,June,44
+We adopted the dog in July,1,1,0,6,July,44
+We adopted the dog in August,0,0,0,7,August,44
+We adopted the dog in September,1,1,0,8,September,44
+We adopted the dog in October,0,0,0,9,October,44
+We adopted the dog in November,1,1,0,10,November,44
+We adopted the dog in December,0,0,0,11,December,44
+The marathon takes place in January,1,1,1,0,January,45
+The marathon takes place in February,0,0,1,1,February,45
+The marathon takes place in March,1,1,1,2,March,45
+The marathon takes place in April,0,0,1,3,April,45
+The marathon takes place in May,1,1,1,4,May,45
+The marathon takes place in June,0,0,1,5,June,45
+The marathon takes place in July,1,1,0,6,July,45
+The marathon takes place in August,0,0,0,7,August,45
+The marathon takes place in September,1,1,0,8,September,45
+The marathon takes place in October,0,0,0,9,October,45
+The marathon takes place in November,1,1,0,10,November,45
+The marathon takes place in December,0,0,0,11,December,45
+The library extends its hours in January,1,1,1,0,January,46
+The library extends its hours in February,0,0,1,1,February,46
+The library extends its hours in March,1,1,1,2,March,46
+The library extends its hours in April,0,0,1,3,April,46
+The library extends its hours in May,1,1,1,4,May,46
+The library extends its hours in June,0,0,1,5,June,46
+The library extends its hours in July,1,1,0,6,July,46
+The library extends its hours in August,0,0,0,7,August,46
+The library extends its hours in September,1,1,0,8,September,46
+The library extends its hours in October,0,0,0,9,October,46
+The library extends its hours in November,1,1,0,10,November,46
+The library extends its hours in December,0,0,0,11,December,46
+The next release is planned for January,1,1,1,0,January,47
+The next release is planned for February,0,0,1,1,February,47
+The next release is planned for March,1,1,1,2,March,47
+The next release is planned for April,0,0,1,3,April,47
+The next release is planned for May,1,1,1,4,May,47
+The next release is planned for June,0,0,1,5,June,47
+The next release is planned for July,1,1,0,6,July,47
+The next release is planned for August,0,0,0,7,August,47
+The next release is planned for September,1,1,0,8,September,47
+The next release is planned for October,0,0,0,9,October,47
+The next release is planned for November,1,1,0,10,November,47
+The next release is planned for December,0,0,0,11,December,47

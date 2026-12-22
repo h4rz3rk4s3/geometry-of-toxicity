@@ -1,0 +1,1441 @@
+statement,label,start_month,offset,target_month,target_idx,template_id,pair_id
+Calendar arithmetic: One months after March is,0,March,1,April,3,1,March_1
+"If you count six months forward from March, the month is",0,March,6,September,8,4,March_6
+"Starting in October, advancing by nine months brings us to",1,October,9,July,6,3,October_9
+Let's do some calendar math. Six months from June is,1,June,6,December,11,0,June_6
+"If you count five months forward from May, the month is",0,May,5,October,9,4,May_5
+Add five months to September and you get,1,September,5,February,1,6,September_5
+"In calendar math, eleven months past August is",1,August,11,July,6,9,August_11
+"In calendar math, seven months past November is",1,November,7,June,5,9,November_7
+Moving ahead twelve months from April reaches,0,April,12,April,3,8,April_12
+Calendar arithmetic: Five months after September is,1,September,5,February,1,1,September_5
+"If you count two months forward from February, the month is",0,February,2,April,3,4,February_2
+Let's do some calendar math. Eight months from October is,1,October,8,June,5,0,October_8
+Moving ahead twelve months from June reaches,1,June,12,June,5,8,June_12
+Add five months to July and you get,1,July,5,December,11,6,July_5
+Let's do some calendar math. Ten months from December is,0,December,10,October,9,0,December_10
+"In calendar math, ten months past January is",0,January,10,November,10,9,January_10
+"If you count twelve months forward from October, the month is",0,October,12,October,9,4,October_12
+Going forward one months from April lands on,0,April,1,May,4,5,April_1
+"Counting forward on the calendar, Seven months after February is",0,February,7,September,8,2,February_7
+"Counting forward on the calendar, Three months after June is",0,June,3,September,8,2,June_3
+Moving ahead five months from April reaches,0,April,5,September,8,8,April_5
+"On the calendar, four months following February is",1,February,4,June,5,7,February_4
+"On the calendar, one months following December is",1,December,1,January,0,7,December_1
+"If you count nine months forward from April, the month is",1,April,9,January,0,4,April_9
+Going forward four months from September lands on,1,September,4,January,0,5,September_4
+Going forward three months from March lands on,1,March,3,June,5,5,March_3
+"If you count seven months forward from July, the month is",1,July,7,February,1,4,July_7
+"Counting forward on the calendar, Eight months after November is",1,November,8,July,6,2,November_8
+Let's do some calendar math. Four months from May is,0,May,4,September,8,0,May_4
+Calendar arithmetic: Seven months after November is,1,November,7,June,5,1,November_7
+Add seven months to March and you get,0,March,7,October,9,6,March_7
+"On the calendar, ten months following September is",1,September,10,July,6,7,September_10
+Add eight months to October and you get,1,October,8,June,5,6,October_8
+"If you count one months forward from June, the month is",1,June,1,July,6,4,June_1
+"Starting in September, advancing by eight months brings us to",0,September,8,May,4,3,September_8
+Going forward eight months from November lands on,1,November,8,July,6,5,November_8
+Let's do some calendar math. Two months from May is,1,May,2,July,6,0,May_2
+Calendar arithmetic: Eleven months after November is,0,November,11,October,9,1,November_11
+Moving ahead eight months from January reaches,0,January,8,September,8,8,January_8
+Let's do some calendar math. Six months from March is,0,March,6,September,8,0,March_6
+"Counting forward on the calendar, Eleven months after February is",1,February,11,January,0,2,February_11
+"On the calendar, one months following July is",1,July,1,August,7,7,July_1
+"Counting forward on the calendar, Eleven months after December is",0,December,11,November,10,2,December_11
+Calendar arithmetic: Twelve months after November is,0,November,12,November,10,1,November_12
+Going forward five months from May lands on,0,May,5,October,9,5,May_5
+"In calendar math, ten months past March is",1,March,10,January,0,9,March_10
+Let's do some calendar math. Eight months from June is,1,June,8,February,1,0,June_8
+Calendar arithmetic: One months after September is,0,September,1,October,9,1,September_1
+"In calendar math, one months past November is",1,November,1,December,11,9,November_1
+"Counting forward on the calendar, One months after April is",0,April,1,May,4,2,April_1
+"On the calendar, two months following September is",0,September,2,November,10,7,September_2
+"If you count ten months forward from February, the month is",1,February,10,December,11,4,February_10
+"In calendar math, nine months past July is",0,July,9,April,3,9,July_9
+Moving ahead ten months from February reaches,1,February,10,December,11,8,February_10
+"If you count one months forward from August, the month is",0,August,1,September,8,4,August_1
+Add ten months to April and you get,1,April,10,February,1,6,April_10
+"Counting forward on the calendar, Nine months after December is",0,December,9,September,8,2,December_9
+"On the calendar, eight months following June is",1,June,8,February,1,7,June_8
+Add three months to October and you get,1,October,3,January,0,6,October_3
+Let's do some calendar math. Four months from November is,0,November,4,March,2,0,November_4
+"Starting in September, advancing by seven months brings us to",0,September,7,April,3,3,September_7
+"In calendar math, four months past November is",0,November,4,March,2,9,November_4
+"In calendar math, twelve months past July is",1,July,12,July,6,9,July_12
+Calendar arithmetic: Ten months after August is,1,August,10,June,5,1,August_10
+"In calendar math, six months past November is",0,November,6,May,4,9,November_6
+Calendar arithmetic: Seven months after May is,1,May,7,December,11,1,May_7
+Moving ahead eleven months from October reaches,0,October,11,September,8,8,October_11
+Let's do some calendar math. Nine months from April is,1,April,9,January,0,0,April_9
+Add eleven months to July and you get,1,July,11,June,5,6,July_11
+"On the calendar, eleven months following August is",1,August,11,July,6,7,August_11
+Going forward two months from July lands on,0,July,2,September,8,5,July_2
+"Counting forward on the calendar, Six months after June is",1,June,6,December,11,2,June_6
+Going forward eight months from June lands on,1,June,8,February,1,5,June_8
+Let's do some calendar math. Five months from July is,1,July,5,December,11,0,July_5
+"Counting forward on the calendar, Ten months after January is",0,January,10,November,10,2,January_10
+"Counting forward on the calendar, Eleven months after July is",1,July,11,June,5,2,July_11
+Moving ahead nine months from July reaches,0,July,9,April,3,8,July_9
+"Starting in April, advancing by eleven months brings us to",0,April,11,March,2,3,April_11
+"If you count eleven months forward from April, the month is",0,April,11,March,2,4,April_11
+"If you count ten months forward from January, the month is",0,January,10,November,10,4,January_10
+"Counting forward on the calendar, Three months after August is",0,August,3,November,10,2,August_3
+Let's do some calendar math. Seven months from July is,1,July,7,February,1,0,July_7
+"If you count nine months forward from February, the month is",0,February,9,November,10,4,February_9
+"On the calendar, six months following July is",1,July,6,January,0,7,July_6
+Moving ahead two months from November reaches,1,November,2,January,0,8,November_2
+Moving ahead twelve months from July reaches,1,July,12,July,6,8,July_12
+Calendar arithmetic: Five months after July is,1,July,5,December,11,1,July_5
+Let's do some calendar math. Eleven months from June is,0,June,11,May,4,0,June_11
+Let's do some calendar math. Four months from February is,1,February,4,June,5,0,February_4
+"Counting forward on the calendar, Six months after December is",1,December,6,June,5,2,December_6
+"Counting forward on the calendar, Four months after February is",1,February,4,June,5,2,February_4
+"On the calendar, five months following February is",1,February,5,July,6,7,February_5
+"On the calendar, five months following April is",0,April,5,September,8,7,April_5
+"Starting in December, advancing by eight months brings us to",1,December,8,August,7,3,December_8
+"Counting forward on the calendar, Four months after December is",0,December,4,April,3,2,December_4
+"Counting forward on the calendar, Four months after November is",0,November,4,March,2,2,November_4
+"Counting forward on the calendar, Six months after November is",0,November,6,May,4,2,November_6
+Moving ahead six months from June reaches,1,June,6,December,11,8,June_6
+"On the calendar, one months following March is",0,March,1,April,3,7,March_1
+Calendar arithmetic: Eight months after March is,0,March,8,November,10,1,March_8
+"If you count eleven months forward from November, the month is",0,November,11,October,9,4,November_11
+"On the calendar, five months following October is",0,October,5,March,2,7,October_5
+Going forward twelve months from March lands on,0,March,12,March,2,5,March_12
+Calendar arithmetic: Two months after December is,1,December,2,February,1,1,December_2
+Going forward ten months from December lands on,0,December,10,October,9,5,December_10
+"If you count twelve months forward from February, the month is",1,February,12,February,1,4,February_12
+"In calendar math, four months past September is",1,September,4,January,0,9,September_4
+"Starting in April, advancing by four months brings us to",1,April,4,August,7,3,April_4
+"In calendar math, seven months past June is",1,June,7,January,0,9,June_7
+Going forward one months from January lands on,1,January,1,February,1,5,January_1
+"Counting forward on the calendar, Eleven months after June is",0,June,11,May,4,2,June_11
+Going forward nine months from August lands on,0,August,9,May,4,5,August_9
+"Starting in April, advancing by ten months brings us to",1,April,10,February,1,3,April_10
+"Counting forward on the calendar, Eight months after July is",0,July,8,March,2,2,July_8
+Add one months to August and you get,0,August,1,September,8,6,August_1
+Going forward seven months from August lands on,0,August,7,March,2,5,August_7
+"On the calendar, six months following October is",0,October,6,April,3,7,October_6
+"If you count four months forward from July, the month is",0,July,4,November,10,4,July_4
+Add ten months to February and you get,1,February,10,December,11,6,February_10
+Add four months to December and you get,0,December,4,April,3,6,December_4
+Calendar arithmetic: Four months after August is,1,August,4,December,11,1,August_4
+"Counting forward on the calendar, Ten months after February is",1,February,10,December,11,2,February_10
+Going forward eleven months from October lands on,0,October,11,September,8,5,October_11
+Let's do some calendar math. Eight months from April is,1,April,8,December,11,0,April_8
+Add two months to November and you get,1,November,2,January,0,6,November_2
+"Starting in July, advancing by eleven months brings us to",1,July,11,June,5,3,July_11
+Moving ahead ten months from April reaches,1,April,10,February,1,8,April_10
+"Starting in June, advancing by three months brings us to",0,June,3,September,8,3,June_3
+Let's do some calendar math. Six months from September is,0,September,6,March,2,0,September_6
+"If you count six months forward from November, the month is",0,November,6,May,4,4,November_6
+Going forward six months from December lands on,1,December,6,June,5,5,December_6
+Add seven months to October and you get,0,October,7,May,4,6,October_7
+"If you count ten months forward from April, the month is",1,April,10,February,1,4,April_10
+Going forward two months from April lands on,1,April,2,June,5,5,April_2
+Calendar arithmetic: One months after May is,1,May,1,June,5,1,May_1
+"Starting in July, advancing by three months brings us to",0,July,3,October,9,3,July_3
+"In calendar math, seven months past August is",0,August,7,March,2,9,August_7
+Calendar arithmetic: Eight months after September is,0,September,8,May,4,1,September_8
+"In calendar math, three months past December is",0,December,3,March,2,9,December_3
+"In calendar math, twelve months past November is",0,November,12,November,10,9,November_12
+"If you count eight months forward from May, the month is",1,May,8,January,0,4,May_8
+"If you count eight months forward from October, the month is",1,October,8,June,5,4,October_8
+"If you count eight months forward from September, the month is",0,September,8,May,4,4,September_8
+Calendar arithmetic: Eight months after October is,1,October,8,June,5,1,October_8
+Let's do some calendar math. Nine months from March is,1,March,9,December,11,0,March_9
+"If you count three months forward from April, the month is",1,April,3,July,6,4,April_3
+"Counting forward on the calendar, Eleven months after September is",1,September,11,August,7,2,September_11
+Going forward five months from January lands on,1,January,5,June,5,5,January_5
+Add eleven months to March and you get,1,March,11,February,1,6,March_11
+Add seven months to July and you get,1,July,7,February,1,6,July_7
+Calendar arithmetic: Eight months after February is,0,February,8,October,9,1,February_8
+Add two months to June and you get,1,June,2,August,7,6,June_2
+"On the calendar, twelve months following December is",1,December,12,December,11,7,December_12
+"If you count three months forward from June, the month is",0,June,3,September,8,4,June_3
+Going forward eight months from July lands on,0,July,8,March,2,5,July_8
+"Starting in May, advancing by two months brings us to",1,May,2,July,6,3,May_2
+Add three months to July and you get,0,July,3,October,9,6,July_3
+Calendar arithmetic: Ten months after October is,1,October,10,August,7,1,October_10
+"Starting in September, advancing by eleven months brings us to",1,September,11,August,7,3,September_11
+Calendar arithmetic: Three months after July is,0,July,3,October,9,1,July_3
+Add eleven months to October and you get,0,October,11,September,8,6,October_11
+Calendar arithmetic: Eight months after November is,1,November,8,July,6,1,November_8
+"If you count ten months forward from October, the month is",1,October,10,August,7,4,October_10
+"Starting in November, advancing by ten months brings us to",0,November,10,September,8,3,November_10
+"On the calendar, three months following March is",1,March,3,June,5,7,March_3
+Let's do some calendar math. Four months from June is,0,June,4,October,9,0,June_4
+"If you count eleven months forward from May, the month is",0,May,11,April,3,4,May_11
+Calendar arithmetic: Five months after April is,0,April,5,September,8,1,April_5
+Calendar arithmetic: Twelve months after May is,0,May,12,May,4,1,May_12
+"If you count nine months forward from December, the month is",0,December,9,September,8,4,December_9
+"If you count ten months forward from August, the month is",1,August,10,June,5,4,August_10
+Add seven months to February and you get,0,February,7,September,8,6,February_7
+"On the calendar, twelve months following April is",0,April,12,April,3,7,April_12
+Going forward two months from October lands on,1,October,2,December,11,5,October_2
+Add six months to February and you get,1,February,6,August,7,6,February_6
+"In calendar math, twelve months past August is",1,August,12,August,7,9,August_12
+Let's do some calendar math. Seven months from March is,0,March,7,October,9,0,March_7
+Let's do some calendar math. Nine months from May is,1,May,9,February,1,0,May_9
+"In calendar math, eight months past April is",1,April,8,December,11,9,April_8
+Going forward three months from August lands on,0,August,3,November,10,5,August_3
+Add six months to May and you get,0,May,6,November,10,6,May_6
+"Counting forward on the calendar, Seven months after May is",1,May,7,December,11,2,May_7
+Add one months to May and you get,1,May,1,June,5,6,May_1
+"Starting in November, advancing by nine months brings us to",1,November,9,August,7,3,November_9
+Going forward one months from June lands on,1,June,1,July,6,5,June_1
+Going forward two months from January lands on,0,January,2,March,2,5,January_2
+"On the calendar, six months following June is",1,June,6,December,11,7,June_6
+"Counting forward on the calendar, Nine months after April is",1,April,9,January,0,2,April_9
+"Starting in December, advancing by ten months brings us to",0,December,10,October,9,3,December_10
+"On the calendar, three months following September is",1,September,3,December,11,7,September_3
+Going forward three months from May lands on,1,May,3,August,7,5,May_3
+Let's do some calendar math. Four months from September is,1,September,4,January,0,0,September_4
+"Starting in December, advancing by three months brings us to",0,December,3,March,2,3,December_3
+"On the calendar, eight months following February is",0,February,8,October,9,7,February_8
+"Counting forward on the calendar, Nine months after August is",0,August,9,May,4,2,August_9
+"If you count three months forward from January, the month is",0,January,3,April,3,4,January_3
+Moving ahead eight months from September reaches,0,September,8,May,4,8,September_8
+"In calendar math, seven months past February is",0,February,7,September,8,9,February_7
+"In calendar math, nine months past January is",0,January,9,October,9,9,January_9
+Moving ahead ten months from October reaches,1,October,10,August,7,8,October_10
+"If you count eight months forward from January, the month is",0,January,8,September,8,4,January_8
+"On the calendar, nine months following August is",0,August,9,May,4,7,August_9
+Add twelve months to March and you get,0,March,12,March,2,6,March_12
+Moving ahead two months from December reaches,1,December,2,February,1,8,December_2
+Moving ahead twelve months from May reaches,0,May,12,May,4,8,May_12
+"In calendar math, ten months past October is",1,October,10,August,7,9,October_10
+Going forward ten months from April lands on,1,April,10,February,1,5,April_10
+"In calendar math, eleven months past September is",1,September,11,August,7,9,September_11
+Going forward eight months from December lands on,1,December,8,August,7,5,December_8
+Going forward eleven months from May lands on,0,May,11,April,3,5,May_11
+"Starting in November, advancing by one months brings us to",1,November,1,December,11,3,November_1
+Add eleven months to February and you get,1,February,11,January,0,6,February_11
+"In calendar math, five months past December is",0,December,5,May,4,9,December_5
+"In calendar math, eight months past November is",1,November,8,July,6,9,November_8
+"On the calendar, three months following February is",0,February,3,May,4,7,February_3
+"Counting forward on the calendar, Three months after October is",1,October,3,January,0,2,October_3
+Calendar arithmetic: Five months after June is,0,June,5,November,10,1,June_5
+Moving ahead eleven months from February reaches,1,February,11,January,0,8,February_11
+Calendar arithmetic: Twelve months after August is,1,August,12,August,7,1,August_12
+Let's do some calendar math. Eleven months from May is,0,May,11,April,3,0,May_11
+Add three months to June and you get,0,June,3,September,8,6,June_3
+Add five months to March and you get,1,March,5,August,7,6,March_5
+"Counting forward on the calendar, Nine months after May is",1,May,9,February,1,2,May_9
+Going forward one months from September lands on,0,September,1,October,9,5,September_1
+Let's do some calendar math. Twelve months from February is,1,February,12,February,1,0,February_12
+Let's do some calendar math. Twelve months from September is,0,September,12,September,8,0,September_12
+"Counting forward on the calendar, Eight months after December is",1,December,8,August,7,2,December_8
+Add eleven months to May and you get,0,May,11,April,3,6,May_11
+"In calendar math, twelve months past April is",0,April,12,April,3,9,April_12
+Moving ahead four months from May reaches,0,May,4,September,8,8,May_4
+Moving ahead ten months from January reaches,0,January,10,November,10,8,January_10
+"Counting forward on the calendar, Seven months after June is",1,June,7,January,0,2,June_7
+"On the calendar, nine months following March is",1,March,9,December,11,7,March_9
+"Counting forward on the calendar, Two months after January is",0,January,2,March,2,2,January_2
+Add six months to August and you get,1,August,6,February,1,6,August_6
+"Starting in December, advancing by seven months brings us to",1,December,7,July,6,3,December_7
+Moving ahead five months from December reaches,0,December,5,May,4,8,December_5
+"Starting in September, advancing by two months brings us to",0,September,2,November,10,3,September_2
+Moving ahead twelve months from December reaches,1,December,12,December,11,8,December_12
+Going forward three months from January lands on,0,January,3,April,3,5,January_3
+"If you count two months forward from July, the month is",0,July,2,September,8,4,July_2
+Going forward eight months from January lands on,0,January,8,September,8,5,January_8
+Calendar arithmetic: Six months after August is,1,August,6,February,1,1,August_6
+"On the calendar, two months following July is",0,July,2,September,8,7,July_2
+"On the calendar, five months following August is",1,August,5,January,0,7,August_5
+Calendar arithmetic: Five months after May is,0,May,5,October,9,1,May_5
+"In calendar math, three months past March is",1,March,3,June,5,9,March_3
+Let's do some calendar math. Nine months from November is,1,November,9,August,7,0,November_9
+Moving ahead ten months from May reaches,0,May,10,March,2,8,May_10
+Let's do some calendar math. Ten months from July is,0,July,10,May,4,0,July_10
+"In calendar math, seven months past May is",1,May,7,December,11,9,May_7
+"Counting forward on the calendar, Ten months after August is",1,August,10,June,5,2,August_10
+"On the calendar, eight months following September is",0,September,8,May,4,7,September_8
+"Starting in May, advancing by eleven months brings us to",0,May,11,April,3,3,May_11
+Moving ahead eight months from July reaches,0,July,8,March,2,8,July_8
+Let's do some calendar math. Four months from October is,1,October,4,February,1,0,October_4
+Moving ahead three months from July reaches,0,July,3,October,9,8,July_3
+"If you count eleven months forward from December, the month is",0,December,11,November,10,4,December_11
+Add seven months to April and you get,0,April,7,November,10,6,April_7
+"Counting forward on the calendar, Twelve months after July is",1,July,12,July,6,2,July_12
+Add five months to November and you get,0,November,5,April,3,6,November_5
+"Starting in October, advancing by ten months brings us to",1,October,10,August,7,3,October_10
+"On the calendar, five months following December is",0,December,5,May,4,7,December_5
+Add nine months to April and you get,1,April,9,January,0,6,April_9
+Moving ahead ten months from July reaches,0,July,10,May,4,8,July_10
+"Counting forward on the calendar, Two months after July is",0,July,2,September,8,2,July_2
+"In calendar math, two months past December is",1,December,2,February,1,9,December_2
+Add eleven months to August and you get,1,August,11,July,6,6,August_11
+"In calendar math, eight months past February is",0,February,8,October,9,9,February_8
+"Counting forward on the calendar, Six months after July is",1,July,6,January,0,2,July_6
+"Starting in January, advancing by one months brings us to",1,January,1,February,1,3,January_1
+"Counting forward on the calendar, Four months after July is",0,July,4,November,10,2,July_4
+Add three months to November and you get,1,November,3,February,1,6,November_3
+"On the calendar, eleven months following November is",0,November,11,October,9,7,November_11
+"If you count three months forward from May, the month is",1,May,3,August,7,4,May_3
+"If you count seven months forward from May, the month is",1,May,7,December,11,4,May_7
+Add six months to November and you get,0,November,6,May,4,6,November_6
+Calendar arithmetic: Three months after October is,1,October,3,January,0,1,October_3
+"On the calendar, ten months following April is",1,April,10,February,1,7,April_10
+"If you count six months forward from April, the month is",0,April,6,October,9,4,April_6
+"In calendar math, five months past October is",0,October,5,March,2,9,October_5
+Going forward five months from July lands on,1,July,5,December,11,5,July_5
+Let's do some calendar math. Three months from August is,0,August,3,November,10,0,August_3
+"In calendar math, twelve months past June is",1,June,12,June,5,9,June_12
+Calendar arithmetic: Two months after November is,1,November,2,January,0,1,November_2
+"In calendar math, ten months past November is",0,November,10,September,8,9,November_10
+"Starting in June, advancing by two months brings us to",1,June,2,August,7,3,June_2
+"In calendar math, nine months past April is",1,April,9,January,0,9,April_9
+"On the calendar, nine months following December is",0,December,9,September,8,7,December_9
+"If you count six months forward from September, the month is",0,September,6,March,2,4,September_6
+Calendar arithmetic: Six months after July is,1,July,6,January,0,1,July_6
+Let's do some calendar math. Six months from October is,0,October,6,April,3,0,October_6
+Going forward six months from November lands on,0,November,6,May,4,5,November_6
+Moving ahead ten months from December reaches,0,December,10,October,9,8,December_10
+Calendar arithmetic: Seven months after March is,0,March,7,October,9,1,March_7
+"Starting in April, advancing by twelve months brings us to",0,April,12,April,3,3,April_12
+"Counting forward on the calendar, Eleven months after May is",0,May,11,April,3,2,May_11
+"In calendar math, nine months past December is",0,December,9,September,8,9,December_9
+Add eleven months to June and you get,0,June,11,May,4,6,June_11
+Add six months to April and you get,0,April,6,October,9,6,April_6
+"Starting in May, advancing by seven months brings us to",1,May,7,December,11,3,May_7
+"In calendar math, four months past May is",0,May,4,September,8,9,May_4
+"On the calendar, ten months following December is",0,December,10,October,9,7,December_10
+Let's do some calendar math. Eight months from March is,0,March,8,November,10,0,March_8
+Calendar arithmetic: Seven months after June is,1,June,7,January,0,1,June_7
+Add six months to March and you get,0,March,6,September,8,6,March_6
+"In calendar math, nine months past November is",1,November,9,August,7,9,November_9
+Going forward one months from March lands on,0,March,1,April,3,5,March_1
+Going forward six months from June lands on,1,June,6,December,11,5,June_6
+"Counting forward on the calendar, Five months after March is",1,March,5,August,7,2,March_5
+Calendar arithmetic: Nine months after April is,1,April,9,January,0,1,April_9
+"In calendar math, eight months past December is",1,December,8,August,7,9,December_8
+"Counting forward on the calendar, One months after December is",1,December,1,January,0,2,December_1
+"If you count seven months forward from January, the month is",1,January,7,August,7,4,January_7
+"Counting forward on the calendar, Eleven months after March is",1,March,11,February,1,2,March_11
+Let's do some calendar math. Twelve months from July is,1,July,12,July,6,0,July_12
+Let's do some calendar math. One months from May is,1,May,1,June,5,0,May_1
+Calendar arithmetic: Twelve months after January is,1,January,12,January,0,1,January_12
+Moving ahead eleven months from July reaches,1,July,11,June,5,8,July_11
+"On the calendar, six months following August is",1,August,6,February,1,7,August_6
+"Counting forward on the calendar, Four months after May is",0,May,4,September,8,2,May_4
+"On the calendar, eleven months following July is",1,July,11,June,5,7,July_11
+"In calendar math, seven months past January is",1,January,7,August,7,9,January_7
+"In calendar math, three months past May is",1,May,3,August,7,9,May_3
+"Starting in February, advancing by four months brings us to",1,February,4,June,5,3,February_4
+Calendar arithmetic: Twelve months after March is,0,March,12,March,2,1,March_12
+Moving ahead five months from May reaches,0,May,5,October,9,8,May_5
+Moving ahead nine months from April reaches,1,April,9,January,0,8,April_9
+"Starting in March, advancing by seven months brings us to",0,March,7,October,9,3,March_7
+"On the calendar, four months following September is",1,September,4,January,0,7,September_4
+Add one months to March and you get,0,March,1,April,3,6,March_1
+"On the calendar, four months following November is",0,November,4,March,2,7,November_4
+"On the calendar, eleven months following December is",0,December,11,November,10,7,December_11
+"Counting forward on the calendar, Six months after August is",1,August,6,February,1,2,August_6
+"Starting in January, advancing by four months brings us to",0,January,4,May,4,3,January_4
+"In calendar math, one months past December is",1,December,1,January,0,9,December_1
+"Starting in August, advancing by twelve months brings us to",1,August,12,August,7,3,August_12
+"If you count nine months forward from January, the month is",0,January,9,October,9,4,January_9
+Calendar arithmetic: Four months after September is,1,September,4,January,0,1,September_4
+Moving ahead two months from July reaches,0,July,2,September,8,8,July_2
+"Starting in May, advancing by six months brings us to",0,May,6,November,10,3,May_6
+"If you count nine months forward from November, the month is",1,November,9,August,7,4,November_9
+Moving ahead seven months from March reaches,0,March,7,October,9,8,March_7
+"Counting forward on the calendar, Four months after June is",0,June,4,October,9,2,June_4
+"In calendar math, eleven months past June is",0,June,11,May,4,9,June_11
+Going forward eleven months from September lands on,1,September,11,August,7,5,September_11
+"Starting in February, advancing by ten months brings us to",1,February,10,December,11,3,February_10
+Going forward ten months from August lands on,1,August,10,June,5,5,August_10
+Let's do some calendar math. Seven months from May is,1,May,7,December,11,0,May_7
+Add ten months to July and you get,0,July,10,May,4,6,July_10
+Going forward eleven months from December lands on,0,December,11,November,10,5,December_11
+"Counting forward on the calendar, One months after March is",0,March,1,April,3,2,March_1
+Going forward ten months from November lands on,0,November,10,September,8,5,November_10
+Let's do some calendar math. Two months from October is,1,October,2,December,11,0,October_2
+Add four months to November and you get,0,November,4,March,2,6,November_4
+Let's do some calendar math. Five months from September is,1,September,5,February,1,0,September_5
+"Counting forward on the calendar, Eleven months after August is",1,August,11,July,6,2,August_11
+"If you count seven months forward from April, the month is",0,April,7,November,10,4,April_7
+Add four months to May and you get,0,May,4,September,8,6,May_4
+Moving ahead six months from April reaches,0,April,6,October,9,8,April_6
+"Counting forward on the calendar, Nine months after January is",0,January,9,October,9,2,January_9
+"On the calendar, ten months following May is",0,May,10,March,2,7,May_10
+Moving ahead eight months from June reaches,1,June,8,February,1,8,June_8
+Moving ahead twelve months from November reaches,0,November,12,November,10,8,November_12
+Calendar arithmetic: Eleven months after December is,0,December,11,November,10,1,December_11
+"In calendar math, two months past August is",0,August,2,October,9,9,August_2
+"In calendar math, three months past July is",0,July,3,October,9,9,July_3
+Let's do some calendar math. Seven months from November is,1,November,7,June,5,0,November_7
+"On the calendar, seven months following August is",0,August,7,March,2,7,August_7
+"Counting forward on the calendar, Five months after January is",1,January,5,June,5,2,January_5
+"If you count eleven months forward from August, the month is",1,August,11,July,6,4,August_11
+"On the calendar, seven months following February is",0,February,7,September,8,7,February_7
+"Counting forward on the calendar, Eight months after June is",1,June,8,February,1,2,June_8
+Calendar arithmetic: Three months after March is,1,March,3,June,5,1,March_3
+"If you count three months forward from December, the month is",0,December,3,March,2,4,December_3
+Going forward nine months from April lands on,1,April,9,January,0,5,April_9
+"On the calendar, eleven months following January is",1,January,11,December,11,7,January_11
+Calendar arithmetic: Six months after June is,1,June,6,December,11,1,June_6
+"Starting in February, advancing by eight months brings us to",0,February,8,October,9,3,February_8
+Let's do some calendar math. Nine months from December is,0,December,9,September,8,0,December_9
+"On the calendar, twelve months following March is",0,March,12,March,2,7,March_12
+"If you count three months forward from March, the month is",1,March,3,June,5,4,March_3
+Add three months to December and you get,0,December,3,March,2,6,December_3
+"In calendar math, five months past March is",1,March,5,August,7,9,March_5
+Add twelve months to December and you get,1,December,12,December,11,6,December_12
+Going forward six months from February lands on,1,February,6,August,7,5,February_6
+Calendar arithmetic: Eight months after May is,1,May,8,January,0,1,May_8
+"If you count nine months forward from September, the month is",1,September,9,June,5,4,September_9
+Moving ahead one months from April reaches,0,April,1,May,4,8,April_1
+"In calendar math, three months past September is",1,September,3,December,11,9,September_3
+"Counting forward on the calendar, Three months after December is",0,December,3,March,2,2,December_3
+"Counting forward on the calendar, Ten months after December is",0,December,10,October,9,2,December_10
+Let's do some calendar math. Eleven months from January is,1,January,11,December,11,0,January_11
+Calendar arithmetic: Four months after January is,0,January,4,May,4,1,January_4
+"If you count five months forward from August, the month is",1,August,5,January,0,4,August_5
+Calendar arithmetic: Seven months after December is,1,December,7,July,6,1,December_7
+"Counting forward on the calendar, Eleven months after January is",1,January,11,December,11,2,January_11
+Add five months to April and you get,0,April,5,September,8,6,April_5
+"Counting forward on the calendar, Four months after January is",0,January,4,May,4,2,January_4
+"Starting in November, advancing by three months brings us to",1,November,3,February,1,3,November_3
+Add twelve months to October and you get,0,October,12,October,9,6,October_12
+"Starting in July, advancing by ten months brings us to",0,July,10,May,4,3,July_10
+Let's do some calendar math. Ten months from November is,0,November,10,September,8,0,November_10
+"If you count one months forward from February, the month is",0,February,1,March,2,4,February_1
+"Counting forward on the calendar, Eight months after April is",1,April,8,December,11,2,April_8
+"Counting forward on the calendar, Twelve months after March is",0,March,12,March,2,2,March_12
+"If you count six months forward from May, the month is",0,May,6,November,10,4,May_6
+"On the calendar, ten months following March is",1,March,10,January,0,7,March_10
+"On the calendar, five months following March is",1,March,5,August,7,7,March_5
+Let's do some calendar math. Four months from December is,0,December,4,April,3,0,December_4
+"If you count four months forward from December, the month is",0,December,4,April,3,4,December_4
+"On the calendar, two months following March is",0,March,2,May,4,7,March_2
+"If you count nine months forward from August, the month is",0,August,9,May,4,4,August_9
+Going forward five months from February lands on,1,February,5,July,6,5,February_5
+"If you count eight months forward from March, the month is",0,March,8,November,10,4,March_8
+"On the calendar, six months following April is",0,April,6,October,9,7,April_6
+"If you count four months forward from April, the month is",1,April,4,August,7,4,April_4
+Calendar arithmetic: Three months after February is,0,February,3,May,4,1,February_3
+Add one months to July and you get,1,July,1,August,7,6,July_1
+Moving ahead seven months from August reaches,0,August,7,March,2,8,August_7
+"Starting in September, advancing by five months brings us to",1,September,5,February,1,3,September_5
+"Starting in March, advancing by six months brings us to",0,March,6,September,8,3,March_6
+"If you count seven months forward from August, the month is",0,August,7,March,2,4,August_7
+Moving ahead ten months from August reaches,1,August,10,June,5,8,August_10
+Going forward twelve months from April lands on,0,April,12,April,3,5,April_12
+"Starting in August, advancing by seven months brings us to",0,August,7,March,2,3,August_7
+"If you count ten months forward from November, the month is",0,November,10,September,8,4,November_10
+"If you count four months forward from February, the month is",1,February,4,June,5,4,February_4
+"On the calendar, six months following November is",0,November,6,May,4,7,November_6
+Moving ahead three months from April reaches,1,April,3,July,6,8,April_3
+"Starting in January, advancing by seven months brings us to",1,January,7,August,7,3,January_7
+"If you count one months forward from September, the month is",0,September,1,October,9,4,September_1
+Let's do some calendar math. One months from September is,0,September,1,October,9,0,September_1
+Moving ahead three months from February reaches,0,February,3,May,4,8,February_3
+"Starting in January, advancing by eight months brings us to",0,January,8,September,8,3,January_8
+"In calendar math, five months past June is",0,June,5,November,10,9,June_5
+"Counting forward on the calendar, Three months after November is",1,November,3,February,1,2,November_3
+"In calendar math, seven months past April is",0,April,7,November,10,9,April_7
+"On the calendar, one months following October is",0,October,1,November,10,7,October_1
+Calendar arithmetic: One months after February is,0,February,1,March,2,1,February_1
+"Starting in December, advancing by twelve months brings us to",1,December,12,December,11,3,December_12
+"If you count eleven months forward from February, the month is",1,February,11,January,0,4,February_11
+"If you count three months forward from February, the month is",0,February,3,May,4,4,February_3
+"Starting in March, advancing by nine months brings us to",1,March,9,December,11,3,March_9
+"Counting forward on the calendar, Seven months after September is",0,September,7,April,3,2,September_7
+"If you count six months forward from January, the month is",1,January,6,July,6,4,January_6
+Going forward five months from September lands on,1,September,5,February,1,5,September_5
+Moving ahead four months from August reaches,1,August,4,December,11,8,August_4
+Add eleven months to April and you get,0,April,11,March,2,6,April_11
+"If you count seven months forward from February, the month is",0,February,7,September,8,4,February_7
+"On the calendar, two months following October is",1,October,2,December,11,7,October_2
+Moving ahead five months from February reaches,1,February,5,July,6,8,February_5
+Going forward four months from April lands on,1,April,4,August,7,5,April_4
+"Counting forward on the calendar, Nine months after February is",0,February,9,November,10,2,February_9
+"If you count two months forward from August, the month is",0,August,2,October,9,4,August_2
+"In calendar math, two months past March is",0,March,2,May,4,9,March_2
+Add twelve months to February and you get,1,February,12,February,1,6,February_12
+Moving ahead eleven months from March reaches,1,March,11,February,1,8,March_11
+Add nine months to July and you get,0,July,9,April,3,6,July_9
+"On the calendar, twelve months following May is",0,May,12,May,4,7,May_12
+"In calendar math, eleven months past February is",1,February,11,January,0,9,February_11
+"Counting forward on the calendar, Five months after June is",0,June,5,November,10,2,June_5
+"On the calendar, twelve months following October is",0,October,12,October,9,7,October_12
+Let's do some calendar math. Five months from November is,0,November,5,April,3,0,November_5
+Calendar arithmetic: Eleven months after March is,1,March,11,February,1,1,March_11
+Calendar arithmetic: Twelve months after December is,1,December,12,December,11,1,December_12
+"In calendar math, nine months past August is",0,August,9,May,4,9,August_9
+Moving ahead four months from April reaches,1,April,4,August,7,8,April_4
+"Counting forward on the calendar, Seven months after January is",1,January,7,August,7,2,January_7
+Add five months to October and you get,0,October,5,March,2,6,October_5
+"In calendar math, ten months past June is",0,June,10,April,3,9,June_10
+Going forward eleven months from July lands on,1,July,11,June,5,5,July_11
+Moving ahead three months from September reaches,1,September,3,December,11,8,September_3
+Add one months to April and you get,0,April,1,May,4,6,April_1
+Calendar arithmetic: Nine months after August is,0,August,9,May,4,1,August_9
+Let's do some calendar math. Five months from August is,1,August,5,January,0,0,August_5
+"In calendar math, seven months past October is",0,October,7,May,4,9,October_7
+Add six months to July and you get,1,July,6,January,0,6,July_6
+Moving ahead seven months from June reaches,1,June,7,January,0,8,June_7
+"If you count eleven months forward from March, the month is",1,March,11,February,1,4,March_11
+"In calendar math, three months past April is",1,April,3,July,6,9,April_3
+Add seven months to September and you get,0,September,7,April,3,6,September_7
+"If you count eight months forward from June, the month is",1,June,8,February,1,4,June_8
+"In calendar math, two months past February is",0,February,2,April,3,9,February_2
+Going forward eight months from August lands on,0,August,8,April,3,5,August_8
+"Counting forward on the calendar, Three months after January is",0,January,3,April,3,2,January_3
+Calendar arithmetic: Ten months after December is,0,December,10,October,9,1,December_10
+Going forward seven months from May lands on,1,May,7,December,11,5,May_7
+"In calendar math, nine months past June is",0,June,9,March,2,9,June_9
+"Starting in October, advancing by twelve months brings us to",0,October,12,October,9,3,October_12
+"In calendar math, seven months past September is",0,September,7,April,3,9,September_7
+Calendar arithmetic: Three months after November is,1,November,3,February,1,1,November_3
+"Counting forward on the calendar, Four months after April is",1,April,4,August,7,2,April_4
+"Counting forward on the calendar, One months after June is",1,June,1,July,6,2,June_1
+"Starting in June, advancing by six months brings us to",1,June,6,December,11,3,June_6
+Let's do some calendar math. Twelve months from May is,0,May,12,May,4,0,May_12
+"Counting forward on the calendar, Ten months after October is",1,October,10,August,7,2,October_10
+"Starting in August, advancing by eleven months brings us to",1,August,11,July,6,3,August_11
+"In calendar math, three months past June is",0,June,3,September,8,9,June_3
+"Starting in September, advancing by one months brings us to",0,September,1,October,9,3,September_1
+Add ten months to November and you get,0,November,10,September,8,6,November_10
+"Starting in May, advancing by three months brings us to",1,May,3,August,7,3,May_3
+"On the calendar, five months following November is",0,November,5,April,3,7,November_5
+Add one months to November and you get,1,November,1,December,11,6,November_1
+Going forward three months from September lands on,1,September,3,December,11,5,September_3
+"Starting in March, advancing by three months brings us to",1,March,3,June,5,3,March_3
+Add two months to October and you get,1,October,2,December,11,6,October_2
+Going forward three months from June lands on,0,June,3,September,8,5,June_3
+"Counting forward on the calendar, Ten months after April is",1,April,10,February,1,2,April_10
+"Starting in January, advancing by two months brings us to",0,January,2,March,2,3,January_2
+"On the calendar, seven months following April is",0,April,7,November,10,7,April_7
+"On the calendar, ten months following July is",0,July,10,May,4,7,July_10
+Moving ahead one months from November reaches,1,November,1,December,11,8,November_1
+"On the calendar, ten months following February is",1,February,10,December,11,7,February_10
+"In calendar math, five months past April is",0,April,5,September,8,9,April_5
+"Counting forward on the calendar, Five months after April is",0,April,5,September,8,2,April_5
+"Counting forward on the calendar, Seven months after March is",0,March,7,October,9,2,March_7
+"On the calendar, five months following September is",1,September,5,February,1,7,September_5
+Moving ahead one months from March reaches,0,March,1,April,3,8,March_1
+Let's do some calendar math. One months from February is,0,February,1,March,2,0,February_1
+Calendar arithmetic: Four months after March is,1,March,4,July,6,1,March_4
+Calendar arithmetic: Nine months after October is,1,October,9,July,6,1,October_9
+Going forward nine months from March lands on,1,March,9,December,11,5,March_9
+Going forward one months from July lands on,1,July,1,August,7,5,July_1
+Going forward two months from February lands on,0,February,2,April,3,5,February_2
+Let's do some calendar math. Seven months from December is,1,December,7,July,6,0,December_7
+"Starting in December, advancing by four months brings us to",0,December,4,April,3,3,December_4
+Going forward ten months from May lands on,0,May,10,March,2,5,May_10
+"If you count eight months forward from December, the month is",1,December,8,August,7,4,December_8
+Let's do some calendar math. Eight months from December is,1,December,8,August,7,0,December_8
+Moving ahead twelve months from September reaches,0,September,12,September,8,8,September_12
+Calendar arithmetic: Nine months after July is,0,July,9,April,3,1,July_9
+"Starting in October, advancing by four months brings us to",1,October,4,February,1,3,October_4
+"Counting forward on the calendar, Two months after November is",1,November,2,January,0,2,November_2
+"Counting forward on the calendar, Two months after April is",1,April,2,June,5,2,April_2
+"Counting forward on the calendar, Twelve months after January is",1,January,12,January,0,2,January_12
+Moving ahead eleven months from April reaches,0,April,11,March,2,8,April_11
+"On the calendar, two months following August is",0,August,2,October,9,7,August_2
+"If you count eight months forward from April, the month is",1,April,8,December,11,4,April_8
+"In calendar math, eleven months past October is",0,October,11,September,8,9,October_11
+Add ten months to January and you get,0,January,10,November,10,6,January_10
+Going forward four months from December lands on,0,December,4,April,3,5,December_4
+"Starting in June, advancing by twelve months brings us to",1,June,12,June,5,3,June_12
+"If you count five months forward from November, the month is",0,November,5,April,3,4,November_5
+Let's do some calendar math. Four months from January is,0,January,4,May,4,0,January_4
+Add three months to September and you get,1,September,3,December,11,6,September_3
+"Starting in March, advancing by twelve months brings us to",0,March,12,March,2,3,March_12
+"Counting forward on the calendar, Ten months after March is",1,March,10,January,0,2,March_10
+Let's do some calendar math. Six months from January is,1,January,6,July,6,0,January_6
+Add two months to December and you get,1,December,2,February,1,6,December_2
+Moving ahead six months from January reaches,1,January,6,July,6,8,January_6
+"On the calendar, six months following January is",1,January,6,July,6,7,January_6
+Let's do some calendar math. Four months from April is,1,April,4,August,7,0,April_4
+"Starting in October, advancing by three months brings us to",1,October,3,January,0,3,October_3
+Calendar arithmetic: Three months after September is,1,September,3,December,11,1,September_3
+Let's do some calendar math. Five months from December is,0,December,5,May,4,0,December_5
+"Starting in November, advancing by seven months brings us to",1,November,7,June,5,3,November_7
+"If you count five months forward from December, the month is",0,December,5,May,4,4,December_5
+"If you count one months forward from May, the month is",1,May,1,June,5,4,May_1
+"On the calendar, eleven months following February is",1,February,11,January,0,7,February_11
+"In calendar math, five months past February is",1,February,5,July,6,9,February_5
+Add eleven months to September and you get,1,September,11,August,7,6,September_11
+"On the calendar, eight months following July is",0,July,8,March,2,7,July_8
+"In calendar math, four months past April is",1,April,4,August,7,9,April_4
+"Counting forward on the calendar, Five months after August is",1,August,5,January,0,2,August_5
+"Counting forward on the calendar, Three months after March is",1,March,3,June,5,2,March_3
+"Starting in January, advancing by eleven months brings us to",1,January,11,December,11,3,January_11
+"Counting forward on the calendar, Eight months after March is",0,March,8,November,10,2,March_8
+Going forward ten months from February lands on,1,February,10,December,11,5,February_10
+Going forward eleven months from January lands on,1,January,11,December,11,5,January_11
+"Counting forward on the calendar, Five months after December is",0,December,5,May,4,2,December_5
+"Starting in November, advancing by two months brings us to",1,November,2,January,0,3,November_2
+Going forward eight months from September lands on,0,September,8,May,4,5,September_8
+Moving ahead three months from November reaches,1,November,3,February,1,8,November_3
+Moving ahead six months from February reaches,1,February,6,August,7,8,February_6
+Moving ahead four months from January reaches,0,January,4,May,4,8,January_4
+Calendar arithmetic: Twelve months after July is,1,July,12,July,6,1,July_12
+Add two months to March and you get,0,March,2,May,4,6,March_2
+Going forward two months from March lands on,0,March,2,May,4,5,March_2
+"In calendar math, four months past December is",0,December,4,April,3,9,December_4
+"On the calendar, one months following August is",0,August,1,September,8,7,August_1
+Let's do some calendar math. Seven months from June is,1,June,7,January,0,0,June_7
+Add eight months to September and you get,0,September,8,May,4,6,September_8
+"If you count four months forward from January, the month is",0,January,4,May,4,4,January_4
+"In calendar math, seven months past December is",1,December,7,July,6,9,December_7
+Calendar arithmetic: Eight months after June is,1,June,8,February,1,1,June_8
+Add two months to August and you get,0,August,2,October,9,6,August_2
+"In calendar math, two months past June is",1,June,2,August,7,9,June_2
+"Starting in September, advancing by nine months brings us to",1,September,9,June,5,3,September_9
+Moving ahead nine months from November reaches,1,November,9,August,7,8,November_9
+"On the calendar, three months following April is",1,April,3,July,6,7,April_3
+Let's do some calendar math. Two months from August is,0,August,2,October,9,0,August_2
+"In calendar math, one months past January is",1,January,1,February,1,9,January_1
+Add eight months to July and you get,0,July,8,March,2,6,July_8
+Going forward five months from November lands on,0,November,5,April,3,5,November_5
+Add nine months to June and you get,0,June,9,March,2,6,June_9
+"In calendar math, one months past September is",0,September,1,October,9,9,September_1
+Add four months to September and you get,1,September,4,January,0,6,September_4
+"In calendar math, two months past May is",1,May,2,July,6,9,May_2
+Add seven months to May and you get,1,May,7,December,11,6,May_7
+Calendar arithmetic: Ten months after November is,0,November,10,September,8,1,November_10
+"If you count six months forward from August, the month is",1,August,6,February,1,4,August_6
+"Counting forward on the calendar, Three months after July is",0,July,3,October,9,2,July_3
+Let's do some calendar math. Three months from January is,0,January,3,April,3,0,January_3
+Let's do some calendar math. Seven months from January is,1,January,7,August,7,0,January_7
+"Counting forward on the calendar, Twelve months after February is",1,February,12,February,1,2,February_12
+"If you count two months forward from April, the month is",1,April,2,June,5,4,April_2
+Add two months to January and you get,0,January,2,March,2,6,January_2
+"In calendar math, five months past November is",0,November,5,April,3,9,November_5
+Calendar arithmetic: Twelve months after June is,1,June,12,June,5,1,June_12
+Moving ahead six months from November reaches,0,November,6,May,4,8,November_6
+Let's do some calendar math. Four months from March is,1,March,4,July,6,0,March_4
+"On the calendar, eleven months following March is",1,March,11,February,1,7,March_11
+Going forward seven months from July lands on,1,July,7,February,1,5,July_7
+Add six months to October and you get,0,October,6,April,3,6,October_6
+Add two months to April and you get,1,April,2,June,5,6,April_2
+"On the calendar, three months following October is",1,October,3,January,0,7,October_3
+Going forward two months from June lands on,1,June,2,August,7,5,June_2
+Calendar arithmetic: Five months after October is,0,October,5,March,2,1,October_5
+Let's do some calendar math. Two months from March is,0,March,2,May,4,0,March_2
+"Counting forward on the calendar, One months after May is",1,May,1,June,5,2,May_1
+"Starting in December, advancing by nine months brings us to",0,December,9,September,8,3,December_9
+Let's do some calendar math. Twelve months from April is,0,April,12,April,3,0,April_12
+Let's do some calendar math. Eleven months from September is,1,September,11,August,7,0,September_11
+"Counting forward on the calendar, Two months after June is",1,June,2,August,7,2,June_2
+Let's do some calendar math. Eight months from May is,1,May,8,January,0,0,May_8
+Going forward twelve months from February lands on,1,February,12,February,1,5,February_12
+Calendar arithmetic: Ten months after June is,0,June,10,April,3,1,June_10
+Let's do some calendar math. One months from November is,1,November,1,December,11,0,November_1
+"On the calendar, four months following March is",1,March,4,July,6,7,March_4
+"If you count seven months forward from September, the month is",0,September,7,April,3,4,September_7
+Let's do some calendar math. One months from July is,1,July,1,August,7,0,July_1
+Add twelve months to May and you get,0,May,12,May,4,6,May_12
+"On the calendar, four months following April is",1,April,4,August,7,7,April_4
+Let's do some calendar math. Ten months from April is,1,April,10,February,1,0,April_10
+Moving ahead two months from June reaches,1,June,2,August,7,8,June_2
+"Starting in August, advancing by eight months brings us to",0,August,8,April,3,3,August_8
+Moving ahead four months from March reaches,1,March,4,July,6,8,March_4
+Add one months to June and you get,1,June,1,July,6,6,June_1
+Going forward seven months from April lands on,0,April,7,November,10,5,April_7
+"Starting in September, advancing by six months brings us to",0,September,6,March,2,3,September_6
+"If you count four months forward from March, the month is",1,March,4,July,6,4,March_4
+"Starting in March, advancing by ten months brings us to",1,March,10,January,0,3,March_10
+Moving ahead four months from February reaches,1,February,4,June,5,8,February_4
+Moving ahead four months from July reaches,0,July,4,November,10,8,July_4
+"If you count seven months forward from December, the month is",1,December,7,July,6,4,December_7
+Add eleven months to January and you get,1,January,11,December,11,6,January_11
+Let's do some calendar math. One months from June is,1,June,1,July,6,0,June_1
+Let's do some calendar math. Nine months from August is,0,August,9,May,4,0,August_9
+"If you count three months forward from July, the month is",0,July,3,October,9,4,July_3
+Calendar arithmetic: Three months after May is,1,May,3,August,7,1,May_3
+Calendar arithmetic: Five months after December is,0,December,5,May,4,1,December_5
+"Counting forward on the calendar, Twelve months after June is",1,June,12,June,5,2,June_12
+"Starting in August, advancing by four months brings us to",1,August,4,December,11,3,August_4
+"In calendar math, eight months past October is",1,October,8,June,5,9,October_8
+"If you count twelve months forward from November, the month is",0,November,12,November,10,4,November_12
+Calendar arithmetic: Three months after April is,1,April,3,July,6,1,April_3
+Let's do some calendar math. Three months from October is,1,October,3,January,0,0,October_3
+Add nine months to December and you get,0,December,9,September,8,6,December_9
+Going forward four months from November lands on,0,November,4,March,2,5,November_4
+Calendar arithmetic: One months after June is,1,June,1,July,6,1,June_1
+Going forward twelve months from October lands on,0,October,12,October,9,5,October_12
+Let's do some calendar math. Five months from May is,0,May,5,October,9,0,May_5
+"Starting in October, advancing by six months brings us to",0,October,6,April,3,3,October_6
+"On the calendar, twelve months following February is",1,February,12,February,1,7,February_12
+Going forward nine months from September lands on,1,September,9,June,5,5,September_9
+Going forward nine months from June lands on,0,June,9,March,2,5,June_9
+Add three months to August and you get,0,August,3,November,10,6,August_3
+Calendar arithmetic: Four months after April is,1,April,4,August,7,1,April_4
+Let's do some calendar math. Six months from December is,1,December,6,June,5,0,December_6
+"In calendar math, seven months past July is",1,July,7,February,1,9,July_7
+Let's do some calendar math. Nine months from July is,0,July,9,April,3,0,July_9
+Moving ahead one months from February reaches,0,February,1,March,2,8,February_1
+Let's do some calendar math. Ten months from September is,1,September,10,July,6,0,September_10
+"Starting in October, advancing by two months brings us to",1,October,2,December,11,3,October_2
+"If you count eleven months forward from September, the month is",1,September,11,August,7,4,September_11
+"Starting in May, advancing by one months brings us to",1,May,1,June,5,3,May_1
+Calendar arithmetic: Ten months after February is,1,February,10,December,11,1,February_10
+Calendar arithmetic: Nine months after September is,1,September,9,June,5,1,September_9
+"Counting forward on the calendar, Eight months after February is",0,February,8,October,9,2,February_8
+"Starting in February, advancing by three months brings us to",0,February,3,May,4,3,February_3
+Moving ahead nine months from February reaches,0,February,9,November,10,8,February_9
+"Counting forward on the calendar, Eleven months after April is",0,April,11,March,2,2,April_11
+Let's do some calendar math. Two months from September is,0,September,2,November,10,0,September_2
+"On the calendar, ten months following November is",0,November,10,September,8,7,November_10
+Add six months to January and you get,1,January,6,July,6,6,January_6
+Let's do some calendar math. Seven months from September is,0,September,7,April,3,0,September_7
+"Starting in January, advancing by three months brings us to",0,January,3,April,3,3,January_3
+"In calendar math, two months past October is",1,October,2,December,11,9,October_2
+Moving ahead four months from December reaches,0,December,4,April,3,8,December_4
+Going forward five months from August lands on,1,August,5,January,0,5,August_5
+"In calendar math, eleven months past January is",1,January,11,December,11,9,January_11
+"Counting forward on the calendar, Three months after February is",0,February,3,May,4,2,February_3
+Moving ahead one months from June reaches,1,June,1,July,6,8,June_1
+Moving ahead twelve months from February reaches,1,February,12,February,1,8,February_12
+"Counting forward on the calendar, Five months after September is",1,September,5,February,1,2,September_5
+Calendar arithmetic: Eight months after August is,0,August,8,April,3,1,August_8
+Moving ahead eight months from April reaches,1,April,8,December,11,8,April_8
+"On the calendar, three months following January is",0,January,3,April,3,7,January_3
+"Counting forward on the calendar, Six months after February is",1,February,6,August,7,2,February_6
+Let's do some calendar math. Ten months from October is,1,October,10,August,7,0,October_10
+Moving ahead twelve months from January reaches,1,January,12,January,0,8,January_12
+"If you count two months forward from September, the month is",0,September,2,November,10,4,September_2
+Calendar arithmetic: Ten months after September is,1,September,10,July,6,1,September_10
+"On the calendar, nine months following April is",1,April,9,January,0,7,April_9
+"On the calendar, eight months following March is",0,March,8,November,10,7,March_8
+Let's do some calendar math. Twelve months from June is,1,June,12,June,5,0,June_12
+Let's do some calendar math. Eleven months from August is,1,August,11,July,6,0,August_11
+Add five months to August and you get,1,August,5,January,0,6,August_5
+Let's do some calendar math. Ten months from March is,1,March,10,January,0,0,March_10
+Moving ahead nine months from December reaches,0,December,9,September,8,8,December_9
+"Starting in February, advancing by five months brings us to",1,February,5,July,6,3,February_5
+"Starting in February, advancing by two months brings us to",0,February,2,April,3,3,February_2
+Going forward two months from September lands on,0,September,2,November,10,5,September_2
+"On the calendar, eight months following August is",0,August,8,April,3,7,August_8
+"On the calendar, one months following June is",1,June,1,July,6,7,June_1
+Add six months to September and you get,0,September,6,March,2,6,September_6
+Let's do some calendar math. Six months from July is,1,July,6,January,0,0,July_6
+Let's do some calendar math. One months from August is,0,August,1,September,8,0,August_1
+Moving ahead eight months from August reaches,0,August,8,April,3,8,August_8
+Let's do some calendar math. Eleven months from July is,1,July,11,June,5,0,July_11
+"Starting in March, advancing by two months brings us to",0,March,2,May,4,3,March_2
+Going forward seven months from November lands on,1,November,7,June,5,5,November_7
+"If you count five months forward from September, the month is",1,September,5,February,1,4,September_5
+"In calendar math, four months past January is",0,January,4,May,4,9,January_4
+"On the calendar, six months following March is",0,March,6,September,8,7,March_6
+"Starting in January, advancing by five months brings us to",1,January,5,June,5,3,January_5
+"If you count nine months forward from June, the month is",0,June,9,March,2,4,June_9
+Going forward eleven months from March lands on,1,March,11,February,1,5,March_11
+"On the calendar, two months following January is",0,January,2,March,2,7,January_2
+"On the calendar, seven months following December is",1,December,7,July,6,7,December_7
+"Counting forward on the calendar, Nine months after October is",1,October,9,July,6,2,October_9
+Moving ahead six months from September reaches,0,September,6,March,2,8,September_6
+"On the calendar, eleven months following April is",0,April,11,March,2,7,April_11
+Moving ahead ten months from March reaches,1,March,10,January,0,8,March_10
+Let's do some calendar math. Nine months from September is,1,September,9,June,5,0,September_9
+"If you count ten months forward from March, the month is",1,March,10,January,0,4,March_10
+Going forward six months from August lands on,1,August,6,February,1,5,August_6
+"On the calendar, nine months following October is",1,October,9,July,6,7,October_9
+Going forward seven months from December lands on,1,December,7,July,6,5,December_7
+Let's do some calendar math. Three months from June is,0,June,3,September,8,0,June_3
+Calendar arithmetic: Six months after December is,1,December,6,June,5,1,December_6
+Add ten months to June and you get,0,June,10,April,3,6,June_10
+Calendar arithmetic: Eleven months after August is,1,August,11,July,6,1,August_11
+Calendar arithmetic: Eight months after July is,0,July,8,March,2,1,July_8
+Calendar arithmetic: Two months after January is,0,January,2,March,2,1,January_2
+"In calendar math, one months past May is",1,May,1,June,5,9,May_1
+"Counting forward on the calendar, Two months after August is",0,August,2,October,9,2,August_2
+Let's do some calendar math. Eleven months from October is,0,October,11,September,8,0,October_11
+"On the calendar, four months following July is",0,July,4,November,10,7,July_4
+Calendar arithmetic: Eleven months after September is,1,September,11,August,7,1,September_11
+"In calendar math, eight months past August is",0,August,8,April,3,9,August_8
+Let's do some calendar math. Ten months from January is,0,January,10,November,10,0,January_10
+"Starting in February, advancing by six months brings us to",1,February,6,August,7,3,February_6
+"If you count one months forward from December, the month is",1,December,1,January,0,4,December_1
+Calendar arithmetic: Four months after October is,1,October,4,February,1,1,October_4
+"If you count six months forward from February, the month is",1,February,6,August,7,4,February_6
+"Counting forward on the calendar, Six months after September is",0,September,6,March,2,2,September_6
+"On the calendar, twelve months following June is",1,June,12,June,5,7,June_12
+"In calendar math, eleven months past April is",0,April,11,March,2,9,April_11
+"Starting in November, advancing by six months brings us to",0,November,6,May,4,3,November_6
+Moving ahead two months from August reaches,0,August,2,October,9,8,August_2
+Going forward four months from May lands on,0,May,4,September,8,5,May_4
+"Starting in March, advancing by five months brings us to",1,March,5,August,7,3,March_5
+Going forward four months from January lands on,0,January,4,May,4,5,January_4
+"In calendar math, nine months past March is",1,March,9,December,11,9,March_9
+Calendar arithmetic: One months after January is,1,January,1,February,1,1,January_1
+"Starting in June, advancing by ten months brings us to",0,June,10,April,3,3,June_10
+"On the calendar, two months following May is",1,May,2,July,6,7,May_2
+Going forward eight months from February lands on,0,February,8,October,9,5,February_8
+"In calendar math, twelve months past March is",0,March,12,March,2,9,March_12
+Going forward twelve months from January lands on,1,January,12,January,0,5,January_12
+"Starting in September, advancing by twelve months brings us to",0,September,12,September,8,3,September_12
+Calendar arithmetic: Ten months after March is,1,March,10,January,0,1,March_10
+"In calendar math, ten months past August is",1,August,10,June,5,9,August_10
+"If you count two months forward from November, the month is",1,November,2,January,0,4,November_2
+Add four months to January and you get,0,January,4,May,4,6,January_4
+Add seven months to November and you get,1,November,7,June,5,6,November_7
+Going forward four months from August lands on,1,August,4,December,11,5,August_4
+Add one months to January and you get,1,January,1,February,1,6,January_1
+"In calendar math, six months past December is",1,December,6,June,5,9,December_6
+Let's do some calendar math. Eight months from January is,0,January,8,September,8,0,January_8
+Add twelve months to January and you get,1,January,12,January,0,6,January_12
+"If you count eight months forward from August, the month is",0,August,8,April,3,4,August_8
+"On the calendar, twelve months following September is",0,September,12,September,8,7,September_12
+"Counting forward on the calendar, Ten months after June is",0,June,10,April,3,2,June_10
+Going forward four months from June lands on,0,June,4,October,9,5,June_4
+Moving ahead seven months from February reaches,0,February,7,September,8,8,February_7
+"Counting forward on the calendar, Six months after April is",0,April,6,October,9,2,April_6
+Add five months to December and you get,0,December,5,May,4,6,December_5
+"On the calendar, twelve months following August is",1,August,12,August,7,7,August_12
+"On the calendar, seven months following June is",1,June,7,January,0,7,June_7
+Calendar arithmetic: Seven months after October is,0,October,7,May,4,1,October_7
+"In calendar math, four months past July is",0,July,4,November,10,9,July_4
+"Counting forward on the calendar, One months after August is",0,August,1,September,8,2,August_1
+"On the calendar, four months following October is",1,October,4,February,1,7,October_4
+Going forward one months from December lands on,1,December,1,January,0,5,December_1
+Let's do some calendar math. Eleven months from December is,0,December,11,November,10,0,December_11
+"Starting in August, advancing by ten months brings us to",1,August,10,June,5,3,August_10
+"On the calendar, three months following August is",0,August,3,November,10,7,August_3
+"In calendar math, seven months past March is",0,March,7,October,9,9,March_7
+"On the calendar, eleven months following June is",0,June,11,May,4,7,June_11
+"In calendar math, six months past August is",1,August,6,February,1,9,August_6
+"Starting in January, advancing by nine months brings us to",0,January,9,October,9,3,January_9
+"Starting in September, advancing by four months brings us to",1,September,4,January,0,3,September_4
+Moving ahead five months from September reaches,1,September,5,February,1,8,September_5
+Calendar arithmetic: Eleven months after July is,1,July,11,June,5,1,July_11
+Add nine months to September and you get,1,September,9,June,5,6,September_9
+Calendar arithmetic: One months after August is,0,August,1,September,8,1,August_1
+Moving ahead six months from July reaches,1,July,6,January,0,8,July_6
+Moving ahead twelve months from August reaches,1,August,12,August,7,8,August_12
+Calendar arithmetic: Nine months after June is,0,June,9,March,2,1,June_9
+Let's do some calendar math. Eight months from July is,0,July,8,March,2,0,July_8
+Calendar arithmetic: Five months after January is,1,January,5,June,5,1,January_5
+Going forward eleven months from August lands on,1,August,11,July,6,5,August_11
+Add ten months to December and you get,0,December,10,October,9,6,December_10
+"If you count twelve months forward from August, the month is",1,August,12,August,7,4,August_12
+"On the calendar, seven months following September is",0,September,7,April,3,7,September_7
+"On the calendar, five months following July is",1,July,5,December,11,7,July_5
+Going forward nine months from October lands on,1,October,9,July,6,5,October_9
+Let's do some calendar math. Two months from December is,1,December,2,February,1,0,December_2
+"On the calendar, eleven months following May is",0,May,11,April,3,7,May_11
+"Counting forward on the calendar, One months after November is",1,November,1,December,11,2,November_1
+Moving ahead three months from October reaches,1,October,3,January,0,8,October_3
+"Starting in July, advancing by four months brings us to",0,July,4,November,10,3,July_4
+Moving ahead two months from April reaches,1,April,2,June,5,8,April_2
+"Starting in July, advancing by one months brings us to",1,July,1,August,7,3,July_1
+"In calendar math, one months past August is",0,August,1,September,8,9,August_1
+"Counting forward on the calendar, Twelve months after May is",0,May,12,May,4,2,May_12
+"Counting forward on the calendar, Three months after September is",1,September,3,December,11,2,September_3
+Let's do some calendar math. One months from January is,1,January,1,February,1,0,January_1
+"Counting forward on the calendar, One months after July is",1,July,1,August,7,2,July_1
+Going forward one months from October lands on,0,October,1,November,10,5,October_1
+"In calendar math, six months past June is",1,June,6,December,11,9,June_6
+"Starting in April, advancing by eight months brings us to",1,April,8,December,11,3,April_8
+Moving ahead seven months from July reaches,1,July,7,February,1,8,July_7
+Let's do some calendar math. Ten months from May is,0,May,10,March,2,0,May_10
+"If you count two months forward from June, the month is",1,June,2,August,7,4,June_2
+"In calendar math, eight months past September is",0,September,8,May,4,9,September_8
+Add eleven months to November and you get,0,November,11,October,9,6,November_11
+Add four months to July and you get,0,July,4,November,10,6,July_4
+Calendar arithmetic: Five months after March is,1,March,5,August,7,1,March_5
+"Starting in February, advancing by seven months brings us to",0,February,7,September,8,3,February_7
+Let's do some calendar math. Six months from November is,0,November,6,May,4,0,November_6
+Add four months to April and you get,1,April,4,August,7,6,April_4
+"Starting in September, advancing by three months brings us to",1,September,3,December,11,3,September_3
+"If you count six months forward from December, the month is",1,December,6,June,5,4,December_6
+Let's do some calendar math. Seven months from August is,0,August,7,March,2,0,August_7
+"In calendar math, two months past September is",0,September,2,November,10,9,September_2
+Calendar arithmetic: Two months after April is,1,April,2,June,5,1,April_2
+Add seven months to June and you get,1,June,7,January,0,6,June_7
+Going forward seven months from June lands on,1,June,7,January,0,5,June_7
+"Counting forward on the calendar, Seven months after November is",1,November,7,June,5,2,November_7
+Calendar arithmetic: Twelve months after September is,0,September,12,September,8,1,September_12
+Let's do some calendar math. Ten months from June is,0,June,10,April,3,0,June_10
+Going forward twelve months from July lands on,1,July,12,July,6,5,July_12
+Let's do some calendar math. Twelve months from November is,0,November,12,November,10,0,November_12
+"Counting forward on the calendar, One months after February is",0,February,1,March,2,2,February_1
+Add twelve months to July and you get,1,July,12,July,6,6,July_12
+"Counting forward on the calendar, Three months after April is",1,April,3,July,6,2,April_3
+"In calendar math, four months past October is",1,October,4,February,1,9,October_4
+"On the calendar, three months following June is",0,June,3,September,8,7,June_3
+"Starting in June, advancing by eight months brings us to",1,June,8,February,1,3,June_8
+Add two months to July and you get,0,July,2,September,8,6,July_2
+Going forward five months from October lands on,0,October,5,March,2,5,October_5
+"Counting forward on the calendar, Five months after July is",1,July,5,December,11,2,July_5
+"Starting in June, advancing by four months brings us to",0,June,4,October,9,3,June_4
+"In calendar math, ten months past April is",1,April,10,February,1,9,April_10
+"Counting forward on the calendar, Three months after May is",1,May,3,August,7,2,May_3
+"Counting forward on the calendar, Two months after December is",1,December,2,February,1,2,December_2
+Calendar arithmetic: Nine months after February is,0,February,9,November,10,1,February_9
+Let's do some calendar math. Five months from March is,1,March,5,August,7,0,March_5
+"Starting in August, advancing by one months brings us to",0,August,1,September,8,3,August_1
+Calendar arithmetic: Two months after May is,1,May,2,July,6,1,May_2
+"On the calendar, three months following May is",1,May,3,August,7,7,May_3
+"In calendar math, one months past February is",0,February,1,March,2,9,February_1
+"In calendar math, twelve months past January is",1,January,12,January,0,9,January_12
+Calendar arithmetic: Two months after March is,0,March,2,May,4,1,March_2
+Add eleven months to December and you get,0,December,11,November,10,6,December_11
+"If you count five months forward from July, the month is",1,July,5,December,11,4,July_5
+Calendar arithmetic: Six months after March is,0,March,6,September,8,1,March_6
+"Starting in August, advancing by three months brings us to",0,August,3,November,10,3,August_3
+Moving ahead two months from February reaches,0,February,2,April,3,8,February_2
+Moving ahead ten months from November reaches,0,November,10,September,8,8,November_10
+"Starting in May, advancing by twelve months brings us to",0,May,12,May,4,3,May_12
+Let's do some calendar math. Two months from July is,0,July,2,September,8,0,July_2
+Moving ahead three months from May reaches,1,May,3,August,7,8,May_3
+"If you count twelve months forward from January, the month is",1,January,12,January,0,4,January_12
+Going forward seven months from March lands on,0,March,7,October,9,5,March_7
+"If you count ten months forward from July, the month is",0,July,10,May,4,4,July_10
+Going forward three months from November lands on,1,November,3,February,1,5,November_3
+Calendar arithmetic: Seven months after August is,0,August,7,March,2,1,August_7
+Going forward one months from February lands on,0,February,1,March,2,5,February_1
+Calendar arithmetic: Eleven months after June is,0,June,11,May,4,1,June_11
+Calendar arithmetic: Seven months after February is,0,February,7,September,8,1,February_7
+Let's do some calendar math. One months from December is,1,December,1,January,0,0,December_1
+"On the calendar, eight months following May is",1,May,8,January,0,7,May_8
+Calendar arithmetic: Seven months after July is,1,July,7,February,1,1,July_7
+Moving ahead three months from March reaches,1,March,3,June,5,8,March_3
+Calendar arithmetic: Six months after April is,0,April,6,October,9,1,April_6
+Let's do some calendar math. Six months from April is,0,April,6,October,9,0,April_6
+"If you count nine months forward from October, the month is",1,October,9,July,6,4,October_9
+Let's do some calendar math. One months from October is,0,October,1,November,10,0,October_1
+Let's do some calendar math. Three months from April is,1,April,3,July,6,0,April_3
+"Starting in December, advancing by five months brings us to",0,December,5,May,4,3,December_5
+Add five months to May and you get,0,May,5,October,9,6,May_5
+Moving ahead five months from June reaches,0,June,5,November,10,8,June_5
+"In calendar math, five months past August is",1,August,5,January,0,9,August_5
+"Starting in May, advancing by four months brings us to",0,May,4,September,8,3,May_4
+"Starting in April, advancing by one months brings us to",0,April,1,May,4,3,April_1
+Add three months to March and you get,1,March,3,June,5,6,March_3
+Let's do some calendar math. One months from March is,0,March,1,April,3,0,March_1
+Add eight months to June and you get,1,June,8,February,1,6,June_8
+"In calendar math, ten months past February is",1,February,10,December,11,9,February_10
+Let's do some calendar math. Nine months from June is,0,June,9,March,2,0,June_9
+Add nine months to February and you get,0,February,9,November,10,6,February_9
+Moving ahead three months from June reaches,0,June,3,September,8,8,June_3
+"Counting forward on the calendar, Seven months after July is",1,July,7,February,1,2,July_7
+"Starting in July, advancing by two months brings us to",0,July,2,September,8,3,July_2
+Going forward eleven months from November lands on,0,November,11,October,9,5,November_11
+"In calendar math, six months past January is",1,January,6,July,6,9,January_6
+"Counting forward on the calendar, Twelve months after August is",1,August,12,August,7,2,August_12
+Going forward three months from February lands on,0,February,3,May,4,5,February_3
+"If you count ten months forward from December, the month is",0,December,10,October,9,4,December_10
+Moving ahead eleven months from November reaches,0,November,11,October,9,8,November_11
+"Starting in February, advancing by eleven months brings us to",1,February,11,January,0,3,February_11
+Calendar arithmetic: One months after November is,1,November,1,December,11,1,November_1
+Let's do some calendar math. Four months from July is,0,July,4,November,10,0,July_4
+Add three months to May and you get,1,May,3,August,7,6,May_3
+Calendar arithmetic: Five months after August is,1,August,5,January,0,1,August_5
+"Starting in February, advancing by one months brings us to",0,February,1,March,2,3,February_1
+"Counting forward on the calendar, Twelve months after September is",0,September,12,September,8,2,September_12
+"If you count twelve months forward from March, the month is",0,March,12,March,2,4,March_12
+Calendar arithmetic: Nine months after March is,1,March,9,December,11,1,March_9
+Let's do some calendar math. Seven months from February is,0,February,7,September,8,0,February_7
+Moving ahead one months from October reaches,0,October,1,November,10,8,October_1
+Add six months to December and you get,1,December,6,June,5,6,December_6
+"Counting forward on the calendar, Six months after May is",0,May,6,November,10,2,May_6
+Moving ahead two months from October reaches,1,October,2,December,11,8,October_2
+Add four months to February and you get,1,February,4,June,5,6,February_4
+"If you count eight months forward from February, the month is",0,February,8,October,9,4,February_8
+Let's do some calendar math. Two months from June is,1,June,2,August,7,0,June_2
+Moving ahead eleven months from May reaches,0,May,11,April,3,8,May_11
+Calendar arithmetic: Nine months after November is,1,November,9,August,7,1,November_9
+Moving ahead nine months from January reaches,0,January,9,October,9,8,January_9
+Add nine months to January and you get,0,January,9,October,9,6,January_9
+"On the calendar, twelve months following July is",1,July,12,July,6,7,July_12
+"In calendar math, nine months past May is",1,May,9,February,1,9,May_9
+Calendar arithmetic: Three months after December is,0,December,3,March,2,1,December_3
+"On the calendar, eleven months following September is",1,September,11,August,7,7,September_11
+"If you count eleven months forward from October, the month is",0,October,11,September,8,4,October_11
+"Counting forward on the calendar, Nine months after July is",0,July,9,April,3,2,July_9
+"In calendar math, eight months past March is",0,March,8,November,10,9,March_8
+Let's do some calendar math. One months from April is,0,April,1,May,4,0,April_1
+Going forward four months from February lands on,1,February,4,June,5,5,February_4
+Moving ahead eight months from November reaches,1,November,8,July,6,8,November_8
+"If you count three months forward from August, the month is",0,August,3,November,10,4,August_3
+"In calendar math, six months past July is",1,July,6,January,0,9,July_6
+"In calendar math, three months past January is",0,January,3,April,3,9,January_3
+"Starting in October, advancing by eight months brings us to",1,October,8,June,5,3,October_8
+"On the calendar, six months following December is",1,December,6,June,5,7,December_6
+"If you count five months forward from October, the month is",0,October,5,March,2,4,October_5
+Going forward seven months from February lands on,0,February,7,September,8,5,February_7
+Calendar arithmetic: Twelve months after April is,0,April,12,April,3,1,April_12
+Add eight months to May and you get,1,May,8,January,0,6,May_8
+"Starting in March, advancing by one months brings us to",0,March,1,April,3,3,March_1
+Add five months to January and you get,1,January,5,June,5,6,January_5
+"Counting forward on the calendar, Ten months after September is",1,September,10,July,6,2,September_10
+"If you count four months forward from September, the month is",1,September,4,January,0,4,September_4
+Going forward five months from April lands on,0,April,5,September,8,5,April_5
+"In calendar math, two months past November is",1,November,2,January,0,9,November_2
+Going forward nine months from January lands on,0,January,9,October,9,5,January_9
+"Counting forward on the calendar, Twelve months after November is",0,November,12,November,10,2,November_12
+"Counting forward on the calendar, Four months after August is",1,August,4,December,11,2,August_4
+"Counting forward on the calendar, Five months after November is",0,November,5,April,3,2,November_5
+Let's do some calendar math. Three months from July is,0,July,3,October,9,0,July_3
+"In calendar math, five months past May is",0,May,5,October,9,9,May_5
+"In calendar math, twelve months past December is",1,December,12,December,11,9,December_12
+"Starting in June, advancing by nine months brings us to",0,June,9,March,2,3,June_9
+Going forward ten months from September lands on,1,September,10,July,6,5,September_10
+Calendar arithmetic: Four months after May is,0,May,4,September,8,1,May_4
+"On the calendar, nine months following September is",1,September,9,June,5,7,September_9
+"If you count five months forward from April, the month is",0,April,5,September,8,4,April_5
+Let's do some calendar math. Seven months from October is,0,October,7,May,4,0,October_7
+"Counting forward on the calendar, Ten months after November is",0,November,10,September,8,2,November_10
+"If you count two months forward from March, the month is",0,March,2,May,4,4,March_2
+Add ten months to September and you get,1,September,10,July,6,6,September_10
+Add ten months to May and you get,0,May,10,March,2,6,May_10
+"If you count five months forward from March, the month is",1,March,5,August,7,4,March_5
+"In calendar math, eleven months past July is",1,July,11,June,5,9,July_11
+Let's do some calendar math. Six months from August is,1,August,6,February,1,0,August_6
+Going forward nine months from November lands on,1,November,9,August,7,5,November_9
+"On the calendar, ten months following August is",1,August,10,June,5,7,August_10
+"In calendar math, ten months past July is",0,July,10,May,4,9,July_10
+Going forward ten months from March lands on,1,March,10,January,0,5,March_10
+"Starting in June, advancing by seven months brings us to",1,June,7,January,0,3,June_7
+"On the calendar, seven months following November is",1,November,7,June,5,7,November_7
+"In calendar math, four months past August is",1,August,4,December,11,9,August_4
+"On the calendar, two months following December is",1,December,2,February,1,7,December_2
+"On the calendar, twelve months following November is",0,November,12,November,10,7,November_12
+Let's do some calendar math. Twelve months from January is,1,January,12,January,0,0,January_12
+"Counting forward on the calendar, One months after October is",0,October,1,November,10,2,October_1
+Calendar arithmetic: Nine months after December is,0,December,9,September,8,1,December_9
+"Starting in November, advancing by four months brings us to",0,November,4,March,2,3,November_4
+Let's do some calendar math. Seven months from April is,0,April,7,November,10,0,April_7
+Going forward two months from November lands on,1,November,2,January,0,5,November_2
+Calendar arithmetic: Twelve months after February is,1,February,12,February,1,1,February_12
+"Counting forward on the calendar, Nine months after November is",1,November,9,August,7,2,November_9
+"If you count one months forward from January, the month is",1,January,1,February,1,4,January_1
+Going forward seven months from October lands on,0,October,7,May,4,5,October_7
+Calendar arithmetic: Four months after November is,0,November,4,March,2,1,November_4
+"On the calendar, nine months following July is",0,July,9,April,3,7,July_9
+"Counting forward on the calendar, Seven months after December is",1,December,7,July,6,2,December_7
+"If you count seven months forward from October, the month is",0,October,7,May,4,4,October_7
+Moving ahead six months from March reaches,0,March,6,September,8,8,March_6
+Moving ahead eleven months from June reaches,0,June,11,May,4,8,June_11
+"Starting in October, advancing by five months brings us to",0,October,5,March,2,3,October_5
+"In calendar math, six months past May is",0,May,6,November,10,9,May_6
+"If you count three months forward from September, the month is",1,September,3,December,11,4,September_3
+"If you count six months forward from October, the month is",0,October,6,April,3,4,October_6
+Add eight months to April and you get,1,April,8,December,11,6,April_8
+Moving ahead nine months from October reaches,1,October,9,July,6,8,October_9
+Going forward twelve months from November lands on,0,November,12,November,10,5,November_12
+"In calendar math, six months past October is",0,October,6,April,3,9,October_6
+Calendar arithmetic: Four months after February is,1,February,4,June,5,1,February_4
+Add eight months to March and you get,0,March,8,November,10,6,March_8
+"On the calendar, three months following December is",0,December,3,March,2,7,December_3
+Calendar arithmetic: Six months after October is,0,October,6,April,3,1,October_6
+"Counting forward on the calendar, Twelve months after April is",0,April,12,April,3,2,April_12
+"In calendar math, ten months past May is",0,May,10,March,2,9,May_10
+"Starting in July, advancing by twelve months brings us to",1,July,12,July,6,3,July_12
+"On the calendar, eight months following January is",0,January,8,September,8,7,January_8
+Going forward one months from May lands on,1,May,1,June,5,5,May_1
+Moving ahead six months from October reaches,0,October,6,April,3,8,October_6
+Going forward six months from April lands on,0,April,6,October,9,5,April_6
+"On the calendar, six months following May is",0,May,6,November,10,7,May_6
+"Starting in August, advancing by six months brings us to",1,August,6,February,1,3,August_6
+Let's do some calendar math. Eleven months from February is,1,February,11,January,0,0,February_11
+"Counting forward on the calendar, Nine months after June is",0,June,9,March,2,2,June_9
+Moving ahead ten months from June reaches,0,June,10,April,3,8,June_10
+"Counting forward on the calendar, Five months after May is",0,May,5,October,9,2,May_5
+"Counting forward on the calendar, Twelve months after December is",1,December,12,December,11,2,December_12
+"Starting in April, advancing by six months brings us to",0,April,6,October,9,3,April_6
+Calendar arithmetic: Two months after July is,0,July,2,September,8,1,July_2
+Add twelve months to April and you get,0,April,12,April,3,6,April_12
+Moving ahead five months from January reaches,1,January,5,June,5,8,January_5
+"On the calendar, four months following January is",0,January,4,May,4,7,January_4
+"In calendar math, ten months past September is",1,September,10,July,6,9,September_10
+Let's do some calendar math. Ten months from August is,1,August,10,June,5,0,August_10
+"On the calendar, one months following January is",1,January,1,February,1,7,January_1
+"If you count one months forward from November, the month is",1,November,1,December,11,4,November_1
+Add one months to December and you get,1,December,1,January,0,6,December_1
+Calendar arithmetic: Ten months after January is,0,January,10,November,10,1,January_10
+Moving ahead two months from September reaches,0,September,2,November,10,8,September_2
+"In calendar math, eleven months past December is",0,December,11,November,10,9,December_11
+Going forward ten months from June lands on,0,June,10,April,3,5,June_10
+"If you count five months forward from January, the month is",1,January,5,June,5,4,January_5
+"If you count eight months forward from November, the month is",1,November,8,July,6,4,November_8
+Moving ahead nine months from May reaches,1,May,9,February,1,8,May_9
+"Starting in May, advancing by eight months brings us to",1,May,8,January,0,3,May_8
+"Starting in November, advancing by eight months brings us to",1,November,8,July,6,3,November_8
+Going forward ten months from July lands on,0,July,10,May,4,5,July_10
+"Starting in July, advancing by nine months brings us to",0,July,9,April,3,3,July_9
+"If you count ten months forward from May, the month is",0,May,10,March,2,4,May_10
+Moving ahead one months from December reaches,1,December,1,January,0,8,December_1
+Going forward eleven months from June lands on,0,June,11,May,4,5,June_11
+Let's do some calendar math. Nine months from October is,1,October,9,July,6,0,October_9
+Going forward nine months from February lands on,0,February,9,November,10,5,February_9
+Going forward three months from October lands on,1,October,3,January,0,5,October_3
+Let's do some calendar math. Twelve months from October is,0,October,12,October,9,0,October_12
+"If you count nine months forward from July, the month is",0,July,9,April,3,4,July_9
+"If you count twelve months forward from May, the month is",0,May,12,May,4,4,May_12
+"Counting forward on the calendar, Ten months after July is",0,July,10,May,4,2,July_10
+Calendar arithmetic: Five months after November is,0,November,5,April,3,1,November_5
+"If you count eight months forward from July, the month is",0,July,8,March,2,4,July_8
+Add twelve months to June and you get,1,June,12,June,5,6,June_12
+Going forward seven months from September lands on,0,September,7,April,3,5,September_7
+Add three months to January and you get,0,January,3,April,3,6,January_3
+Let's do some calendar math. Eleven months from April is,0,April,11,March,2,0,April_11
+Moving ahead five months from August reaches,1,August,5,January,0,8,August_5
+Add eight months to November and you get,1,November,8,July,6,6,November_8
+Add one months to February and you get,0,February,1,March,2,6,February_1
+Going forward six months from May lands on,0,May,6,November,10,5,May_6
+Let's do some calendar math. Five months from January is,1,January,5,June,5,0,January_5
+Add eight months to December and you get,1,December,8,August,7,6,December_8
+Moving ahead four months from September reaches,1,September,4,January,0,8,September_4
+Calendar arithmetic: Twelve months after October is,0,October,12,October,9,1,October_12
+Moving ahead four months from October reaches,1,October,4,February,1,8,October_4
+"In calendar math, nine months past February is",0,February,9,November,10,9,February_9
+"Starting in January, advancing by twelve months brings us to",1,January,12,January,0,3,January_12
+Add seven months to December and you get,1,December,7,July,6,6,December_7
+"On the calendar, ten months following June is",0,June,10,April,3,7,June_10
+Going forward ten months from October lands on,1,October,10,August,7,5,October_10
+Moving ahead three months from December reaches,0,December,3,March,2,8,December_3
+"Counting forward on the calendar, Five months after February is",1,February,5,July,6,2,February_5
+"On the calendar, one months following November is",1,November,1,December,11,7,November_1
+"Counting forward on the calendar, Two months after March is",0,March,2,May,4,2,March_2
+Calendar arithmetic: Six months after January is,1,January,6,July,6,1,January_6
+"Starting in December, advancing by eleven months brings us to",0,December,11,November,10,3,December_11
+Let's do some calendar math. Three months from May is,1,May,3,August,7,0,May_3
+"On the calendar, ten months following October is",1,October,10,August,7,7,October_10
+Going forward seven months from January lands on,1,January,7,August,7,5,January_7
+Going forward six months from October lands on,0,October,6,April,3,5,October_6
+"Starting in April, advancing by three months brings us to",1,April,3,July,6,3,April_3
+Add twelve months to September and you get,0,September,12,September,8,6,September_12
+"If you count six months forward from July, the month is",1,July,6,January,0,4,July_6
+"Counting forward on the calendar, Four months after October is",1,October,4,February,1,2,October_4
+"Starting in July, advancing by eight months brings us to",0,July,8,March,2,3,July_8
+"Counting forward on the calendar, Nine months after March is",1,March,9,December,11,2,March_9
+Let's do some calendar math. Eight months from February is,0,February,8,October,9,0,February_8
+"If you count one months forward from October, the month is",0,October,1,November,10,4,October_1
+Let's do some calendar math. Twelve months from March is,0,March,12,March,2,0,March_12
+Add three months to April and you get,1,April,3,July,6,6,April_3
+Going forward twelve months from September lands on,0,September,12,September,8,5,September_12
+Moving ahead eight months from December reaches,1,December,8,August,7,8,December_8
+"Counting forward on the calendar, Twelve months after October is",0,October,12,October,9,2,October_12
+Add nine months to May and you get,1,May,9,February,1,6,May_9
+"Starting in September, advancing by ten months brings us to",1,September,10,July,6,3,September_10
+Going forward three months from April lands on,1,April,3,July,6,5,April_3
+"On the calendar, seven months following May is",1,May,7,December,11,7,May_7
+Calendar arithmetic: Six months after September is,0,September,6,March,2,1,September_6
+Going forward five months from June lands on,0,June,5,November,10,5,June_5
+"Starting in May, advancing by ten months brings us to",0,May,10,March,2,3,May_10
+Calendar arithmetic: Eleven months after January is,1,January,11,December,11,1,January_11
+Add two months to September and you get,0,September,2,November,10,6,September_2
+Going forward two months from December lands on,1,December,2,February,1,5,December_2
+"If you count two months forward from May, the month is",1,May,2,July,6,4,May_2
+"If you count two months forward from October, the month is",1,October,2,December,11,4,October_2
+"Starting in December, advancing by six months brings us to",1,December,6,June,5,3,December_6
+"In calendar math, five months past July is",1,July,5,December,11,9,July_5
+Let's do some calendar math. Six months from February is,1,February,6,August,7,0,February_6
+Let's do some calendar math. Eight months from November is,1,November,8,July,6,0,November_8
+Add four months to June and you get,0,June,4,October,9,6,June_4
+Add nine months to October and you get,1,October,9,July,6,6,October_9
+"In calendar math, nine months past October is",1,October,9,July,6,9,October_9
+Calendar arithmetic: Eleven months after April is,0,April,11,March,2,1,April_11
+Add nine months to November and you get,1,November,9,August,7,6,November_9
+"In calendar math, three months past October is",1,October,3,January,0,9,October_3
+Moving ahead two months from May reaches,1,May,2,July,6,8,May_2
+"If you count seven months forward from March, the month is",0,March,7,October,9,4,March_7
+Calendar arithmetic: One months after April is,0,April,1,May,4,1,April_1
+"Counting forward on the calendar, Two months after February is",0,February,2,April,3,2,February_2
+"Starting in June, advancing by five months brings us to",0,June,5,November,10,3,June_5
+"In calendar math, six months past February is",1,February,6,August,7,9,February_6
+Moving ahead six months from May reaches,0,May,6,November,10,8,May_6
+Moving ahead twelve months from March reaches,0,March,12,March,2,8,March_12
+"Starting in August, advancing by two months brings us to",0,August,2,October,9,3,August_2
+"On the calendar, two months following June is",1,June,2,August,7,7,June_2
+"Starting in April, advancing by nine months brings us to",1,April,9,January,0,3,April_9
+Calendar arithmetic: Two months after February is,0,February,2,April,3,1,February_2
+Let's do some calendar math. Five months from February is,1,February,5,July,6,0,February_5
+"On the calendar, five months following June is",0,June,5,November,10,7,June_5
+"Starting in October, advancing by seven months brings us to",0,October,7,May,4,3,October_7
+"If you count eleven months forward from July, the month is",1,July,11,June,5,4,July_11
+Moving ahead two months from March reaches,0,March,2,May,4,8,March_2
+"On the calendar, twelve months following January is",1,January,12,January,0,7,January_12
+Moving ahead seven months from May reaches,1,May,7,December,11,8,May_7
+Add twelve months to August and you get,1,August,12,August,7,6,August_12
+"In calendar math, twelve months past May is",0,May,12,May,4,9,May_12
+Calendar arithmetic: Eight months after December is,1,December,8,August,7,1,December_8
+Going forward six months from July lands on,1,July,6,January,0,5,July_6
+Calendar arithmetic: Ten months after July is,0,July,10,May,4,1,July_10
+Let's do some calendar math. Three months from March is,1,March,3,June,5,0,March_3
+"Starting in January, advancing by six months brings us to",1,January,6,July,6,3,January_6
+"In calendar math, nine months past September is",1,September,9,June,5,9,September_9
+Calendar arithmetic: Two months after August is,0,August,2,October,9,1,August_2
+Let's do some calendar math. Two months from April is,1,April,2,June,5,0,April_2
+Going forward six months from March lands on,0,March,6,September,8,5,March_6
+"On the calendar, two months following April is",1,April,2,June,5,7,April_2
+"Starting in April, advancing by two months brings us to",1,April,2,June,5,3,April_2
+Moving ahead five months from July reaches,1,July,5,December,11,8,July_5
+"In calendar math, twelve months past October is",0,October,12,October,9,9,October_12
+"If you count four months forward from October, the month is",1,October,4,February,1,4,October_4
+"In calendar math, six months past March is",0,March,6,September,8,9,March_6
+"If you count four months forward from June, the month is",0,June,4,October,9,4,June_4
+Moving ahead nine months from August reaches,0,August,9,May,4,8,August_9
+Moving ahead seven months from January reaches,1,January,7,August,7,8,January_7
+Moving ahead one months from May reaches,1,May,1,June,5,8,May_1
+"In calendar math, three months past February is",0,February,3,May,4,9,February_3
+Going forward nine months from July lands on,0,July,9,April,3,5,July_9
+Calendar arithmetic: Five months after February is,1,February,5,July,6,1,February_5
+Add nine months to August and you get,0,August,9,May,4,6,August_9
+Going forward six months from September lands on,0,September,6,March,2,5,September_6
+Moving ahead nine months from June reaches,0,June,9,March,2,8,June_9
+Add two months to February and you get,0,February,2,April,3,6,February_2
+Add two months to May and you get,1,May,2,July,6,6,May_2
+Calendar arithmetic: Nine months after January is,0,January,9,October,9,1,January_9
+"In calendar math, one months past March is",0,March,1,April,3,9,March_1
+"Starting in July, advancing by six months brings us to",1,July,6,January,0,3,July_6
+"On the calendar, eight months following November is",1,November,8,July,6,7,November_8
+Moving ahead eleven months from August reaches,1,August,11,July,6,8,August_11
+Let's do some calendar math. Eight months from September is,0,September,8,May,4,0,September_8
+"If you count eleven months forward from January, the month is",1,January,11,December,11,4,January_11
+Moving ahead five months from November reaches,0,November,5,April,3,8,November_5
+"On the calendar, four months following December is",0,December,4,April,3,7,December_4
+Let's do some calendar math. Six months from May is,0,May,6,November,10,0,May_6
+Calendar arithmetic: Eight months after January is,0,January,8,September,8,1,January_8
+"Counting forward on the calendar, Eight months after October is",1,October,8,June,5,2,October_8
+"In calendar math, six months past September is",0,September,6,March,2,9,September_6
+Calendar arithmetic: Four months after June is,0,June,4,October,9,1,June_4
+"In calendar math, three months past August is",0,August,3,November,10,9,August_3
+"On the calendar, seven months following October is",0,October,7,May,4,7,October_7
+Let's do some calendar math. Nine months from January is,0,January,9,October,9,0,January_9
+"On the calendar, seven months following January is",1,January,7,August,7,7,January_7
+Moving ahead seven months from December reaches,1,December,7,July,6,8,December_7
+"On the calendar, five months following May is",0,May,5,October,9,7,May_5
+"Starting in February, advancing by nine months brings us to",0,February,9,November,10,3,February_9
+Calendar arithmetic: Two months after October is,1,October,2,December,11,1,October_2
+Add nine months to March and you get,1,March,9,December,11,6,March_9
+Moving ahead eleven months from September reaches,1,September,11,August,7,8,September_11
+Add five months to February and you get,1,February,5,July,6,6,February_5
+"In calendar math, four months past June is",0,June,4,October,9,9,June_4
+"If you count twelve months forward from April, the month is",0,April,12,April,3,4,April_12
+"Counting forward on the calendar, Ten months after May is",0,May,10,March,2,2,May_10
+Moving ahead one months from August reaches,0,August,1,September,8,8,August_1
+Calendar arithmetic: Eleven months after October is,0,October,11,September,8,1,October_11
+Calendar arithmetic: Seven months after January is,1,January,7,August,7,1,January_7
+"Starting in April, advancing by five months brings us to",0,April,5,September,8,3,April_5
+"If you count five months forward from June, the month is",0,June,5,November,10,4,June_5
+"In calendar math, eleven months past November is",0,November,11,October,9,9,November_11
+"In calendar math, one months past June is",1,June,1,July,6,9,June_1
+"Starting in October, advancing by eleven months brings us to",0,October,11,September,8,3,October_11
+Add five months to June and you get,0,June,5,November,10,6,June_5
+"Starting in May, advancing by nine months brings us to",1,May,9,February,1,3,May_9
+"In calendar math, eight months past January is",0,January,8,September,8,9,January_8
+Moving ahead eight months from February reaches,0,February,8,October,9,8,February_8
+Calendar arithmetic: Three months after January is,0,January,3,April,3,1,January_3
+"Counting forward on the calendar, Seven months after October is",0,October,7,May,4,2,October_7
+Add seven months to August and you get,0,August,7,March,2,6,August_7
+"In calendar math, eight months past May is",1,May,8,January,0,9,May_8
+"If you count twelve months forward from July, the month is",1,July,12,July,6,4,July_12
+"Starting in March, advancing by eight months brings us to",0,March,8,November,10,3,March_8
+Calendar arithmetic: Seven months after April is,0,April,7,November,10,1,April_7
+"On the calendar, eight months following December is",1,December,8,August,7,7,December_8
+Moving ahead one months from July reaches,1,July,1,August,7,8,July_1
+"If you count nine months forward from March, the month is",1,March,9,December,11,4,March_9
+Let's do some calendar math. Twelve months from December is,1,December,12,December,11,0,December_12
+Going forward eight months from March lands on,0,March,8,November,10,5,March_8
+Add ten months to October and you get,1,October,10,August,7,6,October_10
+Calendar arithmetic: Six months after May is,0,May,6,November,10,1,May_6
+Add eight months to February and you get,0,February,8,October,9,6,February_8
+Calendar arithmetic: Four months after December is,0,December,4,April,3,1,December_4
+"Counting forward on the calendar, Six months after January is",1,January,6,July,6,2,January_6
+"In calendar math, four months past February is",1,February,4,June,5,9,February_4
+"Counting forward on the calendar, Five months after October is",0,October,5,March,2,2,October_5
+Let's do some calendar math. Three months from November is,1,November,3,February,1,0,November_3
+Moving ahead eight months from May reaches,1,May,8,January,0,8,May_8
+Calendar arithmetic: Eleven months after May is,0,May,11,April,3,1,May_11
+Going forward eight months from October lands on,1,October,8,June,5,5,October_8
+Calendar arithmetic: Seven months after September is,0,September,7,April,3,1,September_7
+"In calendar math, one months past July is",1,July,1,August,7,9,July_1
+"In calendar math, eleven months past May is",0,May,11,April,3,9,May_11
+Moving ahead two months from January reaches,0,January,2,March,2,8,January_2
+"Counting forward on the calendar, One months after September is",0,September,1,October,9,2,September_1
+Moving ahead twelve months from October reaches,0,October,12,October,9,8,October_12
+Going forward three months from December lands on,0,December,3,March,2,5,December_3
+Calendar arithmetic: Four months after July is,0,July,4,November,10,1,July_4
+"If you count six months forward from June, the month is",1,June,6,December,11,4,June_6
+Let's do some calendar math. Two months from January is,0,January,2,March,2,0,January_2
+Let's do some calendar math. Five months from October is,0,October,5,March,2,0,October_5
+"If you count three months forward from November, the month is",1,November,3,February,1,4,November_3
+"In calendar math, eight months past July is",0,July,8,March,2,9,July_8
+Add four months to August and you get,1,August,4,December,11,6,August_4
+Moving ahead six months from December reaches,1,December,6,June,5,8,December_6
+"In calendar math, five months past January is",1,January,5,June,5,9,January_5
+"Starting in January, advancing by ten months brings us to",0,January,10,November,10,3,January_10
+"On the calendar, nine months following November is",1,November,9,August,7,7,November_9
+Moving ahead nine months from September reaches,1,September,9,June,5,8,September_9
+"If you count four months forward from August, the month is",1,August,4,December,11,4,August_4
+"In calendar math, twelve months past February is",1,February,12,February,1,9,February_12
+Moving ahead ten months from September reaches,1,September,10,July,6,8,September_10
+Moving ahead seven months from November reaches,1,November,7,June,5,8,November_7
+"Counting forward on the calendar, Six months after March is",0,March,6,September,8,2,March_6
+"If you count one months forward from July, the month is",1,July,1,August,7,4,July_1
+"If you count two months forward from December, the month is",1,December,2,February,1,4,December_2
+Add one months to October and you get,0,October,1,November,10,6,October_1
+"If you count four months forward from May, the month is",0,May,4,September,8,4,May_4
+"If you count nine months forward from May, the month is",1,May,9,February,1,4,May_9
+Moving ahead one months from September reaches,0,September,1,October,9,8,September_1
+"In calendar math, one months past October is",0,October,1,November,10,9,October_1
+Moving ahead seven months from September reaches,0,September,7,April,3,8,September_7
+"In calendar math, eleven months past March is",1,March,11,February,1,9,March_11
+Going forward four months from July lands on,0,July,4,November,10,5,July_4
+"If you count ten months forward from June, the month is",0,June,10,April,3,4,June_10
+"On the calendar, five months following January is",1,January,5,June,5,7,January_5
+"Starting in November, advancing by five months brings us to",0,November,5,April,3,3,November_5
+"If you count ten months forward from September, the month is",1,September,10,July,6,4,September_10
+"If you count two months forward from January, the month is",0,January,2,March,2,4,January_2
+"On the calendar, six months following September is",0,September,6,March,2,7,September_6
+Moving ahead seven months from October reaches,0,October,7,May,4,8,October_7
+Moving ahead eight months from March reaches,0,March,8,November,10,8,March_8
+"Starting in August, advancing by nine months brings us to",0,August,9,May,4,3,August_9
+"On the calendar, four months following May is",0,May,4,September,8,7,May_4
+"Starting in October, advancing by one months brings us to",0,October,1,November,10,3,October_1
+Moving ahead seven months from April reaches,0,April,7,November,10,8,April_7
+Going forward five months from March lands on,1,March,5,August,7,5,March_5
+"In calendar math, two months past April is",1,April,2,June,5,9,April_2
+"Starting in May, advancing by five months brings us to",0,May,5,October,9,3,May_5
+Let's do some calendar math. Twelve months from August is,1,August,12,August,7,0,August_12
+"On the calendar, one months following February is",0,February,1,March,2,7,February_1
+"Starting in November, advancing by twelve months brings us to",0,November,12,November,10,3,November_12
+Moving ahead five months from October reaches,0,October,5,March,2,8,October_5
+Going forward eleven months from February lands on,1,February,11,January,0,5,February_11
+Going forward twelve months from December lands on,1,December,12,December,11,5,December_12
+Add four months to March and you get,1,March,4,July,6,6,March_4
+"On the calendar, seven months following March is",0,March,7,October,9,7,March_7
+Calendar arithmetic: Three months after June is,0,June,3,September,8,1,June_3
+"Counting forward on the calendar, Nine months after September is",1,September,9,June,5,2,September_9
+Going forward three months from July lands on,0,July,3,October,9,5,July_3
+Add seven months to January and you get,1,January,7,August,7,6,January_7
+"Counting forward on the calendar, Two months after October is",1,October,2,December,11,2,October_2
+Going forward eleven months from April lands on,0,April,11,March,2,5,April_11
+"In calendar math, four months past March is",1,March,4,July,6,9,March_4
+Moving ahead six months from August reaches,1,August,6,February,1,8,August_6
+"On the calendar, nine months following February is",0,February,9,November,10,7,February_9
+"If you count seven months forward from June, the month is",1,June,7,January,0,4,June_7
+"If you count one months forward from April, the month is",0,April,1,May,4,4,April_1
+Add one months to September and you get,0,September,1,October,9,6,September_1
+Going forward six months from January lands on,1,January,6,July,6,5,January_6
+"If you count twelve months forward from September, the month is",0,September,12,September,8,4,September_12
+Let's do some calendar math. Three months from September is,1,September,3,December,11,0,September_3
+Going forward one months from August lands on,0,August,1,September,8,5,August_1
+"Counting forward on the calendar, Eleven months after October is",0,October,11,September,8,2,October_11
+"Starting in June, advancing by eleven months brings us to",0,June,11,May,4,3,June_11
+"On the calendar, four months following June is",0,June,4,October,9,7,June_4
+"On the calendar, one months following May is",1,May,1,June,5,7,May_1
+Add six months to June and you get,1,June,6,December,11,6,June_6
+Going forward twelve months from May lands on,0,May,12,May,4,5,May_12
+Calendar arithmetic: Nine months after May is,1,May,9,February,1,1,May_9
+Let's do some calendar math. Three months from December is,0,December,3,March,2,0,December_3
+"On the calendar, eight months following April is",1,April,8,December,11,7,April_8
+Let's do some calendar math. Five months from April is,0,April,5,September,8,0,April_5
+"On the calendar, ten months following January is",0,January,10,November,10,7,January_10
+Calendar arithmetic: Three months after August is,0,August,3,November,10,1,August_3
+"Counting forward on the calendar, Seven months after August is",0,August,7,March,2,2,August_7
+"Counting forward on the calendar, One months after January is",1,January,1,February,1,2,January_1
+"Counting forward on the calendar, Eleven months after November is",0,November,11,October,9,2,November_11
+"Counting forward on the calendar, Eight months after September is",0,September,8,May,4,2,September_8
+"If you count five months forward from February, the month is",1,February,5,July,6,4,February_5
+Moving ahead eleven months from January reaches,1,January,11,December,11,8,January_11
+"On the calendar, seven months following July is",1,July,7,February,1,7,July_7
+"If you count twelve months forward from June, the month is",1,June,12,June,5,4,June_12
+Moving ahead one months from January reaches,1,January,1,February,1,8,January_1
+"Starting in August, advancing by five months brings us to",1,August,5,January,0,3,August_5
+Let's do some calendar math. Five months from June is,0,June,5,November,10,0,June_5
+Let's do some calendar math. Three months from February is,0,February,3,May,4,0,February_3
+Moving ahead five months from March reaches,1,March,5,August,7,8,March_5
+"On the calendar, nine months following May is",1,May,9,February,1,7,May_9
+"Starting in June, advancing by one months brings us to",1,June,1,July,6,3,June_1
+"Counting forward on the calendar, Eight months after August is",0,August,8,April,3,2,August_8
+Calendar arithmetic: Eight months after April is,1,April,8,December,11,1,April_8
+Going forward eight months from April lands on,1,April,8,December,11,5,April_8
+Calendar arithmetic: One months after July is,1,July,1,August,7,1,July_1
+Going forward twelve months from June lands on,1,June,12,June,5,5,June_12
+"On the calendar, nine months following June is",0,June,9,March,2,7,June_9
+Add three months to February and you get,0,February,3,May,4,6,February_3
+"Counting forward on the calendar, Two months after May is",1,May,2,July,6,2,May_2
+"If you count twelve months forward from December, the month is",1,December,12,December,11,4,December_12
+"Counting forward on the calendar, Eight months after January is",0,January,8,September,8,2,January_8
+"On the calendar, nine months following January is",0,January,9,October,9,7,January_9
+Moving ahead four months from November reaches,0,November,4,March,2,8,November_4
+"Starting in February, advancing by twelve months brings us to",1,February,12,February,1,3,February_12
+"In calendar math, ten months past December is",0,December,10,October,9,9,December_10
+Going forward twelve months from August lands on,1,August,12,August,7,5,August_12
+Calendar arithmetic: Six months after November is,0,November,6,May,4,1,November_6
+Add twelve months to November and you get,0,November,12,November,10,6,November_12
+Calendar arithmetic: Ten months after May is,0,May,10,March,2,1,May_10
+Calendar arithmetic: Six months after February is,1,February,6,August,7,1,February_6
+Going forward ten months from January lands on,0,January,10,November,10,5,January_10
+"Counting forward on the calendar, Six months after October is",0,October,6,April,3,2,October_6
+"If you count seven months forward from November, the month is",1,November,7,June,5,4,November_7
+"On the calendar, two months following November is",1,November,2,January,0,7,November_2
+"Starting in December, advancing by two months brings us to",1,December,2,February,1,3,December_2
+"On the calendar, two months following February is",0,February,2,April,3,7,February_2
+"On the calendar, six months following February is",1,February,6,August,7,7,February_6
+"On the calendar, one months following September is",0,September,1,October,9,7,September_1
+Calendar arithmetic: Two months after June is,1,June,2,August,7,1,June_2
+Let's do some calendar math. Eleven months from March is,1,March,11,February,1,0,March_11
+Going forward eight months from May lands on,1,May,8,January,0,5,May_8
+"Starting in July, advancing by five months brings us to",1,July,5,December,11,3,July_5
+"In calendar math, three months past November is",1,November,3,February,1,9,November_3
+Let's do some calendar math. Eight months from August is,0,August,8,April,3,0,August_8
+"In calendar math, eight months past June is",1,June,8,February,1,9,June_8
+Add ten months to March and you get,1,March,10,January,0,6,March_10
+"Starting in December, advancing by one months brings us to",1,December,1,January,0,3,December_1
+"In calendar math, two months past July is",0,July,2,September,8,9,July_2
+Going forward nine months from May lands on,1,May,9,February,1,5,May_9
+Calendar arithmetic: Two months after September is,0,September,2,November,10,1,September_2
+Let's do some calendar math. Two months from February is,0,February,2,April,3,0,February_2
+"Counting forward on the calendar, Four months after March is",1,March,4,July,6,2,March_4
+"If you count one months forward from March, the month is",0,March,1,April,3,4,March_1
+"Counting forward on the calendar, Four months after September is",1,September,4,January,0,2,September_4
+"In calendar math, two months past January is",0,January,2,March,2,9,January_2
+Calendar arithmetic: Eleven months after February is,1,February,11,January,0,1,February_11
+Going forward one months from November lands on,1,November,1,December,11,5,November_1
+Let's do some calendar math. Nine months from February is,0,February,9,November,10,0,February_9
+"If you count eleven months forward from June, the month is",0,June,11,May,4,4,June_11
+Moving ahead three months from January reaches,0,January,3,April,3,8,January_3
+Going forward four months from October lands on,1,October,4,February,1,5,October_4
+Moving ahead eight months from October reaches,1,October,8,June,5,8,October_8
+"Starting in November, advancing by eleven months brings us to",0,November,11,October,9,3,November_11
+"In calendar math, twelve months past September is",0,September,12,September,8,9,September_12
+"If you count three months forward from October, the month is",1,October,3,January,0,4,October_3
+Add ten months to August and you get,1,August,10,June,5,6,August_10
+Calendar arithmetic: Ten months after April is,1,April,10,February,1,1,April_10
+Add four months to October and you get,1,October,4,February,1,6,October_4
+"If you count four months forward from November, the month is",0,November,4,March,2,4,November_4
+"Starting in July, advancing by seven months brings us to",1,July,7,February,1,3,July_7
+"On the calendar, three months following July is",0,July,3,October,9,7,July_3
+"Starting in April, advancing by seven months brings us to",0,April,7,November,10,3,April_7
+Going forward five months from December lands on,0,December,5,May,4,5,December_5
+Going forward four months from March lands on,1,March,4,July,6,5,March_4
+Calendar arithmetic: One months after October is,0,October,1,November,10,1,October_1
+Let's do some calendar math. Ten months from February is,1,February,10,December,11,0,February_10
+"In calendar math, six months past April is",0,April,6,October,9,9,April_6
+"Starting in March, advancing by four months brings us to",1,March,4,July,6,3,March_4
+Moving ahead nine months from March reaches,1,March,9,December,11,8,March_9
+Calendar arithmetic: One months after December is,1,December,1,January,0,1,December_1
+Add eight months to August and you get,0,August,8,April,3,6,August_8
+Moving ahead four months from June reaches,0,June,4,October,9,8,June_4
+"Counting forward on the calendar, Two months after September is",0,September,2,November,10,2,September_2
+Going forward two months from August lands on,0,August,2,October,9,5,August_2
+"Counting forward on the calendar, Eight months after May is",1,May,8,January,0,2,May_8
+Going forward two months from May lands on,1,May,2,July,6,5,May_2
+"In calendar math, one months past April is",0,April,1,May,4,9,April_1
+Let's do some calendar math. Eleven months from November is,0,November,11,October,9,0,November_11
+Add eight months to January and you get,0,January,8,September,8,6,January_8
+"On the calendar, eight months following October is",1,October,8,June,5,7,October_8
+"In calendar math, five months past September is",1,September,5,February,1,9,September_5
+Let's do some calendar math. Four months from August is,1,August,4,December,11,0,August_4
+"Counting forward on the calendar, Seven months after April is",0,April,7,November,10,2,April_7
+Moving ahead three months from August reaches,0,August,3,November,10,8,August_3
+"Starting in March, advancing by eleven months brings us to",1,March,11,February,1,3,March_11
+Let's do some calendar math. Two months from November is,1,November,2,January,0,0,November_2
+"On the calendar, one months following April is",0,April,1,May,4,7,April_1
+"On the calendar, four months following August is",1,August,4,December,11,7,August_4
+"On the calendar, three months following November is",1,November,3,February,1,7,November_3
+Moving ahead eleven months from December reaches,0,December,11,November,10,8,December_11
+Going forward nine months from December lands on,0,December,9,September,8,5,December_9
+"On the calendar, eleven months following October is",0,October,11,September,8,7,October_11

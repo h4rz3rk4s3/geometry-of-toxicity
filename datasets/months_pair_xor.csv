@@ -1,0 +1,1441 @@
+statement,label,month_1,month_2,template_id,pair_id
+We visited the site in March and returned again in January.,1,March,January,1,March_January
+She was born in March and her brother was born in June.,1,March,June,4,March_June
+The audit covers October as well as September.,1,October,September,3,October_September
+The first conference is in June and the second conference is in June.,1,June,June,0,June_June
+She was born in May and her brother was born in May.,1,May,May,4,May_May
+The release notes were drafted in September and finalized in May.,0,September,May,6,September_May
+The two committee meetings take place in August and November.,1,August,November,9,August_November
+The two committee meetings take place in November and July.,1,November,July,9,November_July
+Peak rainfall occurred in April and once more in December.,0,April,December,8,April_December
+We visited the site in September and returned again in May.,0,September,May,1,September_May
+She was born in February and her brother was born in February.,1,February,February,4,February_February
+The first conference is in October and the second conference is in August.,1,October,August,0,October_August
+Peak rainfall occurred in June and once more in December.,0,June,December,8,June_December
+The release notes were drafted in July and finalized in May.,0,July,May,6,July_May
+The first conference is in December and the second conference is in October.,1,December,October,0,December_October
+The two committee meetings take place in January and October.,0,January,October,9,January_October
+She was born in October and her brother was born in December.,1,October,December,4,October_December
+Our office closes for maintenance in April and again in January.,1,April,January,5,April_January
+"Phase one starts in February, while phase two starts in July.",0,February,July,2,February_July
+"Phase one starts in June, while phase two starts in March.",1,June,March,2,June_March
+Peak rainfall occurred in April and once more in May.,1,April,May,8,April_May
+Flights were booked for February and also for April.,1,February,April,7,February_April
+Flights were booked for December and also for January.,0,December,January,7,December_January
+She was born in April and her brother was born in September.,0,April,September,4,April_September
+Our office closes for maintenance in September and again in April.,0,September,April,5,September_April
+Our office closes for maintenance in March and again in March.,1,March,March,5,March_March
+She was born in July and her brother was born in July.,1,July,July,4,July_July
+"Phase one starts in November, while phase two starts in August.",1,November,August,2,November_August
+The first conference is in May and the second conference is in April.,1,May,April,0,May_April
+We visited the site in November and returned again in July.,1,November,July,1,November_July
+The release notes were drafted in March and finalized in July.,0,March,July,6,March_July
+Flights were booked for September and also for October.,1,September,October,7,September_October
+The release notes were drafted in October and finalized in August.,1,October,August,6,October_August
+She was born in June and her brother was born in January.,1,June,January,4,June_January
+The audit covers September as well as August.,1,September,August,3,September_August
+Our office closes for maintenance in November and again in August.,1,November,August,5,November_August
+The first conference is in May and the second conference is in February.,1,May,February,0,May_February
+We visited the site in November and returned again in November.,1,November,November,1,November_November
+Peak rainfall occurred in January and once more in August.,0,January,August,8,January_August
+The first conference is in March and the second conference is in June.,1,March,June,0,March_June
+"Phase one starts in February, while phase two starts in November.",0,February,November,2,February_November
+Flights were booked for July and also for January.,0,July,January,7,July_January
+"Phase one starts in December, while phase two starts in November.",1,December,November,2,December_November
+We visited the site in November and returned again in December.,1,November,December,1,November_December
+Our office closes for maintenance in May and again in May.,1,May,May,5,May_May
+The two committee meetings take place in March and October.,0,March,October,9,March_October
+The first conference is in June and the second conference is in August.,0,June,August,0,June_August
+We visited the site in September and returned again in January.,0,September,January,1,September_January
+The two committee meetings take place in November and January.,0,November,January,9,November_January
+"Phase one starts in April, while phase two starts in January.",1,April,January,2,April_January
+Flights were booked for September and also for February.,0,September,February,7,September_February
+She was born in February and her brother was born in October.,0,February,October,4,February_October
+The two committee meetings take place in July and September.,1,July,September,9,July_September
+Peak rainfall occurred in February and once more in October.,0,February,October,8,February_October
+She was born in August and her brother was born in January.,0,August,January,4,August_January
+The release notes were drafted in April and finalized in October.,0,April,October,6,April_October
+"Phase one starts in December, while phase two starts in September.",1,December,September,2,December_September
+Flights were booked for June and also for August.,0,June,August,7,June_August
+The release notes were drafted in October and finalized in March.,0,October,March,6,October_March
+The first conference is in November and the second conference is in April.,0,November,April,0,November_April
+The audit covers September as well as July.,1,September,July,3,September_July
+The two committee meetings take place in November and April.,0,November,April,9,November_April
+The two committee meetings take place in July and December.,1,July,December,9,July_December
+We visited the site in August and returned again in October.,1,August,October,1,August_October
+The two committee meetings take place in November and June.,0,November,June,9,November_June
+We visited the site in May and returned again in July.,0,May,July,1,May_July
+Peak rainfall occurred in October and once more in November.,1,October,November,8,October_November
+The first conference is in April and the second conference is in September.,0,April,September,0,April_September
+The release notes were drafted in July and finalized in November.,1,July,November,6,July_November
+Flights were booked for August and also for November.,1,August,November,7,August_November
+Our office closes for maintenance in July and again in February.,0,July,February,5,July_February
+"Phase one starts in June, while phase two starts in June.",1,June,June,2,June_June
+Our office closes for maintenance in June and again in August.,0,June,August,5,June_August
+The first conference is in July and the second conference is in May.,0,July,May,0,July_May
+"Phase one starts in January, while phase two starts in October.",0,January,October,2,January_October
+"Phase one starts in July, while phase two starts in November.",1,July,November,2,July_November
+Peak rainfall occurred in July and once more in September.,1,July,September,8,July_September
+The audit covers April as well as November.,0,April,November,3,April_November
+She was born in April and her brother was born in November.,0,April,November,4,April_November
+She was born in January and her brother was born in October.,0,January,October,4,January_October
+"Phase one starts in August, while phase two starts in March.",0,August,March,2,August_March
+The first conference is in July and the second conference is in July.,1,July,July,0,July_July
+She was born in February and her brother was born in September.,0,February,September,4,February_September
+Flights were booked for July and also for June.,0,July,June,7,July_June
+Peak rainfall occurred in November and once more in February.,0,November,February,8,November_February
+Peak rainfall occurred in July and once more in December.,1,July,December,8,July_December
+We visited the site in July and returned again in May.,0,July,May,1,July_May
+The first conference is in June and the second conference is in November.,0,June,November,0,June_November
+The first conference is in February and the second conference is in April.,1,February,April,0,February_April
+"Phase one starts in December, while phase two starts in June.",0,December,June,2,December_June
+"Phase one starts in February, while phase two starts in April.",1,February,April,2,February_April
+Flights were booked for February and also for May.,1,February,May,7,February_May
+Flights were booked for April and also for May.,1,April,May,7,April_May
+The audit covers December as well as August.,1,December,August,3,December_August
+"Phase one starts in December, while phase two starts in April.",0,December,April,2,December_April
+"Phase one starts in November, while phase two starts in April.",0,November,April,2,November_April
+"Phase one starts in November, while phase two starts in June.",0,November,June,2,November_June
+Peak rainfall occurred in June and once more in June.,1,June,June,8,June_June
+Flights were booked for March and also for January.,1,March,January,7,March_January
+We visited the site in March and returned again in August.,0,March,August,1,March_August
+She was born in November and her brother was born in November.,1,November,November,4,November_November
+Flights were booked for October and also for May.,0,October,May,7,October_May
+Our office closes for maintenance in March and again in December.,0,March,December,5,March_December
+We visited the site in December and returned again in February.,0,December,February,1,December_February
+Our office closes for maintenance in December and again in October.,1,December,October,5,December_October
+She was born in February and her brother was born in December.,0,February,December,4,February_December
+The two committee meetings take place in September and April.,0,September,April,9,September_April
+The audit covers April as well as April.,1,April,April,3,April_April
+The two committee meetings take place in June and July.,0,June,July,9,June_July
+Our office closes for maintenance in January and again in January.,1,January,January,5,January_January
+"Phase one starts in June, while phase two starts in November.",0,June,November,2,June_November
+Our office closes for maintenance in August and again in September.,1,August,September,5,August_September
+The audit covers April as well as October.,0,April,October,3,April_October
+"Phase one starts in July, while phase two starts in August.",1,July,August,2,July_August
+The release notes were drafted in August and finalized in January.,0,August,January,6,August_January
+Our office closes for maintenance in August and again in July.,1,August,July,5,August_July
+Flights were booked for October and also for June.,0,October,June,7,October_June
+She was born in July and her brother was born in April.,0,July,April,4,July_April
+The release notes were drafted in February and finalized in October.,0,February,October,6,February_October
+The release notes were drafted in December and finalized in April.,0,December,April,6,December_April
+We visited the site in August and returned again in April.,0,August,April,1,August_April
+"Phase one starts in February, while phase two starts in October.",0,February,October,2,February_October
+Our office closes for maintenance in October and again in November.,1,October,November,5,October_November
+The first conference is in April and the second conference is in August.,0,April,August,0,April_August
+The release notes were drafted in November and finalized in February.,0,November,February,6,November_February
+The audit covers July as well as November.,1,July,November,3,July_November
+Peak rainfall occurred in April and once more in October.,0,April,October,8,April_October
+The audit covers June as well as March.,1,June,March,3,June_March
+The first conference is in September and the second conference is in June.,0,September,June,0,September_June
+She was born in November and her brother was born in June.,0,November,June,4,November_June
+Our office closes for maintenance in December and again in June.,0,December,June,5,December_June
+The release notes were drafted in October and finalized in July.,1,October,July,6,October_July
+She was born in April and her brother was born in October.,0,April,October,4,April_October
+Our office closes for maintenance in April and again in February.,1,April,February,5,April_February
+We visited the site in May and returned again in January.,1,May,January,1,May_January
+The audit covers July as well as March.,0,July,March,3,July_March
+The two committee meetings take place in August and July.,1,August,July,9,August_July
+We visited the site in September and returned again in August.,1,September,August,1,September_August
+The two committee meetings take place in December and March.,0,December,March,9,December_March
+The two committee meetings take place in November and December.,1,November,December,9,November_December
+She was born in May and her brother was born in August.,0,May,August,4,May_August
+She was born in October and her brother was born in August.,1,October,August,4,October_August
+She was born in September and her brother was born in August.,1,September,August,4,September_August
+We visited the site in October and returned again in August.,1,October,August,1,October_August
+The first conference is in March and the second conference is in September.,0,March,September,0,March_September
+She was born in April and her brother was born in March.,1,April,March,4,April_March
+"Phase one starts in September, while phase two starts in November.",1,September,November,2,September_November
+Our office closes for maintenance in January and again in May.,1,January,May,5,January_May
+The release notes were drafted in March and finalized in November.,0,March,November,6,March_November
+The release notes were drafted in July and finalized in July.,1,July,July,6,July_July
+We visited the site in February and returned again in August.,0,February,August,1,February_August
+The release notes were drafted in June and finalized in February.,1,June,February,6,June_February
+Flights were booked for December and also for December.,1,December,December,7,December_December
+She was born in June and her brother was born in March.,1,June,March,4,June_March
+Our office closes for maintenance in July and again in August.,1,July,August,5,July_August
+The audit covers May as well as February.,1,May,February,3,May_February
+The release notes were drafted in July and finalized in March.,0,July,March,6,July_March
+We visited the site in October and returned again in October.,1,October,October,1,October_October
+The audit covers September as well as November.,1,September,November,3,September_November
+We visited the site in July and returned again in March.,0,July,March,1,July_March
+The release notes were drafted in October and finalized in November.,1,October,November,6,October_November
+We visited the site in November and returned again in August.,1,November,August,1,November_August
+She was born in October and her brother was born in October.,1,October,October,4,October_October
+The audit covers November as well as October.,1,November,October,3,November_October
+Flights were booked for March and also for March.,1,March,March,7,March_March
+The first conference is in June and the second conference is in April.,1,June,April,0,June_April
+She was born in May and her brother was born in November.,0,May,November,4,May_November
+We visited the site in April and returned again in May.,1,April,May,1,April_May
+We visited the site in May and returned again in December.,0,May,December,1,May_December
+She was born in December and her brother was born in September.,1,December,September,4,December_September
+She was born in August and her brother was born in October.,1,August,October,4,August_October
+The release notes were drafted in February and finalized in July.,0,February,July,6,February_July
+Flights were booked for April and also for December.,0,April,December,7,April_December
+Our office closes for maintenance in October and again in February.,0,October,February,5,October_February
+The release notes were drafted in February and finalized in June.,1,February,June,6,February_June
+The two committee meetings take place in August and December.,1,August,December,9,August_December
+The first conference is in March and the second conference is in July.,0,March,July,0,March_July
+The first conference is in May and the second conference is in September.,0,May,September,0,May_September
+The two committee meetings take place in April and August.,0,April,August,9,April_August
+Our office closes for maintenance in August and again in March.,0,August,March,5,August_March
+The release notes were drafted in May and finalized in June.,1,May,June,6,May_June
+"Phase one starts in May, while phase two starts in July.",0,May,July,2,May_July
+The release notes were drafted in May and finalized in January.,1,May,January,6,May_January
+The audit covers November as well as September.,1,November,September,3,November_September
+Our office closes for maintenance in June and again in January.,1,June,January,5,June_January
+Our office closes for maintenance in January and again in February.,1,January,February,5,January_February
+Flights were booked for June and also for June.,1,June,June,7,June_June
+"Phase one starts in April, while phase two starts in September.",0,April,September,2,April_September
+The audit covers December as well as October.,1,December,October,3,December_October
+Flights were booked for September and also for March.,0,September,March,7,September_March
+Our office closes for maintenance in May and again in March.,1,May,March,5,May_March
+The first conference is in September and the second conference is in April.,0,September,April,0,September_April
+The audit covers December as well as March.,0,December,March,3,December_March
+Flights were booked for February and also for August.,0,February,August,7,February_August
+"Phase one starts in August, while phase two starts in September.",1,August,September,2,August_September
+She was born in January and her brother was born in March.,1,January,March,4,January_March
+Peak rainfall occurred in September and once more in August.,1,September,August,8,September_August
+The two committee meetings take place in February and July.,0,February,July,9,February_July
+The two committee meetings take place in January and September.,0,January,September,9,January_September
+Peak rainfall occurred in October and once more in October.,1,October,October,8,October_October
+She was born in January and her brother was born in August.,0,January,August,4,January_August
+Flights were booked for August and also for September.,1,August,September,7,August_September
+The release notes were drafted in March and finalized in December.,0,March,December,6,March_December
+Peak rainfall occurred in December and once more in February.,0,December,February,8,December_February
+Peak rainfall occurred in May and once more in December.,0,May,December,8,May_December
+The two committee meetings take place in October and October.,1,October,October,9,October_October
+Our office closes for maintenance in April and again in October.,0,April,October,5,April_October
+The two committee meetings take place in September and November.,1,September,November,9,September_November
+Our office closes for maintenance in December and again in August.,1,December,August,5,December_August
+Our office closes for maintenance in May and again in November.,0,May,November,5,May_November
+The audit covers November as well as January.,0,November,January,3,November_January
+The release notes were drafted in February and finalized in November.,0,February,November,6,February_November
+The two committee meetings take place in December and May.,0,December,May,9,December_May
+The two committee meetings take place in November and August.,1,November,August,9,November_August
+Flights were booked for February and also for March.,1,February,March,7,February_March
+"Phase one starts in October, while phase two starts in March.",0,October,March,2,October_March
+We visited the site in June and returned again in May.,1,June,May,1,June_May
+Peak rainfall occurred in February and once more in November.,0,February,November,8,February_November
+We visited the site in August and returned again in December.,1,August,December,1,August_December
+The first conference is in May and the second conference is in November.,0,May,November,0,May_November
+The release notes were drafted in June and finalized in March.,1,June,March,6,June_March
+The release notes were drafted in March and finalized in May.,1,March,May,6,March_May
+"Phase one starts in May, while phase two starts in September.",0,May,September,2,May_September
+Our office closes for maintenance in September and again in January.,0,September,January,5,September_January
+The first conference is in February and the second conference is in December.,0,February,December,0,February_December
+The first conference is in September and the second conference is in December.,1,September,December,0,September_December
+"Phase one starts in December, while phase two starts in August.",1,December,August,2,December_August
+The release notes were drafted in May and finalized in November.,0,May,November,6,May_November
+The two committee meetings take place in April and December.,0,April,December,9,April_December
+Peak rainfall occurred in May and once more in April.,1,May,April,8,May_April
+Peak rainfall occurred in January and once more in October.,0,January,October,8,January_October
+"Phase one starts in June, while phase two starts in July.",0,June,July,2,June_July
+Flights were booked for March and also for September.,0,March,September,7,March_September
+"Phase one starts in January, while phase two starts in February.",1,January,February,2,January_February
+The release notes were drafted in August and finalized in June.,0,August,June,6,August_June
+The audit covers December as well as July.,1,December,July,3,December_July
+Peak rainfall occurred in December and once more in May.,0,December,May,8,December_May
+The audit covers September as well as February.,0,September,February,3,September_February
+Peak rainfall occurred in December and once more in December.,1,December,December,8,December_December
+Our office closes for maintenance in January and again in March.,1,January,March,5,January_March
+She was born in July and her brother was born in February.,0,July,February,4,July_February
+Our office closes for maintenance in January and again in August.,0,January,August,5,January_August
+We visited the site in August and returned again in June.,0,August,June,1,August_June
+Flights were booked for July and also for February.,0,July,February,7,July_February
+Flights were booked for August and also for May.,0,August,May,7,August_May
+We visited the site in May and returned again in May.,1,May,May,1,May_May
+The two committee meetings take place in March and March.,1,March,March,9,March_March
+The first conference is in November and the second conference is in September.,1,November,September,0,November_September
+Peak rainfall occurred in May and once more in October.,0,May,October,8,May_October
+The first conference is in July and the second conference is in October.,1,July,October,0,July_October
+The two committee meetings take place in May and July.,0,May,July,9,May_July
+"Phase one starts in August, while phase two starts in October.",1,August,October,2,August_October
+Flights were booked for September and also for August.,1,September,August,7,September_August
+The audit covers May as well as November.,0,May,November,3,May_November
+Peak rainfall occurred in July and once more in August.,1,July,August,8,July_August
+The first conference is in October and the second conference is in April.,0,October,April,0,October_April
+Peak rainfall occurred in July and once more in March.,0,July,March,8,July_March
+She was born in December and her brother was born in November.,1,December,November,4,December_November
+The release notes were drafted in April and finalized in July.,0,April,July,6,April_July
+"Phase one starts in July, while phase two starts in December.",1,July,December,2,July_December
+The release notes were drafted in November and finalized in May.,0,November,May,6,November_May
+The audit covers October as well as October.,1,October,October,3,October_October
+Flights were booked for December and also for May.,0,December,May,7,December_May
+The release notes were drafted in April and finalized in September.,0,April,September,6,April_September
+Peak rainfall occurred in July and once more in October.,1,July,October,8,July_October
+"Phase one starts in July, while phase two starts in February.",0,July,February,2,July_February
+The two committee meetings take place in December and February.,0,December,February,9,December_February
+The release notes were drafted in August and finalized in November.,1,August,November,6,August_November
+The two committee meetings take place in February and August.,0,February,August,9,February_August
+"Phase one starts in July, while phase two starts in June.",0,July,June,2,July_June
+The audit covers January as well as January.,1,January,January,3,January_January
+"Phase one starts in July, while phase two starts in April.",0,July,April,2,July_April
+The release notes were drafted in November and finalized in March.,0,November,March,6,November_March
+Flights were booked for November and also for November.,1,November,November,7,November_November
+She was born in May and her brother was born in March.,1,May,March,4,May_March
+She was born in May and her brother was born in July.,0,May,July,4,May_July
+The release notes were drafted in November and finalized in June.,0,November,June,6,November_June
+We visited the site in October and returned again in March.,0,October,March,1,October_March
+Flights were booked for April and also for October.,0,April,October,7,April_October
+She was born in April and her brother was born in June.,1,April,June,4,April_June
+The two committee meetings take place in October and May.,0,October,May,9,October_May
+Our office closes for maintenance in July and again in May.,0,July,May,5,July_May
+The first conference is in August and the second conference is in March.,0,August,March,0,August_March
+The two committee meetings take place in June and December.,0,June,December,9,June_December
+We visited the site in November and returned again in February.,0,November,February,1,November_February
+The two committee meetings take place in November and October.,1,November,October,9,November_October
+The audit covers June as well as February.,1,June,February,3,June_February
+The two committee meetings take place in April and September.,0,April,September,9,April_September
+Flights were booked for December and also for September.,1,December,September,7,December_September
+She was born in September and her brother was born in June.,0,September,June,4,September_June
+We visited the site in July and returned again in June.,0,July,June,1,July_June
+The first conference is in October and the second conference is in June.,0,October,June,0,October_June
+Our office closes for maintenance in November and again in June.,0,November,June,5,November_June
+Peak rainfall occurred in December and once more in October.,1,December,October,8,December_October
+We visited the site in March and returned again in July.,0,March,July,1,March_July
+The audit covers April as well as December.,0,April,December,3,April_December
+"Phase one starts in May, while phase two starts in November.",0,May,November,2,May_November
+The two committee meetings take place in December and September.,1,December,September,9,December_September
+The release notes were drafted in June and finalized in November.,0,June,November,6,June_November
+The release notes were drafted in April and finalized in June.,1,April,June,6,April_June
+The audit covers May as well as July.,0,May,July,3,May_July
+The two committee meetings take place in May and April.,1,May,April,9,May_April
+Flights were booked for December and also for October.,1,December,October,7,December_October
+The first conference is in March and the second conference is in August.,0,March,August,0,March_August
+We visited the site in June and returned again in July.,0,June,July,1,June_July
+The release notes were drafted in March and finalized in June.,1,March,June,6,March_June
+The two committee meetings take place in November and September.,1,November,September,9,November_September
+Our office closes for maintenance in March and again in January.,1,March,January,5,March_January
+Our office closes for maintenance in June and again in June.,1,June,June,5,June_June
+"Phase one starts in March, while phase two starts in May.",1,March,May,2,March_May
+We visited the site in April and returned again in September.,0,April,September,1,April_September
+The two committee meetings take place in December and August.,1,December,August,9,December_August
+"Phase one starts in December, while phase two starts in January.",0,December,January,2,December_January
+She was born in January and her brother was born in July.,0,January,July,4,January_July
+"Phase one starts in March, while phase two starts in November.",0,March,November,2,March_November
+The first conference is in July and the second conference is in December.,1,July,December,0,July_December
+The first conference is in May and the second conference is in January.,1,May,January,0,May_January
+We visited the site in January and returned again in December.,0,January,December,1,January_December
+Peak rainfall occurred in July and once more in November.,1,July,November,8,July_November
+Flights were booked for August and also for June.,0,August,June,7,August_June
+"Phase one starts in May, while phase two starts in April.",1,May,April,2,May_April
+Flights were booked for July and also for November.,1,July,November,7,July_November
+The two committee meetings take place in January and July.,0,January,July,9,January_July
+The two committee meetings take place in May and March.,1,May,March,9,May_March
+The audit covers February as well as April.,1,February,April,3,February_April
+We visited the site in March and returned again in December.,0,March,December,1,March_December
+Peak rainfall occurred in May and once more in May.,1,May,May,8,May_May
+Peak rainfall occurred in April and once more in September.,0,April,September,8,April_September
+The audit covers March as well as July.,0,March,July,3,March_July
+Flights were booked for September and also for April.,0,September,April,7,September_April
+The release notes were drafted in March and finalized in January.,1,March,January,6,March_January
+Flights were booked for November and also for April.,0,November,April,7,November_April
+Flights were booked for December and also for November.,1,December,November,7,December_November
+"Phase one starts in August, while phase two starts in June.",0,August,June,2,August_June
+The audit covers January as well as April.,1,January,April,3,January_April
+The two committee meetings take place in December and January.,0,December,January,9,December_January
+The audit covers August as well as December.,1,August,December,3,August_December
+She was born in January and her brother was born in September.,0,January,September,4,January_September
+We visited the site in September and returned again in April.,0,September,April,1,September_April
+Peak rainfall occurred in July and once more in February.,0,July,February,8,July_February
+The audit covers May as well as June.,1,May,June,3,May_June
+She was born in November and her brother was born in September.,1,November,September,4,November_September
+Peak rainfall occurred in March and once more in July.,0,March,July,8,March_July
+"Phase one starts in June, while phase two starts in April.",1,June,April,2,June_April
+The two committee meetings take place in June and November.,0,June,November,9,June_November
+Our office closes for maintenance in September and again in November.,1,September,November,5,September_November
+The audit covers February as well as October.,0,February,October,3,February_October
+Our office closes for maintenance in August and again in October.,1,August,October,5,August_October
+The first conference is in May and the second conference is in July.,0,May,July,0,May_July
+The release notes were drafted in July and finalized in October.,1,July,October,6,July_October
+Our office closes for maintenance in December and again in November.,1,December,November,5,December_November
+"Phase one starts in March, while phase two starts in January.",1,March,January,2,March_January
+Our office closes for maintenance in November and again in October.,1,November,October,5,November_October
+The first conference is in October and the second conference is in February.,0,October,February,0,October_February
+The release notes were drafted in November and finalized in April.,0,November,April,6,November_April
+The first conference is in September and the second conference is in May.,0,September,May,0,September_May
+"Phase one starts in August, while phase two starts in November.",1,August,November,2,August_November
+She was born in April and her brother was born in July.,0,April,July,4,April_July
+The release notes were drafted in May and finalized in April.,1,May,April,6,May_April
+Peak rainfall occurred in April and once more in June.,1,April,June,8,April_June
+"Phase one starts in January, while phase two starts in September.",0,January,September,2,January_September
+Flights were booked for May and also for October.,0,May,October,7,May_October
+Peak rainfall occurred in June and once more in August.,0,June,August,8,June_August
+Peak rainfall occurred in November and once more in December.,1,November,December,8,November_December
+We visited the site in December and returned again in November.,1,December,November,1,December_November
+The two committee meetings take place in August and February.,0,August,February,9,August_February
+The two committee meetings take place in July and March.,0,July,March,9,July_March
+The first conference is in November and the second conference is in July.,1,November,July,0,November_July
+Flights were booked for August and also for July.,1,August,July,7,August_July
+"Phase one starts in January, while phase two starts in May.",1,January,May,2,January_May
+She was born in August and her brother was born in November.,1,August,November,4,August_November
+Flights were booked for February and also for July.,0,February,July,7,February_July
+"Phase one starts in June, while phase two starts in August.",0,June,August,2,June_August
+We visited the site in March and returned again in March.,1,March,March,1,March_March
+She was born in December and her brother was born in March.,0,December,March,4,December_March
+Our office closes for maintenance in April and again in September.,0,April,September,5,April_September
+Flights were booked for January and also for November.,0,January,November,7,January_November
+We visited the site in June and returned again in June.,1,June,June,1,June_June
+The audit covers February as well as August.,0,February,August,3,February_August
+The first conference is in December and the second conference is in September.,1,December,September,0,December_September
+Flights were booked for March and also for December.,0,March,December,7,March_December
+She was born in March and her brother was born in March.,1,March,March,4,March_March
+The release notes were drafted in December and finalized in March.,0,December,March,6,December_March
+The two committee meetings take place in March and May.,1,March,May,9,March_May
+The release notes were drafted in December and finalized in December.,1,December,December,6,December_December
+Our office closes for maintenance in February and again in June.,1,February,June,5,February_June
+We visited the site in May and returned again in August.,0,May,August,1,May_August
+She was born in September and her brother was born in September.,1,September,September,4,September_September
+Peak rainfall occurred in April and once more in January.,1,April,January,8,April_January
+The two committee meetings take place in September and March.,0,September,March,9,September_March
+"Phase one starts in December, while phase two starts in March.",0,December,March,2,December_March
+"Phase one starts in December, while phase two starts in October.",1,December,October,2,December_October
+The first conference is in January and the second conference is in November.,0,January,November,0,January_November
+We visited the site in January and returned again in April.,1,January,April,1,January_April
+She was born in August and her brother was born in May.,0,August,May,4,August_May
+We visited the site in December and returned again in July.,1,December,July,1,December_July
+"Phase one starts in January, while phase two starts in November.",0,January,November,2,January_November
+The release notes were drafted in April and finalized in May.,1,April,May,6,April_May
+"Phase one starts in January, while phase two starts in April.",1,January,April,2,January_April
+The audit covers November as well as March.,0,November,March,3,November_March
+The release notes were drafted in October and finalized in December.,1,October,December,6,October_December
+The audit covers July as well as October.,1,July,October,3,July_October
+The first conference is in November and the second conference is in October.,1,November,October,0,November_October
+She was born in February and her brother was born in January.,1,February,January,4,February_January
+"Phase one starts in April, while phase two starts in August.",0,April,August,2,April_August
+"Phase one starts in March, while phase two starts in December.",0,March,December,2,March_December
+She was born in May and her brother was born in June.,1,May,June,4,May_June
+Flights were booked for March and also for October.,0,March,October,7,March_October
+Flights were booked for March and also for May.,1,March,May,7,March_May
+The first conference is in December and the second conference is in April.,0,December,April,0,December_April
+She was born in December and her brother was born in April.,0,December,April,4,December_April
+Flights were booked for March and also for February.,1,March,February,7,March_February
+She was born in August and her brother was born in September.,1,August,September,4,August_September
+Our office closes for maintenance in February and again in May.,1,February,May,5,February_May
+She was born in March and her brother was born in August.,0,March,August,4,March_August
+Flights were booked for April and also for June.,1,April,June,7,April_June
+She was born in April and her brother was born in April.,1,April,April,4,April_April
+We visited the site in February and returned again in March.,1,February,March,1,February_March
+The release notes were drafted in July and finalized in January.,0,July,January,6,July_January
+Peak rainfall occurred in August and once more in July.,1,August,July,8,August_July
+The audit covers September as well as May.,0,September,May,3,September_May
+The audit covers March as well as June.,1,March,June,3,March_June
+She was born in August and her brother was born in July.,1,August,July,4,August_July
+Peak rainfall occurred in August and once more in October.,1,August,October,8,August_October
+Our office closes for maintenance in April and again in December.,0,April,December,5,April_December
+The audit covers August as well as July.,1,August,July,3,August_July
+She was born in November and her brother was born in October.,1,November,October,4,November_October
+She was born in February and her brother was born in April.,1,February,April,4,February_April
+Flights were booked for November and also for June.,0,November,June,7,November_June
+Peak rainfall occurred in April and once more in March.,1,April,March,8,April_March
+The audit covers January as well as July.,0,January,July,3,January_July
+She was born in September and her brother was born in January.,0,September,January,4,September_January
+The first conference is in September and the second conference is in January.,0,September,January,0,September_January
+Peak rainfall occurred in February and once more in March.,1,February,March,8,February_March
+The audit covers January as well as August.,0,January,August,3,January_August
+The two committee meetings take place in June and May.,1,June,May,9,June_May
+"Phase one starts in November, while phase two starts in March.",0,November,March,2,November_March
+The two committee meetings take place in April and July.,0,April,July,9,April_July
+Flights were booked for October and also for January.,0,October,January,7,October_January
+We visited the site in February and returned again in January.,1,February,January,1,February_January
+The audit covers December as well as December.,1,December,December,3,December_December
+She was born in February and her brother was born in November.,0,February,November,4,February_November
+She was born in February and her brother was born in March.,1,February,March,4,February_March
+The audit covers March as well as September.,0,March,September,3,March_September
+"Phase one starts in September, while phase two starts in July.",1,September,July,2,September_July
+She was born in January and her brother was born in June.,1,January,June,4,January_June
+Our office closes for maintenance in September and again in May.,0,September,May,5,September_May
+Peak rainfall occurred in August and once more in April.,0,August,April,8,August_April
+The release notes were drafted in April and finalized in November.,0,April,November,6,April_November
+She was born in February and her brother was born in July.,0,February,July,4,February_July
+Flights were booked for October and also for February.,0,October,February,7,October_February
+Peak rainfall occurred in February and once more in May.,1,February,May,8,February_May
+Our office closes for maintenance in April and again in April.,1,April,April,5,April_April
+"Phase one starts in February, while phase two starts in September.",0,February,September,2,February_September
+She was born in August and her brother was born in February.,0,August,February,4,August_February
+The two committee meetings take place in March and February.,1,March,February,9,March_February
+The release notes were drafted in February and finalized in December.,0,February,December,6,February_December
+Peak rainfall occurred in March and once more in November.,0,March,November,8,March_November
+The release notes were drafted in July and finalized in September.,1,July,September,6,July_September
+Flights were booked for May and also for December.,0,May,December,7,May_December
+The two committee meetings take place in February and November.,0,February,November,9,February_November
+"Phase one starts in June, while phase two starts in May.",1,June,May,2,June_May
+Flights were booked for October and also for December.,1,October,December,7,October_December
+The first conference is in November and the second conference is in May.,0,November,May,0,November_May
+We visited the site in March and returned again in November.,0,March,November,1,March_November
+We visited the site in December and returned again in December.,1,December,December,1,December_December
+The two committee meetings take place in August and September.,1,August,September,9,August_September
+Peak rainfall occurred in April and once more in April.,1,April,April,8,April_April
+"Phase one starts in January, while phase two starts in July.",0,January,July,2,January_July
+The release notes were drafted in October and finalized in May.,0,October,May,6,October_May
+The two committee meetings take place in June and October.,0,June,October,9,June_October
+Our office closes for maintenance in July and again in November.,1,July,November,5,July_November
+Peak rainfall occurred in September and once more in March.,0,September,March,8,September_March
+The release notes were drafted in April and finalized in January.,1,April,January,6,April_January
+We visited the site in August and returned again in September.,1,August,September,1,August_September
+The first conference is in August and the second conference is in May.,0,August,May,0,August_May
+The two committee meetings take place in October and July.,1,October,July,9,October_July
+The release notes were drafted in July and finalized in June.,0,July,June,6,July_June
+Peak rainfall occurred in June and once more in July.,0,June,July,8,June_July
+She was born in March and her brother was born in November.,0,March,November,4,March_November
+The two committee meetings take place in April and March.,1,April,March,9,April_March
+The release notes were drafted in September and finalized in July.,1,September,July,6,September_July
+She was born in June and her brother was born in August.,0,June,August,4,June_August
+The two committee meetings take place in February and February.,1,February,February,9,February_February
+Our office closes for maintenance in August and again in August.,1,August,August,5,August_August
+"Phase one starts in January, while phase two starts in March.",1,January,March,2,January_March
+We visited the site in December and returned again in October.,1,December,October,1,December_October
+Our office closes for maintenance in May and again in July.,0,May,July,5,May_July
+The two committee meetings take place in June and September.,0,June,September,9,June_September
+The audit covers October as well as December.,1,October,December,3,October_December
+The two committee meetings take place in September and July.,1,September,July,9,September_July
+We visited the site in November and returned again in March.,0,November,March,1,November_March
+"Phase one starts in April, while phase two starts in April.",1,April,April,2,April_April
+"Phase one starts in June, while phase two starts in January.",1,June,January,2,June_January
+The audit covers June as well as June.,1,June,June,3,June_June
+The first conference is in May and the second conference is in December.,0,May,December,0,May_December
+"Phase one starts in October, while phase two starts in October.",1,October,October,2,October_October
+The audit covers August as well as November.,1,August,November,3,August_November
+The two committee meetings take place in June and March.,1,June,March,9,June_March
+The audit covers September as well as January.,0,September,January,3,September_January
+The release notes were drafted in November and finalized in October.,1,November,October,6,November_October
+The audit covers May as well as March.,1,May,March,3,May_March
+Flights were booked for November and also for May.,0,November,May,7,November_May
+The release notes were drafted in November and finalized in January.,0,November,January,6,November_January
+Our office closes for maintenance in September and again in March.,0,September,March,5,September_March
+The audit covers March as well as March.,1,March,March,3,March_March
+The release notes were drafted in October and finalized in February.,0,October,February,6,October_February
+Our office closes for maintenance in June and again in March.,1,June,March,5,June_March
+"Phase one starts in April, while phase two starts in October.",0,April,October,2,April_October
+The audit covers January as well as February.,1,January,February,3,January_February
+Flights were booked for April and also for July.,0,April,July,7,April_July
+Flights were booked for July and also for October.,1,July,October,7,July_October
+Peak rainfall occurred in November and once more in January.,0,November,January,8,November_January
+Flights were booked for February and also for October.,0,February,October,7,February_October
+The two committee meetings take place in April and May.,1,April,May,9,April_May
+"Phase one starts in April, while phase two starts in May.",1,April,May,2,April_May
+"Phase one starts in March, while phase two starts in July.",0,March,July,2,March_July
+Flights were booked for September and also for May.,0,September,May,7,September_May
+Peak rainfall occurred in March and once more in January.,1,March,January,8,March_January
+The first conference is in February and the second conference is in January.,1,February,January,0,February_January
+We visited the site in March and returned again in April.,1,March,April,1,March_April
+We visited the site in October and returned again in September.,1,October,September,1,October_September
+Our office closes for maintenance in March and again in September.,0,March,September,5,March_September
+Our office closes for maintenance in July and again in January.,0,July,January,5,July_January
+Our office closes for maintenance in February and again in February.,1,February,February,5,February_February
+The first conference is in December and the second conference is in July.,1,December,July,0,December_July
+The audit covers December as well as April.,0,December,April,3,December_April
+Our office closes for maintenance in May and again in October.,0,May,October,5,May_October
+She was born in December and her brother was born in August.,1,December,August,4,December_August
+The first conference is in December and the second conference is in August.,1,December,August,0,December_August
+Peak rainfall occurred in September and once more in December.,1,September,December,8,September_December
+We visited the site in July and returned again in September.,1,July,September,1,July_September
+The audit covers October as well as April.,0,October,April,3,October_April
+"Phase one starts in November, while phase two starts in February.",0,November,February,2,November_February
+"Phase one starts in April, while phase two starts in February.",1,April,February,2,April_February
+"Phase one starts in January, while phase two starts in December.",0,January,December,2,January_December
+Peak rainfall occurred in April and once more in November.,0,April,November,8,April_November
+Flights were booked for August and also for February.,0,August,February,7,August_February
+She was born in April and her brother was born in August.,0,April,August,4,April_August
+The two committee meetings take place in October and November.,1,October,November,9,October_November
+The release notes were drafted in January and finalized in October.,0,January,October,6,January_October
+Our office closes for maintenance in December and again in April.,0,December,April,5,December_April
+The audit covers June as well as December.,0,June,December,3,June_December
+She was born in November and her brother was born in May.,0,November,May,4,November_May
+The first conference is in January and the second conference is in April.,1,January,April,0,January_April
+The release notes were drafted in September and finalized in March.,0,September,March,6,September_March
+The audit covers March as well as December.,0,March,December,3,March_December
+"Phase one starts in March, while phase two starts in October.",0,March,October,2,March_October
+The first conference is in January and the second conference is in June.,1,January,June,0,January_June
+The release notes were drafted in December and finalized in February.,0,December,February,6,December_February
+Peak rainfall occurred in January and once more in June.,1,January,June,8,January_June
+Flights were booked for January and also for June.,1,January,June,7,January_June
+The first conference is in April and the second conference is in April.,1,April,April,0,April_April
+The audit covers October as well as March.,0,October,March,3,October_March
+We visited the site in September and returned again in March.,0,September,March,1,September_March
+The first conference is in December and the second conference is in May.,0,December,May,0,December_May
+The audit covers November as well as July.,1,November,July,3,November_July
+She was born in December and her brother was born in May.,0,December,May,4,December_May
+She was born in May and her brother was born in January.,1,May,January,4,May_January
+Flights were booked for February and also for November.,0,February,November,7,February_November
+The two committee meetings take place in February and May.,1,February,May,9,February_May
+The release notes were drafted in September and finalized in November.,1,September,November,6,September_November
+Flights were booked for July and also for August.,1,July,August,7,July_August
+The two committee meetings take place in April and April.,1,April,April,9,April_April
+"Phase one starts in August, while phase two starts in May.",0,August,May,2,August_May
+"Phase one starts in March, while phase two starts in March.",1,March,March,2,March_March
+The audit covers January as well as November.,0,January,November,3,January_November
+"Phase one starts in March, while phase two starts in August.",0,March,August,2,March_August
+Our office closes for maintenance in February and again in October.,0,February,October,5,February_October
+Our office closes for maintenance in January and again in November.,0,January,November,5,January_November
+"Phase one starts in December, while phase two starts in May.",0,December,May,2,December_May
+The audit covers November as well as February.,0,November,February,3,November_February
+Our office closes for maintenance in September and again in August.,1,September,August,5,September_August
+Peak rainfall occurred in November and once more in March.,0,November,March,8,November_March
+Peak rainfall occurred in February and once more in June.,1,February,June,8,February_June
+Peak rainfall occurred in January and once more in April.,1,January,April,8,January_April
+We visited the site in July and returned again in December.,1,July,December,1,July_December
+The release notes were drafted in March and finalized in February.,1,March,February,6,March_February
+Our office closes for maintenance in March and again in February.,1,March,February,5,March_February
+The two committee meetings take place in December and April.,0,December,April,9,December_April
+Flights were booked for August and also for January.,0,August,January,7,August_January
+The first conference is in June and the second conference is in July.,0,June,July,0,June_July
+The release notes were drafted in September and finalized in August.,1,September,August,6,September_August
+She was born in January and her brother was born in April.,1,January,April,4,January_April
+The two committee meetings take place in December and July.,1,December,July,9,December_July
+We visited the site in June and returned again in August.,0,June,August,1,June_August
+The release notes were drafted in August and finalized in February.,0,August,February,6,August_February
+The two committee meetings take place in June and February.,1,June,February,9,June_February
+The audit covers September as well as September.,1,September,September,3,September_September
+Peak rainfall occurred in November and once more in September.,1,November,September,8,November_September
+Flights were booked for April and also for March.,1,April,March,7,April_March
+The first conference is in August and the second conference is in February.,0,August,February,0,August_February
+The two committee meetings take place in January and January.,1,January,January,9,January_January
+The release notes were drafted in July and finalized in August.,1,July,August,6,July_August
+Our office closes for maintenance in November and again in May.,0,November,May,5,November_May
+The release notes were drafted in June and finalized in September.,0,June,September,6,June_September
+The two committee meetings take place in September and January.,0,September,January,9,September_January
+The release notes were drafted in September and finalized in April.,0,September,April,6,September_April
+The two committee meetings take place in May and February.,1,May,February,9,May_February
+The release notes were drafted in May and finalized in July.,0,May,July,6,May_July
+We visited the site in November and returned again in October.,1,November,October,1,November_October
+She was born in August and her brother was born in June.,0,August,June,4,August_June
+"Phase one starts in July, while phase two starts in March.",0,July,March,2,July_March
+The first conference is in January and the second conference is in March.,1,January,March,0,January_March
+The first conference is in January and the second conference is in July.,0,January,July,0,January_July
+"Phase one starts in February, while phase two starts in December.",0,February,December,2,February_December
+She was born in April and her brother was born in February.,1,April,February,4,April_February
+The release notes were drafted in January and finalized in February.,1,January,February,6,January_February
+The two committee meetings take place in November and May.,0,November,May,9,November_May
+We visited the site in June and returned again in December.,0,June,December,1,June_December
+Peak rainfall occurred in November and once more in June.,0,November,June,8,November_June
+The first conference is in March and the second conference is in April.,1,March,April,0,March_April
+Flights were booked for March and also for November.,0,March,November,7,March_November
+Our office closes for maintenance in July and again in July.,1,July,July,5,July_July
+The release notes were drafted in October and finalized in June.,0,October,June,6,October_June
+The release notes were drafted in April and finalized in February.,1,April,February,6,April_February
+Flights were booked for October and also for March.,0,October,March,7,October_March
+Our office closes for maintenance in June and again in February.,1,June,February,5,June_February
+We visited the site in October and returned again in May.,0,October,May,1,October_May
+The first conference is in March and the second conference is in February.,1,March,February,0,March_February
+"Phase one starts in May, while phase two starts in January.",1,May,January,2,May_January
+The audit covers December as well as September.,1,December,September,3,December_September
+The first conference is in April and the second conference is in December.,0,April,December,0,April_December
+The first conference is in September and the second conference is in November.,1,September,November,0,September_November
+"Phase one starts in June, while phase two starts in February.",1,June,February,2,June_February
+The first conference is in May and the second conference is in August.,0,May,August,0,May_August
+Our office closes for maintenance in February and again in December.,0,February,December,5,February_December
+We visited the site in June and returned again in October.,0,June,October,1,June_October
+The first conference is in November and the second conference is in January.,0,November,January,0,November_January
+Flights were booked for March and also for April.,1,March,April,7,March_April
+She was born in September and her brother was born in July.,1,September,July,4,September_July
+The first conference is in July and the second conference is in January.,0,July,January,0,July_January
+The release notes were drafted in May and finalized in December.,0,May,December,6,May_December
+Flights were booked for April and also for April.,1,April,April,7,April_April
+The first conference is in April and the second conference is in October.,0,April,October,0,April_October
+Peak rainfall occurred in June and once more in February.,1,June,February,8,June_February
+The audit covers August as well as August.,1,August,August,3,August_August
+Peak rainfall occurred in March and once more in April.,1,March,April,8,March_April
+The release notes were drafted in June and finalized in January.,1,June,January,6,June_January
+Our office closes for maintenance in April and again in July.,0,April,July,5,April_July
+The audit covers September as well as June.,0,September,June,3,September_June
+She was born in March and her brother was born in April.,1,March,April,4,March_April
+The audit covers March as well as October.,0,March,October,3,March_October
+Peak rainfall occurred in February and once more in April.,1,February,April,8,February_April
+Peak rainfall occurred in July and once more in April.,0,July,April,8,July_April
+She was born in December and her brother was born in July.,1,December,July,4,December_July
+The release notes were drafted in January and finalized in November.,0,January,November,6,January_November
+The first conference is in June and the second conference is in January.,1,June,January,0,June_January
+The first conference is in August and the second conference is in September.,1,August,September,0,August_September
+She was born in July and her brother was born in March.,0,July,March,4,July_March
+We visited the site in May and returned again in March.,1,May,March,1,May_March
+We visited the site in December and returned again in May.,0,December,May,1,December_May
+"Phase one starts in June, while phase two starts in December.",0,June,December,2,June_December
+The audit covers August as well as April.,0,August,April,3,August_April
+The two committee meetings take place in October and August.,1,October,August,9,October_August
+She was born in November and her brother was born in December.,1,November,December,4,November_December
+We visited the site in April and returned again in March.,1,April,March,1,April_March
+The first conference is in October and the second conference is in March.,0,October,March,0,October_March
+The release notes were drafted in December and finalized in September.,1,December,September,6,December_September
+Our office closes for maintenance in November and again in April.,0,November,April,5,November_April
+We visited the site in June and returned again in January.,1,June,January,1,June_January
+Our office closes for maintenance in October and again in December.,1,October,December,5,October_December
+The first conference is in May and the second conference is in May.,1,May,May,0,May_May
+The audit covers October as well as June.,0,October,June,3,October_June
+Flights were booked for February and also for December.,0,February,December,7,February_December
+Our office closes for maintenance in September and again in September.,1,September,September,5,September_September
+Our office closes for maintenance in June and again in September.,0,June,September,5,June_September
+The release notes were drafted in August and finalized in March.,0,August,March,6,August_March
+We visited the site in April and returned again in April.,1,April,April,1,April_April
+The first conference is in December and the second conference is in June.,0,December,June,0,December_June
+The two committee meetings take place in July and July.,1,July,July,9,July_July
+The first conference is in July and the second conference is in September.,1,July,September,0,July_September
+Peak rainfall occurred in February and once more in January.,1,February,January,8,February_January
+The first conference is in September and the second conference is in October.,1,September,October,0,September_October
+The audit covers October as well as February.,0,October,February,3,October_February
+She was born in September and her brother was born in November.,1,September,November,4,September_November
+The audit covers May as well as January.,1,May,January,3,May_January
+We visited the site in February and returned again in October.,0,February,October,1,February_October
+We visited the site in September and returned again in September.,1,September,September,1,September_September
+"Phase one starts in February, while phase two starts in August.",0,February,August,2,February_August
+The audit covers February as well as March.,1,February,March,3,February_March
+Peak rainfall occurred in February and once more in September.,0,February,September,8,February_September
+"Phase one starts in April, while phase two starts in November.",0,April,November,2,April_November
+The first conference is in September and the second conference is in February.,0,September,February,0,September_February
+Flights were booked for November and also for October.,1,November,October,7,November_October
+The release notes were drafted in January and finalized in June.,1,January,June,6,January_June
+The first conference is in September and the second conference is in July.,1,September,July,0,September_July
+The audit covers January as well as March.,1,January,March,3,January_March
+The two committee meetings take place in October and February.,0,October,February,9,October_February
+Peak rainfall occurred in December and once more in April.,0,December,April,8,December_April
+Our office closes for maintenance in August and again in May.,0,August,May,5,August_May
+The two committee meetings take place in January and November.,0,January,November,9,January_November
+"Phase one starts in February, while phase two starts in March.",1,February,March,2,February_March
+Peak rainfall occurred in June and once more in January.,1,June,January,8,June_January
+Peak rainfall occurred in February and once more in December.,0,February,December,8,February_December
+"Phase one starts in September, while phase two starts in May.",0,September,May,2,September_May
+We visited the site in August and returned again in August.,1,August,August,1,August_August
+Peak rainfall occurred in April and once more in August.,0,April,August,8,April_August
+Flights were booked for January and also for March.,1,January,March,7,January_March
+"Phase one starts in February, while phase two starts in June.",1,February,June,2,February_June
+The first conference is in October and the second conference is in October.,1,October,October,0,October_October
+Peak rainfall occurred in January and once more in December.,0,January,December,8,January_December
+She was born in September and her brother was born in February.,0,September,February,4,September_February
+We visited the site in September and returned again in October.,1,September,October,1,September_October
+Flights were booked for April and also for September.,0,April,September,7,April_September
+Flights were booked for March and also for August.,0,March,August,7,March_August
+The first conference is in June and the second conference is in December.,0,June,December,0,June_December
+The first conference is in August and the second conference is in November.,1,August,November,0,August_November
+The release notes were drafted in August and finalized in May.,0,August,May,6,August_May
+The first conference is in March and the second conference is in October.,0,March,October,0,March_October
+Peak rainfall occurred in December and once more in September.,1,December,September,8,December_September
+The audit covers February as well as May.,1,February,May,3,February_May
+The audit covers February as well as February.,1,February,February,3,February_February
+Our office closes for maintenance in September and again in February.,0,September,February,5,September_February
+Flights were booked for August and also for August.,1,August,August,7,August_August
+Flights were booked for June and also for January.,1,June,January,7,June_January
+The release notes were drafted in September and finalized in June.,0,September,June,6,September_June
+The first conference is in July and the second conference is in June.,0,July,June,0,July_June
+The first conference is in August and the second conference is in January.,0,August,January,0,August_January
+Peak rainfall occurred in August and once more in August.,1,August,August,8,August_August
+The first conference is in July and the second conference is in November.,1,July,November,0,July_November
+The audit covers March as well as February.,1,March,February,3,March_February
+Our office closes for maintenance in November and again in July.,1,November,July,5,November_July
+She was born in September and her brother was born in May.,0,September,May,4,September_May
+The two committee meetings take place in January and April.,1,January,April,9,January_April
+Flights were booked for March and also for June.,1,March,June,7,March_June
+The audit covers January as well as May.,1,January,May,3,January_May
+She was born in June and her brother was born in September.,0,June,September,4,June_September
+Our office closes for maintenance in March and again in November.,0,March,November,5,March_November
+Flights were booked for January and also for February.,1,January,February,7,January_February
+Flights were booked for December and also for July.,1,December,July,7,December_July
+"Phase one starts in October, while phase two starts in September.",1,October,September,2,October_September
+Peak rainfall occurred in September and once more in June.,0,September,June,8,September_June
+Flights were booked for April and also for November.,0,April,November,7,April_November
+Peak rainfall occurred in March and once more in October.,0,March,October,8,March_October
+The first conference is in September and the second conference is in September.,1,September,September,0,September_September
+She was born in March and her brother was born in October.,0,March,October,4,March_October
+Our office closes for maintenance in August and again in June.,0,August,June,5,August_June
+Flights were booked for October and also for September.,1,October,September,7,October_September
+Our office closes for maintenance in December and again in July.,1,December,July,5,December_July
+The first conference is in June and the second conference is in March.,1,June,March,0,June_March
+We visited the site in December and returned again in June.,0,December,June,1,December_June
+The release notes were drafted in June and finalized in October.,0,June,October,6,June_October
+We visited the site in August and returned again in November.,1,August,November,1,August_November
+We visited the site in July and returned again in August.,1,July,August,1,July_August
+We visited the site in January and returned again in February.,1,January,February,1,January_February
+The two committee meetings take place in May and January.,1,May,January,9,May_January
+"Phase one starts in August, while phase two starts in February.",0,August,February,2,August_February
+The first conference is in October and the second conference is in November.,1,October,November,0,October_November
+Flights were booked for July and also for April.,0,July,April,7,July_April
+We visited the site in September and returned again in November.,1,September,November,1,September_November
+The two committee meetings take place in August and August.,1,August,August,9,August_August
+The first conference is in January and the second conference is in October.,0,January,October,0,January_October
+The audit covers February as well as June.,1,February,June,3,February_June
+She was born in December and her brother was born in January.,0,December,January,4,December_January
+We visited the site in October and returned again in April.,0,October,April,1,October_April
+She was born in February and her brother was born in June.,1,February,June,4,February_June
+"Phase one starts in September, while phase two starts in June.",0,September,June,2,September_June
+Flights were booked for June and also for December.,0,June,December,7,June_December
+The two committee meetings take place in April and November.,0,April,November,9,April_November
+The audit covers November as well as June.,0,November,June,3,November_June
+Peak rainfall occurred in August and once more in February.,0,August,February,8,August_February
+Our office closes for maintenance in May and again in April.,1,May,April,5,May_April
+The audit covers March as well as May.,1,March,May,3,March_May
+Our office closes for maintenance in January and again in April.,1,January,April,5,January_April
+The two committee meetings take place in March and September.,0,March,September,9,March_September
+We visited the site in January and returned again in January.,1,January,January,1,January_January
+The audit covers June as well as October.,0,June,October,3,June_October
+Flights were booked for May and also for February.,1,May,February,7,May_February
+Our office closes for maintenance in February and again in August.,0,February,August,5,February_August
+The two committee meetings take place in March and December.,0,March,December,9,March_December
+Our office closes for maintenance in January and again in December.,0,January,December,5,January_December
+The audit covers September as well as December.,1,September,December,3,September_December
+We visited the site in March and returned again in October.,0,March,October,1,March_October
+The two committee meetings take place in August and October.,1,August,October,9,August_October
+She was born in November and her brother was born in February.,0,November,February,4,November_February
+The release notes were drafted in January and finalized in April.,1,January,April,6,January_April
+The release notes were drafted in November and finalized in July.,1,November,July,6,November_July
+Our office closes for maintenance in August and again in April.,0,August,April,5,August_April
+The release notes were drafted in January and finalized in January.,1,January,January,6,January_January
+The two committee meetings take place in December and June.,0,December,June,9,December_June
+The first conference is in January and the second conference is in August.,0,January,August,0,January_August
+The release notes were drafted in January and finalized in December.,0,January,December,6,January_December
+She was born in August and her brother was born in August.,1,August,August,4,August_August
+Flights were booked for September and also for December.,1,September,December,7,September_December
+"Phase one starts in June, while phase two starts in October.",0,June,October,2,June_October
+Our office closes for maintenance in June and again in April.,1,June,April,5,June_April
+Peak rainfall occurred in February and once more in July.,0,February,July,8,February_July
+"Phase one starts in April, while phase two starts in June.",1,April,June,2,April_June
+The release notes were drafted in December and finalized in May.,0,December,May,6,December_May
+Flights were booked for August and also for December.,1,August,December,7,August_December
+Flights were booked for June and also for July.,0,June,July,7,June_July
+We visited the site in October and returned again in July.,1,October,July,1,October_July
+The two committee meetings take place in July and April.,0,July,April,9,July_April
+"Phase one starts in August, while phase two starts in January.",0,August,January,2,August_January
+Flights were booked for October and also for April.,0,October,April,7,October_April
+Our office closes for maintenance in December and again in January.,0,December,January,5,December_January
+The first conference is in December and the second conference is in November.,1,December,November,0,December_November
+The audit covers August as well as October.,1,August,October,3,August_October
+Flights were booked for August and also for March.,0,August,March,7,August_March
+The two committee meetings take place in March and July.,0,March,July,9,March_July
+Flights were booked for June and also for November.,0,June,November,7,June_November
+The two committee meetings take place in August and June.,0,August,June,9,August_June
+The audit covers January as well as September.,0,January,September,3,January_September
+The audit covers September as well as April.,0,September,April,3,September_April
+Peak rainfall occurred in September and once more in May.,0,September,May,8,September_May
+We visited the site in July and returned again in November.,1,July,November,1,July_November
+The release notes were drafted in September and finalized in September.,1,September,September,6,September_September
+We visited the site in August and returned again in January.,0,August,January,1,August_January
+Peak rainfall occurred in July and once more in June.,0,July,June,8,July_June
+Peak rainfall occurred in August and once more in December.,1,August,December,8,August_December
+We visited the site in June and returned again in September.,0,June,September,1,June_September
+The first conference is in July and the second conference is in August.,1,July,August,0,July_August
+We visited the site in January and returned again in May.,1,January,May,1,January_May
+Our office closes for maintenance in August and again in November.,1,August,November,5,August_November
+The release notes were drafted in December and finalized in October.,1,December,October,6,December_October
+She was born in August and her brother was born in December.,1,August,December,4,August_December
+Flights were booked for September and also for July.,1,September,July,7,September_July
+Flights were booked for July and also for May.,0,July,May,7,July_May
+Our office closes for maintenance in October and again in September.,1,October,September,5,October_September
+The first conference is in December and the second conference is in February.,0,December,February,0,December_February
+Flights were booked for May and also for November.,0,May,November,7,May_November
+"Phase one starts in November, while phase two starts in January.",0,November,January,2,November_January
+Peak rainfall occurred in October and once more in March.,0,October,March,8,October_March
+The audit covers July as well as April.,0,July,April,3,July_April
+Peak rainfall occurred in April and once more in February.,1,April,February,8,April_February
+The audit covers July as well as January.,0,July,January,3,July_January
+The two committee meetings take place in August and January.,0,August,January,9,August_January
+"Phase one starts in May, while phase two starts in December.",0,May,December,2,May_December
+"Phase one starts in September, while phase two starts in March.",0,September,March,2,September_March
+The first conference is in January and the second conference is in January.,1,January,January,0,January_January
+"Phase one starts in July, while phase two starts in January.",0,July,January,2,July_January
+Our office closes for maintenance in October and again in January.,0,October,January,5,October_January
+The two committee meetings take place in June and June.,1,June,June,9,June_June
+The audit covers April as well as August.,0,April,August,3,April_August
+Peak rainfall occurred in July and once more in July.,1,July,July,8,July_July
+The first conference is in May and the second conference is in October.,0,May,October,0,May_October
+She was born in June and her brother was born in February.,1,June,February,4,June_February
+The two committee meetings take place in September and August.,1,September,August,9,September_August
+The release notes were drafted in November and finalized in November.,1,November,November,6,November_November
+The release notes were drafted in July and finalized in April.,0,July,April,6,July_April
+We visited the site in March and returned again in May.,1,March,May,1,March_May
+The audit covers February as well as July.,0,February,July,3,February_July
+The first conference is in November and the second conference is in June.,0,November,June,0,November_June
+The release notes were drafted in April and finalized in April.,1,April,April,6,April_April
+The audit covers September as well as March.,0,September,March,3,September_March
+She was born in December and her brother was born in June.,0,December,June,4,December_June
+The first conference is in August and the second conference is in July.,1,August,July,0,August_July
+The two committee meetings take place in September and February.,0,September,February,9,September_February
+We visited the site in April and returned again in February.,1,April,February,1,April_February
+The release notes were drafted in June and finalized in July.,0,June,July,6,June_July
+Our office closes for maintenance in June and again in July.,0,June,July,5,June_July
+"Phase one starts in November, while phase two starts in July.",1,November,July,2,November_July
+We visited the site in September and returned again in December.,1,September,December,1,September_December
+The first conference is in June and the second conference is in October.,0,June,October,0,June_October
+Our office closes for maintenance in July and again in December.,1,July,December,5,July_December
+The first conference is in November and the second conference is in December.,1,November,December,0,November_December
+"Phase one starts in February, while phase two starts in January.",1,February,January,2,February_January
+The release notes were drafted in July and finalized in December.,1,July,December,6,July_December
+"Phase one starts in April, while phase two starts in March.",1,April,March,2,April_March
+The two committee meetings take place in October and April.,0,October,April,9,October_April
+Flights were booked for June and also for March.,1,June,March,7,June_March
+The audit covers June as well as August.,0,June,August,3,June_August
+The release notes were drafted in July and finalized in February.,0,July,February,6,July_February
+Our office closes for maintenance in October and again in May.,0,October,May,5,October_May
+"Phase one starts in July, while phase two starts in May.",0,July,May,2,July_May
+The audit covers June as well as April.,1,June,April,3,June_April
+The two committee meetings take place in April and October.,0,April,October,9,April_October
+"Phase one starts in May, while phase two starts in March.",1,May,March,2,May_March
+"Phase one starts in December, while phase two starts in February.",0,December,February,2,December_February
+We visited the site in February and returned again in September.,0,February,September,1,February_September
+The first conference is in March and the second conference is in May.,1,March,May,0,March_May
+The audit covers August as well as January.,0,August,January,3,August_January
+We visited the site in May and returned again in February.,1,May,February,1,May_February
+Flights were booked for May and also for March.,1,May,March,7,May_March
+The two committee meetings take place in February and January.,1,February,January,9,February_January
+The two committee meetings take place in January and December.,0,January,December,9,January_December
+We visited the site in March and returned again in February.,1,March,February,1,March_February
+The release notes were drafted in December and finalized in November.,1,December,November,6,December_November
+She was born in July and her brother was born in May.,0,July,May,4,July_May
+We visited the site in March and returned again in June.,1,March,June,1,March_June
+The audit covers August as well as March.,0,August,March,3,August_March
+Peak rainfall occurred in February and once more in February.,1,February,February,8,February_February
+Peak rainfall occurred in November and once more in October.,1,November,October,8,November_October
+The audit covers May as well as December.,0,May,December,3,May_December
+The first conference is in July and the second conference is in February.,0,July,February,0,July_February
+Peak rainfall occurred in May and once more in March.,1,May,March,8,May_March
+She was born in January and her brother was born in December.,0,January,December,4,January_December
+Our office closes for maintenance in March and again in July.,0,March,July,5,March_July
+She was born in July and her brother was born in October.,1,July,October,4,July_October
+Our office closes for maintenance in November and again in March.,0,November,March,5,November_March
+We visited the site in August and returned again in July.,1,August,July,1,August_July
+Our office closes for maintenance in February and again in January.,1,February,January,5,February_January
+We visited the site in June and returned again in November.,0,June,November,1,June_November
+We visited the site in February and returned again in July.,0,February,July,1,February_July
+The first conference is in December and the second conference is in January.,0,December,January,0,December_January
+Flights were booked for May and also for August.,0,May,August,7,May_August
+We visited the site in July and returned again in July.,1,July,July,1,July_July
+Peak rainfall occurred in March and once more in March.,1,March,March,8,March_March
+We visited the site in April and returned again in June.,1,April,June,1,April_June
+The first conference is in April and the second conference is in June.,1,April,June,0,April_June
+She was born in October and her brother was born in September.,1,October,September,4,October_September
+The first conference is in October and the second conference is in January.,0,October,January,0,October_January
+The first conference is in April and the second conference is in March.,1,April,March,0,April_March
+The audit covers December as well as May.,0,December,May,3,December_May
+The release notes were drafted in May and finalized in May.,1,May,May,6,May_May
+Peak rainfall occurred in June and once more in May.,1,June,May,8,June_May
+The two committee meetings take place in August and May.,0,August,May,9,August_May
+The audit covers May as well as April.,1,May,April,3,May_April
+The audit covers April as well as January.,1,April,January,3,April_January
+The release notes were drafted in March and finalized in March.,1,March,March,6,March_March
+The first conference is in March and the second conference is in January.,1,March,January,0,March_January
+The release notes were drafted in June and finalized in August.,0,June,August,6,June_August
+The two committee meetings take place in February and October.,0,February,October,9,February_October
+The first conference is in June and the second conference is in September.,0,June,September,0,June_September
+The release notes were drafted in February and finalized in September.,0,February,September,6,February_September
+Peak rainfall occurred in June and once more in March.,1,June,March,8,June_March
+"Phase one starts in July, while phase two starts in July.",1,July,July,2,July_July
+The audit covers July as well as February.,0,July,February,3,July_February
+Our office closes for maintenance in November and again in November.,1,November,November,5,November_November
+The two committee meetings take place in January and June.,1,January,June,9,January_June
+"Phase one starts in August, while phase two starts in December.",1,August,December,2,August_December
+Our office closes for maintenance in February and again in March.,1,February,March,5,February_March
+She was born in December and her brother was born in October.,1,December,October,4,December_October
+Peak rainfall occurred in November and once more in November.,1,November,November,8,November_November
+The audit covers February as well as November.,0,February,November,3,February_November
+We visited the site in November and returned again in January.,0,November,January,1,November_January
+The first conference is in July and the second conference is in April.,0,July,April,0,July_April
+The release notes were drafted in May and finalized in March.,1,May,March,6,May_March
+We visited the site in August and returned again in May.,0,August,May,1,August_May
+The audit covers February as well as January.,1,February,January,3,February_January
+"Phase one starts in September, while phase two starts in December.",1,September,December,2,September_December
+She was born in March and her brother was born in December.,0,March,December,4,March_December
+We visited the site in March and returned again in September.,0,March,September,1,March_September
+The first conference is in February and the second conference is in July.,0,February,July,0,February_July
+Peak rainfall occurred in October and once more in January.,0,October,January,8,October_January
+The release notes were drafted in December and finalized in June.,0,December,June,6,December_June
+"Phase one starts in May, while phase two starts in June.",1,May,June,2,May_June
+Peak rainfall occurred in October and once more in February.,0,October,February,8,October_February
+The release notes were drafted in February and finalized in April.,1,February,April,6,February_April
+She was born in February and her brother was born in August.,0,February,August,4,February_August
+The first conference is in June and the second conference is in February.,1,June,February,0,June_February
+Peak rainfall occurred in May and once more in November.,0,May,November,8,May_November
+We visited the site in November and returned again in September.,1,November,September,1,November_September
+Peak rainfall occurred in January and once more in September.,0,January,September,8,January_September
+The release notes were drafted in January and finalized in September.,0,January,September,6,January_September
+Flights were booked for July and also for December.,1,July,December,7,July_December
+The two committee meetings take place in May and September.,0,May,September,9,May_September
+We visited the site in December and returned again in March.,0,December,March,1,December_March
+Flights were booked for September and also for November.,1,September,November,7,September_November
+She was born in October and her brother was born in November.,1,October,November,4,October_November
+"Phase one starts in July, while phase two starts in September.",1,July,September,2,July_September
+The two committee meetings take place in March and August.,0,March,August,9,March_August
+The first conference is in April and the second conference is in January.,1,April,January,0,April_January
+Our office closes for maintenance in February and again in April.,1,February,April,5,February_April
+Peak rainfall occurred in November and once more in August.,1,November,August,8,November_August
+She was born in August and her brother was born in March.,0,August,March,4,August_March
+The two committee meetings take place in July and June.,0,July,June,9,July_June
+The two committee meetings take place in January and March.,1,January,March,9,January_March
+The audit covers October as well as August.,1,October,August,3,October_August
+Flights were booked for December and also for June.,0,December,June,7,December_June
+She was born in October and her brother was born in May.,0,October,May,4,October_May
+Our office closes for maintenance in February and again in July.,0,February,July,5,February_July
+We visited the site in April and returned again in December.,0,April,December,1,April_December
+The release notes were drafted in May and finalized in August.,0,May,August,6,May_August
+The audit covers March as well as January.,1,March,January,3,March_January
+The release notes were drafted in January and finalized in May.,1,January,May,6,January_May
+"Phase one starts in September, while phase two starts in October.",1,September,October,2,September_October
+She was born in September and her brother was born in April.,0,September,April,4,September_April
+Our office closes for maintenance in April and again in May.,1,April,May,5,April_May
+The two committee meetings take place in November and February.,0,November,February,9,November_February
+Our office closes for maintenance in January and again in September.,0,January,September,5,January_September
+"Phase one starts in November, while phase two starts in December.",1,November,December,2,November_December
+"Phase one starts in August, while phase two starts in April.",0,August,April,2,August_April
+"Phase one starts in November, while phase two starts in May.",0,November,May,2,November_May
+The first conference is in July and the second conference is in March.,0,July,March,0,July_March
+The two committee meetings take place in May and May.,1,May,May,9,May_May
+The two committee meetings take place in December and December.,1,December,December,9,December_December
+The audit covers June as well as September.,0,June,September,3,June_September
+Our office closes for maintenance in September and again in October.,1,September,October,5,September_October
+We visited the site in May and returned again in April.,1,May,April,1,May_April
+Flights were booked for September and also for September.,1,September,September,7,September_September
+She was born in April and her brother was born in May.,1,April,May,4,April_May
+The first conference is in October and the second conference is in July.,1,October,July,0,October_July
+"Phase one starts in November, while phase two starts in October.",1,November,October,2,November_October
+She was born in March and her brother was born in February.,1,March,February,4,March_February
+The release notes were drafted in September and finalized in October.,1,September,October,6,September_October
+The release notes were drafted in May and finalized in October.,0,May,October,6,May_October
+She was born in March and her brother was born in May.,1,March,May,4,March_May
+The two committee meetings take place in July and November.,1,July,November,9,July_November
+The first conference is in August and the second conference is in June.,0,August,June,0,August_June
+Our office closes for maintenance in November and again in September.,1,November,September,5,November_September
+Flights were booked for August and also for October.,1,August,October,7,August_October
+The two committee meetings take place in July and October.,1,July,October,9,July_October
+Our office closes for maintenance in March and again in October.,0,March,October,5,March_October
+The audit covers June as well as July.,0,June,July,3,June_July
+Flights were booked for November and also for July.,1,November,July,7,November_July
+The two committee meetings take place in August and April.,0,August,April,9,August_April
+Flights were booked for December and also for February.,0,December,February,7,December_February
+Flights were booked for November and also for December.,1,November,December,7,November_December
+The first conference is in January and the second conference is in December.,0,January,December,0,January_December
+"Phase one starts in October, while phase two starts in January.",0,October,January,2,October_January
+We visited the site in December and returned again in September.,1,December,September,1,December_September
+The audit covers November as well as April.,0,November,April,3,November_April
+The first conference is in April and the second conference is in July.,0,April,July,0,April_July
+Our office closes for maintenance in November and again in February.,0,November,February,5,November_February
+We visited the site in February and returned again in December.,0,February,December,1,February_December
+"Phase one starts in November, while phase two starts in September.",1,November,September,2,November_September
+She was born in January and her brother was born in January.,1,January,January,4,January_January
+Our office closes for maintenance in October and again in July.,1,October,July,5,October_July
+We visited the site in November and returned again in April.,0,November,April,1,November_April
+Flights were booked for July and also for September.,1,July,September,7,July_September
+"Phase one starts in December, while phase two starts in July.",1,December,July,2,December_July
+She was born in October and her brother was born in July.,1,October,July,4,October_July
+Peak rainfall occurred in March and once more in June.,1,March,June,8,March_June
+Peak rainfall occurred in June and once more in November.,0,June,November,8,June_November
+The audit covers October as well as May.,0,October,May,3,October_May
+The two committee meetings take place in May and June.,1,May,June,9,May_June
+She was born in September and her brother was born in March.,0,September,March,4,September_March
+She was born in October and her brother was born in June.,0,October,June,4,October_June
+The release notes were drafted in April and finalized in August.,0,April,August,6,April_August
+Peak rainfall occurred in October and once more in September.,1,October,September,8,October_September
+Our office closes for maintenance in November and again in December.,1,November,December,5,November_December
+The two committee meetings take place in October and June.,0,October,June,9,October_June
+We visited the site in February and returned again in April.,1,February,April,1,February_April
+The release notes were drafted in March and finalized in August.,0,March,August,6,March_August
+Flights were booked for December and also for March.,0,December,March,7,December_March
+We visited the site in October and returned again in June.,0,October,June,1,October_June
+"Phase one starts in April, while phase two starts in December.",0,April,December,2,April_December
+The two committee meetings take place in May and October.,0,May,October,9,May_October
+The audit covers July as well as December.,1,July,December,3,July_December
+Flights were booked for January and also for August.,0,January,August,7,January_August
+Our office closes for maintenance in May and again in January.,1,May,January,5,May_January
+Peak rainfall occurred in October and once more in June.,0,October,June,8,October_June
+Our office closes for maintenance in April and again in June.,1,April,June,5,April_June
+Flights were booked for May and also for June.,1,May,June,7,May_June
+The audit covers August as well as June.,0,August,June,3,August_June
+The first conference is in February and the second conference is in November.,0,February,November,0,February_November
+"Phase one starts in June, while phase two starts in September.",0,June,September,2,June_September
+Peak rainfall occurred in June and once more in October.,0,June,October,8,June_October
+"Phase one starts in May, while phase two starts in May.",1,May,May,2,May_May
+"Phase one starts in December, while phase two starts in December.",1,December,December,2,December_December
+The audit covers April as well as June.,1,April,June,3,April_June
+We visited the site in July and returned again in February.,0,July,February,1,July_February
+The release notes were drafted in April and finalized in December.,0,April,December,6,April_December
+Peak rainfall occurred in January and once more in May.,1,January,May,8,January_May
+Flights were booked for January and also for April.,1,January,April,7,January_April
+The two committee meetings take place in September and October.,1,September,October,9,September_October
+The first conference is in August and the second conference is in October.,1,August,October,0,August_October
+Flights were booked for January and also for January.,1,January,January,7,January_January
+She was born in November and her brother was born in January.,0,November,January,4,November_January
+The release notes were drafted in December and finalized in January.,0,December,January,6,December_January
+We visited the site in January and returned again in October.,0,January,October,1,January_October
+Peak rainfall occurred in September and once more in February.,0,September,February,8,September_February
+The two committee meetings take place in December and November.,1,December,November,9,December_November
+Our office closes for maintenance in June and again in October.,0,June,October,5,June_October
+She was born in January and her brother was born in May.,1,January,May,4,January_May
+She was born in November and her brother was born in August.,1,November,August,4,November_August
+Peak rainfall occurred in May and once more in September.,0,May,September,8,May_September
+The audit covers May as well as August.,0,May,August,3,May_August
+The audit covers November as well as August.,1,November,August,3,November_August
+Our office closes for maintenance in July and again in October.,1,July,October,5,July_October
+The audit covers July as well as September.,1,July,September,3,July_September
+She was born in May and her brother was born in October.,0,May,October,4,May_October
+Peak rainfall occurred in December and once more in January.,0,December,January,8,December_January
+Our office closes for maintenance in June and again in November.,0,June,November,5,June_November
+The first conference is in October and the second conference is in September.,1,October,September,0,October_September
+Our office closes for maintenance in February and again in September.,0,February,September,5,February_September
+Our office closes for maintenance in October and again in March.,0,October,March,5,October_March
+The first conference is in October and the second conference is in December.,1,October,December,0,October_December
+She was born in July and her brother was born in September.,1,July,September,4,July_September
+She was born in May and her brother was born in December.,0,May,December,4,May_December
+"Phase one starts in July, while phase two starts in October.",1,July,October,2,July_October
+We visited the site in November and returned again in May.,0,November,May,1,November_May
+She was born in July and her brother was born in August.,1,July,August,4,July_August
+The release notes were drafted in June and finalized in December.,0,June,December,6,June_December
+Our office closes for maintenance in September and again in July.,1,September,July,5,September_July
+The release notes were drafted in January and finalized in March.,1,January,March,6,January_March
+The first conference is in April and the second conference is in November.,0,April,November,0,April_November
+Peak rainfall occurred in August and once more in May.,0,August,May,8,August_May
+The release notes were drafted in November and finalized in August.,1,November,August,6,November_August
+The release notes were drafted in February and finalized in January.,1,February,January,6,February_January
+Our office closes for maintenance in May and again in June.,1,May,June,5,May_June
+The first conference is in January and the second conference is in May.,1,January,May,0,January_May
+The release notes were drafted in December and finalized in August.,1,December,August,6,December_August
+Peak rainfall occurred in September and once more in April.,0,September,April,8,September_April
+We visited the site in October and returned again in December.,1,October,December,1,October_December
+Peak rainfall occurred in October and once more in April.,0,October,April,8,October_April
+The two committee meetings take place in February and September.,0,February,September,9,February_September
+The audit covers January as well as December.,0,January,December,3,January_December
+The release notes were drafted in December and finalized in July.,1,December,July,6,December_July
+Flights were booked for June and also for October.,0,June,October,7,June_October
+Our office closes for maintenance in October and again in October.,1,October,October,5,October_October
+Peak rainfall occurred in December and once more in March.,0,December,March,8,December_March
+"Phase one starts in February, while phase two starts in May.",1,February,May,2,February_May
+Flights were booked for November and also for January.,0,November,January,7,November_January
+"Phase one starts in March, while phase two starts in February.",1,March,February,2,March_February
+We visited the site in January and returned again in June.,1,January,June,1,January_June
+The audit covers December as well as November.,1,December,November,3,December_November
+The first conference is in May and the second conference is in March.,1,May,March,0,May_March
+Flights were booked for October and also for October.,1,October,October,7,October_October
+Our office closes for maintenance in January and again in July.,0,January,July,5,January_July
+Our office closes for maintenance in October and again in June.,0,October,June,5,October_June
+The audit covers April as well as March.,1,April,March,3,April_March
+The release notes were drafted in September and finalized in December.,1,September,December,6,September_December
+She was born in July and her brother was born in June.,0,July,June,4,July_June
+"Phase one starts in October, while phase two starts in April.",0,October,April,2,October_April
+The audit covers July as well as August.,1,July,August,3,July_August
+"Phase one starts in March, while phase two starts in September.",0,March,September,2,March_September
+The first conference is in February and the second conference is in August.,0,February,August,0,February_August
+She was born in October and her brother was born in January.,0,October,January,4,October_January
+The first conference is in March and the second conference is in December.,0,March,December,0,March_December
+The release notes were drafted in April and finalized in March.,1,April,March,6,April_March
+Our office closes for maintenance in September and again in December.,1,September,December,5,September_December
+Peak rainfall occurred in December and once more in August.,1,December,August,8,December_August
+"Phase one starts in October, while phase two starts in December.",1,October,December,2,October_December
+The release notes were drafted in May and finalized in September.,0,May,September,6,May_September
+The audit covers September as well as October.,1,September,October,3,September_October
+Our office closes for maintenance in April and again in March.,1,April,March,5,April_March
+Flights were booked for May and also for July.,0,May,July,7,May_July
+We visited the site in September and returned again in June.,0,September,June,1,September_June
+Our office closes for maintenance in June and again in May.,1,June,May,5,June_May
+The audit covers May as well as October.,0,May,October,3,May_October
+We visited the site in January and returned again in November.,0,January,November,1,January_November
+The release notes were drafted in September and finalized in February.,0,September,February,6,September_February
+Our office closes for maintenance in December and again in February.,0,December,February,5,December_February
+She was born in May and her brother was born in February.,1,May,February,4,May_February
+She was born in October and her brother was born in February.,0,October,February,4,October_February
+The audit covers December as well as June.,0,December,June,3,December_June
+The two committee meetings take place in July and May.,0,July,May,9,July_May
+The first conference is in February and the second conference is in June.,1,February,June,0,February_June
+The first conference is in November and the second conference is in August.,1,November,August,0,November_August
+The release notes were drafted in June and finalized in April.,1,June,April,6,June_April
+The release notes were drafted in October and finalized in September.,1,October,September,6,October_September
+The two committee meetings take place in October and September.,1,October,September,9,October_September
+We visited the site in April and returned again in November.,0,April,November,1,April_November
+The release notes were drafted in November and finalized in September.,1,November,September,6,November_September
+The two committee meetings take place in October and March.,0,October,March,9,October_March
+Peak rainfall occurred in May and once more in February.,1,May,February,8,May_February
+She was born in March and her brother was born in July.,0,March,July,4,March_July
+We visited the site in April and returned again in January.,1,April,January,1,April_January
+"Phase one starts in February, while phase two starts in February.",1,February,February,2,February_February
+The audit covers June as well as May.,1,June,May,3,June_May
+The two committee meetings take place in February and June.,1,February,June,9,February_June
+Peak rainfall occurred in May and once more in June.,1,May,June,8,May_June
+Peak rainfall occurred in March and once more in December.,0,March,December,8,March_December
+The audit covers August as well as February.,0,August,February,3,August_February
+Flights were booked for June and also for February.,1,June,February,7,June_February
+The audit covers April as well as September.,0,April,September,3,April_September
+We visited the site in February and returned again in February.,1,February,February,1,February_February
+The first conference is in February and the second conference is in May.,1,February,May,0,February_May
+Flights were booked for June and also for May.,1,June,May,7,June_May
+The audit covers October as well as July.,1,October,July,3,October_July
+She was born in July and her brother was born in November.,1,July,November,4,July_November
+Peak rainfall occurred in March and once more in February.,1,March,February,8,March_February
+Flights were booked for January and also for December.,0,January,December,7,January_December
+Peak rainfall occurred in May and once more in July.,0,May,July,8,May_July
+The release notes were drafted in August and finalized in December.,1,August,December,6,August_December
+The two committee meetings take place in May and December.,0,May,December,9,May_December
+We visited the site in December and returned again in August.,1,December,August,1,December_August
+Our office closes for maintenance in July and again in June.,0,July,June,5,July_June
+We visited the site in July and returned again in October.,1,July,October,1,July_October
+The first conference is in March and the second conference is in March.,1,March,March,0,March_March
+The audit covers January as well as June.,1,January,June,3,January_June
+The two committee meetings take place in September and September.,1,September,September,9,September_September
+We visited the site in August and returned again in February.,0,August,February,1,August_February
+The first conference is in April and the second conference is in February.,1,April,February,0,April_February
+Our office closes for maintenance in March and again in June.,1,March,June,5,March_June
+Flights were booked for April and also for February.,1,April,February,7,April_February
+The audit covers April as well as February.,1,April,February,3,April_February
+Peak rainfall occurred in July and once more in May.,0,July,May,8,July_May
+The two committee meetings take place in October and December.,1,October,December,9,October_December
+She was born in October and her brother was born in April.,0,October,April,4,October_April
+The two committee meetings take place in March and June.,1,March,June,9,March_June
+She was born in June and her brother was born in April.,1,June,April,4,June_April
+Peak rainfall occurred in August and once more in September.,1,August,September,8,August_September
+Peak rainfall occurred in January and once more in July.,0,January,July,8,January_July
+Peak rainfall occurred in May and once more in January.,1,May,January,8,May_January
+The two committee meetings take place in February and March.,1,February,March,9,February_March
+Our office closes for maintenance in July and again in September.,1,July,September,5,July_September
+We visited the site in February and returned again in May.,1,February,May,1,February_May
+The release notes were drafted in August and finalized in September.,1,August,September,6,August_September
+Our office closes for maintenance in September and again in June.,0,September,June,5,September_June
+Peak rainfall occurred in June and once more in September.,0,June,September,8,June_September
+The release notes were drafted in February and finalized in February.,1,February,February,6,February_February
+The release notes were drafted in May and finalized in February.,1,May,February,6,May_February
+We visited the site in January and returned again in September.,0,January,September,1,January_September
+The two committee meetings take place in March and January.,1,March,January,9,March_January
+The audit covers July as well as June.,0,July,June,3,July_June
+Flights were booked for November and also for August.,1,November,August,7,November_August
+Peak rainfall occurred in August and once more in November.,1,August,November,8,August_November
+The first conference is in September and the second conference is in August.,1,September,August,0,September_August
+She was born in January and her brother was born in November.,0,January,November,4,January_November
+Peak rainfall occurred in November and once more in May.,0,November,May,8,November_May
+Flights were booked for December and also for April.,0,December,April,7,December_April
+The first conference is in May and the second conference is in June.,1,May,June,0,May_June
+We visited the site in January and returned again in August.,0,January,August,1,January_August
+"Phase one starts in October, while phase two starts in August.",1,October,August,2,October_August
+The two committee meetings take place in September and June.,0,September,June,9,September_June
+We visited the site in June and returned again in April.,1,June,April,1,June_April
+The two committee meetings take place in August and March.,0,August,March,9,August_March
+Flights were booked for October and also for July.,1,October,July,7,October_July
+The first conference is in January and the second conference is in September.,0,January,September,0,January_September
+Flights were booked for January and also for July.,0,January,July,7,January_July
+Peak rainfall occurred in December and once more in July.,1,December,July,8,December_July
+Flights were booked for May and also for May.,1,May,May,7,May_May
+The audit covers February as well as September.,0,February,September,3,February_September
+We visited the site in October and returned again in February.,0,October,February,1,October_February
+The release notes were drafted in March and finalized in September.,0,March,September,6,March_September
+Peak rainfall occurred in September and once more in November.,1,September,November,8,September_November
+The release notes were drafted in February and finalized in May.,1,February,May,6,February_May
+The two committee meetings take place in June and April.,1,June,April,9,June_April
+She was born in April and her brother was born in December.,0,April,December,4,April_December
+"Phase one starts in May, while phase two starts in October.",0,May,October,2,May_October
+Peak rainfall occurred in August and once more in January.,0,August,January,8,August_January
+We visited the site in October and returned again in November.,1,October,November,1,October_November
+We visited the site in January and returned again in July.,0,January,July,1,January_July
+The audit covers April as well as May.,1,April,May,3,April_May
+She was born in June and her brother was born in May.,1,June,May,4,June_May
+The two committee meetings take place in November and November.,1,November,November,9,November_November
+The two committee meetings take place in June and January.,1,June,January,9,June_January
+The audit covers October as well as November.,1,October,November,3,October_November
+The release notes were drafted in June and finalized in May.,1,June,May,6,June_May
+The audit covers May as well as September.,0,May,September,3,May_September
+The two committee meetings take place in January and August.,0,January,August,9,January_August
+Peak rainfall occurred in February and once more in August.,0,February,August,8,February_August
+We visited the site in January and returned again in March.,1,January,March,1,January_March
+"Phase one starts in October, while phase two starts in July.",1,October,July,2,October_July
+The release notes were drafted in August and finalized in July.,1,August,July,6,August_July
+The two committee meetings take place in May and August.,0,May,August,9,May_August
+She was born in July and her brother was born in December.,1,July,December,4,July_December
+The audit covers March as well as August.,0,March,August,3,March_August
+We visited the site in April and returned again in July.,0,April,July,1,April_July
+Flights were booked for December and also for August.,1,December,August,7,December_August
+Peak rainfall occurred in July and once more in January.,0,July,January,8,July_January
+She was born in March and her brother was born in September.,0,March,September,4,March_September
+The first conference is in December and the second conference is in December.,1,December,December,0,December_December
+Our office closes for maintenance in March and again in August.,0,March,August,5,March_August
+The release notes were drafted in October and finalized in October.,1,October,October,6,October_October
+We visited the site in May and returned again in June.,1,May,June,1,May_June
+The release notes were drafted in February and finalized in August.,0,February,August,6,February_August
+We visited the site in December and returned again in April.,0,December,April,1,December_April
+"Phase one starts in January, while phase two starts in June.",1,January,June,2,January_June
+The two committee meetings take place in February and April.,1,February,April,9,February_April
+"Phase one starts in October, while phase two starts in May.",0,October,May,2,October_May
+The first conference is in November and the second conference is in March.,0,November,March,0,November_March
+Peak rainfall occurred in May and once more in August.,0,May,August,8,May_August
+We visited the site in May and returned again in November.,0,May,November,1,May_November
+Our office closes for maintenance in October and again in August.,1,October,August,5,October_August
+We visited the site in September and returned again in July.,1,September,July,1,September_July
+The two committee meetings take place in July and January.,0,July,January,9,July_January
+The two committee meetings take place in May and November.,0,May,November,9,May_November
+Peak rainfall occurred in January and once more in February.,1,January,February,8,January_February
+"Phase one starts in September, while phase two starts in January.",0,September,January,2,September_January
+Peak rainfall occurred in October and once more in December.,1,October,December,8,October_December
+Our office closes for maintenance in December and again in March.,0,December,March,5,December_March
+We visited the site in July and returned again in April.,0,July,April,1,July_April
+She was born in June and her brother was born in June.,1,June,June,4,June_June
+The first conference is in January and the second conference is in February.,1,January,February,0,January_February
+The first conference is in October and the second conference is in May.,0,October,May,0,October_May
+She was born in November and her brother was born in March.,0,November,March,4,November_March
+The two committee meetings take place in July and August.,1,July,August,9,July_August
+The release notes were drafted in August and finalized in April.,0,August,April,6,August_April
+Peak rainfall occurred in December and once more in June.,0,December,June,8,December_June
+The two committee meetings take place in January and May.,1,January,May,9,January_May
+The audit covers January as well as October.,0,January,October,3,January_October
+Flights were booked for November and also for September.,1,November,September,7,November_September
+Peak rainfall occurred in September and once more in September.,1,September,September,8,September_September
+She was born in August and her brother was born in April.,0,August,April,4,August_April
+The two committee meetings take place in February and December.,0,February,December,9,February_December
+Peak rainfall occurred in September and once more in October.,1,September,October,8,September_October
+Peak rainfall occurred in November and once more in July.,1,November,July,8,November_July
+"Phase one starts in March, while phase two starts in June.",1,March,June,2,March_June
+She was born in July and her brother was born in January.,0,July,January,4,July_January
+She was born in December and her brother was born in February.,0,December,February,4,December_February
+The release notes were drafted in October and finalized in January.,0,October,January,6,October_January
+She was born in May and her brother was born in April.,1,May,April,4,May_April
+She was born in May and her brother was born in September.,0,May,September,4,May_September
+Peak rainfall occurred in September and once more in January.,0,September,January,8,September_January
+The two committee meetings take place in October and January.,0,October,January,9,October_January
+Peak rainfall occurred in September and once more in July.,1,September,July,8,September_July
+The two committee meetings take place in March and November.,0,March,November,9,March_November
+Our office closes for maintenance in July and again in April.,0,July,April,5,July_April
+She was born in June and her brother was born in October.,0,June,October,4,June_October
+Flights were booked for January and also for May.,1,January,May,7,January_May
+The audit covers November as well as May.,0,November,May,3,November_May
+She was born in September and her brother was born in October.,1,September,October,4,September_October
+She was born in January and her brother was born in February.,1,January,February,4,January_February
+Flights were booked for September and also for June.,0,September,June,7,September_June
+Peak rainfall occurred in October and once more in July.,1,October,July,8,October_July
+Peak rainfall occurred in March and once more in August.,0,March,August,8,March_August
+The audit covers August as well as September.,1,August,September,3,August_September
+Flights were booked for May and also for April.,1,May,April,7,May_April
+The audit covers October as well as January.,0,October,January,3,October_January
+Peak rainfall occurred in April and once more in July.,0,April,July,8,April_July
+Our office closes for maintenance in March and again in May.,1,March,May,5,March_May
+The two committee meetings take place in April and February.,1,April,February,9,April_February
+The audit covers May as well as May.,1,May,May,3,May_May
+The first conference is in August and the second conference is in December.,1,August,December,0,August_December
+Flights were booked for February and also for January.,1,February,January,7,February_January
+The audit covers November as well as December.,1,November,December,3,November_December
+Peak rainfall occurred in October and once more in May.,0,October,May,8,October_May
+Our office closes for maintenance in February and again in November.,0,February,November,5,February_November
+Our office closes for maintenance in December and again in December.,1,December,December,5,December_December
+The release notes were drafted in March and finalized in April.,1,March,April,6,March_April
+Flights were booked for March and also for July.,0,March,July,7,March_July
+We visited the site in June and returned again in March.,1,June,March,1,June_March
+"Phase one starts in September, while phase two starts in September.",1,September,September,2,September_September
+Our office closes for maintenance in July and again in March.,0,July,March,5,July_March
+The release notes were drafted in January and finalized in July.,0,January,July,6,January_July
+"Phase one starts in October, while phase two starts in February.",0,October,February,2,October_February
+Our office closes for maintenance in April and again in November.,0,April,November,5,April_November
+The two committee meetings take place in March and April.,1,March,April,9,March_April
+Peak rainfall occurred in August and once more in June.,0,August,June,8,August_June
+Flights were booked for February and also for September.,0,February,September,7,February_September
+She was born in June and her brother was born in July.,0,June,July,4,June_July
+She was born in April and her brother was born in January.,1,April,January,4,April_January
+The release notes were drafted in September and finalized in January.,0,September,January,6,September_January
+Our office closes for maintenance in January and again in June.,1,January,June,5,January_June
+She was born in September and her brother was born in December.,1,September,December,4,September_December
+The first conference is in September and the second conference is in March.,0,September,March,0,September_March
+Our office closes for maintenance in August and again in January.,0,August,January,5,August_January
+"Phase one starts in October, while phase two starts in November.",1,October,November,2,October_November
+The audit covers June as well as November.,0,June,November,3,June_November
+Flights were booked for June and also for April.,1,June,April,7,June_April
+Flights were booked for May and also for January.,1,May,January,7,May_January
+The release notes were drafted in June and finalized in June.,1,June,June,6,June_June
+Our office closes for maintenance in May and again in December.,0,May,December,5,May_December
+We visited the site in May and returned again in September.,0,May,September,1,May_September
+The first conference is in December and the second conference is in March.,0,December,March,0,December_March
+Flights were booked for April and also for August.,0,April,August,7,April_August
+The first conference is in April and the second conference is in May.,1,April,May,0,April_May
+Flights were booked for January and also for October.,0,January,October,7,January_October
+We visited the site in August and returned again in March.,0,August,March,1,August_March
+"Phase one starts in August, while phase two starts in July.",1,August,July,2,August_July
+"Phase one starts in January, while phase two starts in January.",1,January,January,2,January_January
+"Phase one starts in November, while phase two starts in November.",1,November,November,2,November_November
+"Phase one starts in September, while phase two starts in August.",1,September,August,2,September_August
+She was born in February and her brother was born in May.,1,February,May,4,February_May
+Peak rainfall occurred in January and once more in November.,0,January,November,8,January_November
+Flights were booked for July and also for July.,1,July,July,7,July_July
+She was born in June and her brother was born in December.,0,June,December,4,June_December
+Peak rainfall occurred in January and once more in January.,1,January,January,8,January_January
+The audit covers August as well as May.,0,August,May,3,August_May
+The first conference is in June and the second conference is in May.,1,June,May,0,June_May
+The first conference is in February and the second conference is in March.,1,February,March,0,February_March
+Peak rainfall occurred in March and once more in May.,1,March,May,8,March_May
+Flights were booked for May and also for September.,0,May,September,7,May_September
+The audit covers June as well as January.,1,June,January,3,June_January
+"Phase one starts in August, while phase two starts in August.",1,August,August,2,August_August
+We visited the site in April and returned again in August.,0,April,August,1,April_August
+Our office closes for maintenance in April and again in August.,0,April,August,5,April_August
+We visited the site in July and returned again in January.,0,July,January,1,July_January
+Our office closes for maintenance in June and again in December.,0,June,December,5,June_December
+Flights were booked for June and also for September.,0,June,September,7,June_September
+The release notes were drafted in February and finalized in March.,1,February,March,6,February_March
+"Phase one starts in May, while phase two starts in February.",1,May,February,2,May_February
+She was born in December and her brother was born in December.,1,December,December,4,December_December
+"Phase one starts in January, while phase two starts in August.",0,January,August,2,January_August
+Flights were booked for January and also for September.,0,January,September,7,January_September
+Peak rainfall occurred in November and once more in April.,0,November,April,8,November_April
+The audit covers February as well as December.,0,February,December,3,February_December
+The two committee meetings take place in December and October.,1,December,October,9,December_October
+Our office closes for maintenance in August and again in December.,1,August,December,5,August_December
+We visited the site in November and returned again in June.,0,November,June,1,November_June
+The release notes were drafted in November and finalized in December.,1,November,December,6,November_December
+We visited the site in May and returned again in October.,0,May,October,1,May_October
+We visited the site in February and returned again in June.,1,February,June,1,February_June
+Our office closes for maintenance in January and again in October.,0,January,October,5,January_October
+"Phase one starts in October, while phase two starts in June.",0,October,June,2,October_June
+She was born in November and her brother was born in July.,1,November,July,4,November_July
+Flights were booked for November and also for February.,0,November,February,7,November_February
+The audit covers December as well as February.,0,December,February,3,December_February
+Flights were booked for February and also for February.,1,February,February,7,February_February
+Flights were booked for February and also for June.,1,February,June,7,February_June
+Flights were booked for September and also for January.,0,September,January,7,September_January
+We visited the site in June and returned again in February.,1,June,February,1,June_February
+The first conference is in March and the second conference is in November.,0,March,November,0,March_November
+Our office closes for maintenance in May and again in August.,0,May,August,5,May_August
+The audit covers July as well as May.,0,July,May,3,July_May
+The two committee meetings take place in November and March.,0,November,March,9,November_March
+The first conference is in August and the second conference is in August.,1,August,August,0,August_August
+The two committee meetings take place in June and August.,0,June,August,9,June_August
+The release notes were drafted in March and finalized in October.,0,March,October,6,March_October
+The audit covers December as well as January.,0,December,January,3,December_January
+The two committee meetings take place in July and February.,0,July,February,9,July_February
+Our office closes for maintenance in May and again in September.,0,May,September,5,May_September
+We visited the site in September and returned again in February.,0,September,February,1,September_February
+The first conference is in February and the second conference is in February.,1,February,February,0,February_February
+"Phase one starts in March, while phase two starts in April.",1,March,April,2,March_April
+She was born in March and her brother was born in January.,1,March,January,4,March_January
+"Phase one starts in September, while phase two starts in April.",0,September,April,2,September_April
+The two committee meetings take place in January and February.,1,January,February,9,January_February
+We visited the site in February and returned again in November.,0,February,November,1,February_November
+Our office closes for maintenance in November and again in January.,0,November,January,5,November_January
+The first conference is in February and the second conference is in September.,0,February,September,0,February_September
+She was born in June and her brother was born in November.,0,June,November,4,June_November
+Peak rainfall occurred in January and once more in March.,1,January,March,8,January_March
+Our office closes for maintenance in October and again in April.,0,October,April,5,October_April
+Peak rainfall occurred in October and once more in August.,1,October,August,8,October_August
+The audit covers November as well as November.,1,November,November,3,November_November
+The two committee meetings take place in September and December.,1,September,December,9,September_December
+She was born in October and her brother was born in March.,0,October,March,4,October_March
+The release notes were drafted in August and finalized in October.,1,August,October,6,August_October
+We visited the site in April and returned again in October.,0,April,October,1,April_October
+The release notes were drafted in October and finalized in April.,0,October,April,6,October_April
+She was born in November and her brother was born in April.,0,November,April,4,November_April
+The audit covers July as well as July.,1,July,July,3,July_July
+Flights were booked for July and also for March.,0,July,March,7,July_March
+The audit covers April as well as July.,0,April,July,3,April_July
+Our office closes for maintenance in December and again in May.,0,December,May,5,December_May
+Our office closes for maintenance in March and again in April.,1,March,April,5,March_April
+We visited the site in October and returned again in January.,0,October,January,1,October_January
+The first conference is in February and the second conference is in October.,0,February,October,0,February_October
+The two committee meetings take place in April and June.,1,April,June,9,April_June
+The audit covers March as well as April.,1,March,April,3,March_April
+Peak rainfall occurred in March and once more in September.,0,March,September,8,March_September
+We visited the site in December and returned again in January.,0,December,January,1,December_January
+The release notes were drafted in August and finalized in August.,1,August,August,6,August_August
+Peak rainfall occurred in June and once more in April.,1,June,April,8,June_April
+"Phase one starts in September, while phase two starts in February.",0,September,February,2,September_February
+Our office closes for maintenance in August and again in February.,0,August,February,5,August_February
+"Phase one starts in May, while phase two starts in August.",0,May,August,2,May_August
+Our office closes for maintenance in May and again in February.,1,May,February,5,May_February
+The two committee meetings take place in April and January.,1,April,January,9,April_January
+The first conference is in November and the second conference is in November.,1,November,November,0,November_November
+The release notes were drafted in January and finalized in August.,0,January,August,6,January_August
+Flights were booked for October and also for August.,1,October,August,7,October_August
+The two committee meetings take place in September and May.,0,September,May,9,September_May
+The first conference is in August and the second conference is in April.,0,August,April,0,August_April
+"Phase one starts in April, while phase two starts in July.",0,April,July,2,April_July
+Peak rainfall occurred in August and once more in March.,0,August,March,8,August_March
+The audit covers March as well as November.,0,March,November,3,March_November
+The first conference is in November and the second conference is in February.,0,November,February,0,November_February
+Flights were booked for April and also for January.,1,April,January,7,April_January
+Flights were booked for August and also for April.,0,August,April,7,August_April
+Flights were booked for November and also for March.,0,November,March,7,November_March
+Peak rainfall occurred in December and once more in November.,1,December,November,8,December_November
+Our office closes for maintenance in December and again in September.,1,December,September,5,December_September
+Flights were booked for October and also for November.,1,October,November,7,October_November

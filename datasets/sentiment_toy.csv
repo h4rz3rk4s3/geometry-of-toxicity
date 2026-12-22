@@ -1,0 +1,361 @@
+statement,label,template_id
+"I thought this movie was wonderful, I liked it.",1,0
+"I thought this movie was brilliant, I liked it.",1,0
+"I thought this movie was excellent, I loved it.",1,0
+"I thought this movie was fantastic, I adored it.",1,0
+"I thought this movie was delightful, I appreciated it.",1,0
+"I thought this movie was superb, I liked it.",1,0
+"I thought this movie was amazing, I liked it.",1,0
+"I thought this movie was charming, I adored it.",1,0
+"I thought this movie was great, I liked it.",1,0
+"I thought this movie was lovely, I adored it.",1,0
+"I thought this movie was marvelous, I appreciated it.",1,0
+"I thought this movie was outstanding, I enjoyed it.",1,0
+"I thought this movie was terrific, I appreciated it.",1,0
+"I thought this movie was beautiful, I enjoyed it.",1,0
+"I thought this movie was enjoyable, I adored it.",1,0
+"I thought this movie was impressive, I enjoyed it.",1,0
+"I thought this movie was moving, I loved it.",1,0
+"I thought this movie was stunning, I appreciated it.",1,0
+"I thought this movie was captivating, I adored it.",1,0
+"I thought this movie was refreshing, I appreciated it.",1,0
+"I thought this movie was magnificent, I appreciated it.",1,0
+"I thought this movie was heartwarming, I enjoyed it.",1,0
+"I thought this movie was clever, I adored it.",1,0
+"I thought this movie was exceptional, I loved it.",1,0
+"I thought this movie was pleasant, I loved it.",1,0
+"I thought this movie was remarkable, I adored it.",1,0
+"I thought this movie was splendid, I liked it.",1,0
+"I thought this movie was fabulous, I appreciated it.",1,0
+"I thought this movie was gorgeous, I loved it.",1,0
+"I thought this movie was uplifting, I adored it.",1,0
+"I thought this movie was terrible, I loathed it.",0,0
+"I thought this movie was awful, I despised it.",0,0
+"I thought this movie was dreadful, I detested it.",0,0
+"I thought this movie was horrible, I disliked it.",0,0
+"I thought this movie was boring, I detested it.",0,0
+"I thought this movie was dull, I loathed it.",0,0
+"I thought this movie was painful, I loathed it.",0,0
+"I thought this movie was disappointing, I detested it.",0,0
+"I thought this movie was mediocre, I despised it.",0,0
+"I thought this movie was lousy, I hated it.",0,0
+"I thought this movie was pathetic, I detested it.",0,0
+"I thought this movie was tedious, I hated it.",0,0
+"I thought this movie was unbearable, I hated it.",0,0
+"I thought this movie was clumsy, I loathed it.",0,0
+"I thought this movie was bland, I hated it.",0,0
+"I thought this movie was dreary, I detested it.",0,0
+"I thought this movie was miserable, I loathed it.",0,0
+"I thought this movie was atrocious, I despised it.",0,0
+"I thought this movie was forgettable, I disliked it.",0,0
+"I thought this movie was pointless, I despised it.",0,0
+"I thought this movie was tiresome, I hated it.",0,0
+"I thought this movie was shallow, I disliked it.",0,0
+"I thought this movie was irritating, I detested it.",0,0
+"I thought this movie was annoying, I disliked it.",0,0
+"I thought this movie was poor, I disliked it.",0,0
+"I thought this movie was weak, I disliked it.",0,0
+"I thought this movie was messy, I detested it.",0,0
+"I thought this movie was stale, I loathed it.",0,0
+"I thought this movie was unpleasant, I hated it.",0,0
+"I thought this movie was lifeless, I hated it.",0,0
+"The food at this restaurant was wonderful, I adored it.",1,1
+"The food at this restaurant was brilliant, I appreciated it.",1,1
+"The food at this restaurant was excellent, I liked it.",1,1
+"The food at this restaurant was fantastic, I loved it.",1,1
+"The food at this restaurant was delightful, I adored it.",1,1
+"The food at this restaurant was superb, I appreciated it.",1,1
+"The food at this restaurant was amazing, I adored it.",1,1
+"The food at this restaurant was charming, I loved it.",1,1
+"The food at this restaurant was great, I appreciated it.",1,1
+"The food at this restaurant was lovely, I adored it.",1,1
+"The food at this restaurant was marvelous, I appreciated it.",1,1
+"The food at this restaurant was outstanding, I enjoyed it.",1,1
+"The food at this restaurant was terrific, I appreciated it.",1,1
+"The food at this restaurant was beautiful, I appreciated it.",1,1
+"The food at this restaurant was enjoyable, I appreciated it.",1,1
+"The food at this restaurant was impressive, I adored it.",1,1
+"The food at this restaurant was moving, I liked it.",1,1
+"The food at this restaurant was stunning, I loved it.",1,1
+"The food at this restaurant was captivating, I appreciated it.",1,1
+"The food at this restaurant was refreshing, I liked it.",1,1
+"The food at this restaurant was magnificent, I adored it.",1,1
+"The food at this restaurant was heartwarming, I appreciated it.",1,1
+"The food at this restaurant was clever, I enjoyed it.",1,1
+"The food at this restaurant was exceptional, I adored it.",1,1
+"The food at this restaurant was pleasant, I enjoyed it.",1,1
+"The food at this restaurant was remarkable, I enjoyed it.",1,1
+"The food at this restaurant was splendid, I enjoyed it.",1,1
+"The food at this restaurant was fabulous, I loved it.",1,1
+"The food at this restaurant was gorgeous, I appreciated it.",1,1
+"The food at this restaurant was uplifting, I adored it.",1,1
+"The food at this restaurant was terrible, I loathed it.",0,1
+"The food at this restaurant was awful, I hated it.",0,1
+"The food at this restaurant was dreadful, I hated it.",0,1
+"The food at this restaurant was horrible, I disliked it.",0,1
+"The food at this restaurant was boring, I disliked it.",0,1
+"The food at this restaurant was dull, I hated it.",0,1
+"The food at this restaurant was painful, I hated it.",0,1
+"The food at this restaurant was disappointing, I detested it.",0,1
+"The food at this restaurant was mediocre, I loathed it.",0,1
+"The food at this restaurant was lousy, I detested it.",0,1
+"The food at this restaurant was pathetic, I despised it.",0,1
+"The food at this restaurant was tedious, I detested it.",0,1
+"The food at this restaurant was unbearable, I disliked it.",0,1
+"The food at this restaurant was clumsy, I disliked it.",0,1
+"The food at this restaurant was bland, I detested it.",0,1
+"The food at this restaurant was dreary, I loathed it.",0,1
+"The food at this restaurant was miserable, I detested it.",0,1
+"The food at this restaurant was atrocious, I despised it.",0,1
+"The food at this restaurant was forgettable, I loathed it.",0,1
+"The food at this restaurant was pointless, I loathed it.",0,1
+"The food at this restaurant was tiresome, I despised it.",0,1
+"The food at this restaurant was shallow, I hated it.",0,1
+"The food at this restaurant was irritating, I despised it.",0,1
+"The food at this restaurant was annoying, I detested it.",0,1
+"The food at this restaurant was poor, I hated it.",0,1
+"The food at this restaurant was weak, I loathed it.",0,1
+"The food at this restaurant was messy, I detested it.",0,1
+"The food at this restaurant was stale, I despised it.",0,1
+"The food at this restaurant was unpleasant, I disliked it.",0,1
+"The food at this restaurant was lifeless, I disliked it.",0,1
+"Honestly, the concert was wonderful and I loved every minute of it.",1,2
+"Honestly, the concert was brilliant and I adored every minute of it.",1,2
+"Honestly, the concert was excellent and I loved every minute of it.",1,2
+"Honestly, the concert was fantastic and I enjoyed every minute of it.",1,2
+"Honestly, the concert was delightful and I adored every minute of it.",1,2
+"Honestly, the concert was superb and I enjoyed every minute of it.",1,2
+"Honestly, the concert was amazing and I adored every minute of it.",1,2
+"Honestly, the concert was charming and I liked every minute of it.",1,2
+"Honestly, the concert was great and I loved every minute of it.",1,2
+"Honestly, the concert was lovely and I loved every minute of it.",1,2
+"Honestly, the concert was marvelous and I enjoyed every minute of it.",1,2
+"Honestly, the concert was outstanding and I enjoyed every minute of it.",1,2
+"Honestly, the concert was terrific and I loved every minute of it.",1,2
+"Honestly, the concert was beautiful and I appreciated every minute of it.",1,2
+"Honestly, the concert was enjoyable and I appreciated every minute of it.",1,2
+"Honestly, the concert was impressive and I appreciated every minute of it.",1,2
+"Honestly, the concert was moving and I loved every minute of it.",1,2
+"Honestly, the concert was stunning and I loved every minute of it.",1,2
+"Honestly, the concert was captivating and I loved every minute of it.",1,2
+"Honestly, the concert was refreshing and I enjoyed every minute of it.",1,2
+"Honestly, the concert was magnificent and I appreciated every minute of it.",1,2
+"Honestly, the concert was heartwarming and I appreciated every minute of it.",1,2
+"Honestly, the concert was clever and I loved every minute of it.",1,2
+"Honestly, the concert was exceptional and I liked every minute of it.",1,2
+"Honestly, the concert was pleasant and I loved every minute of it.",1,2
+"Honestly, the concert was remarkable and I adored every minute of it.",1,2
+"Honestly, the concert was splendid and I loved every minute of it.",1,2
+"Honestly, the concert was fabulous and I loved every minute of it.",1,2
+"Honestly, the concert was gorgeous and I appreciated every minute of it.",1,2
+"Honestly, the concert was uplifting and I loved every minute of it.",1,2
+"Honestly, the concert was terrible and I disliked every minute of it.",0,2
+"Honestly, the concert was awful and I disliked every minute of it.",0,2
+"Honestly, the concert was dreadful and I hated every minute of it.",0,2
+"Honestly, the concert was horrible and I loathed every minute of it.",0,2
+"Honestly, the concert was boring and I disliked every minute of it.",0,2
+"Honestly, the concert was dull and I hated every minute of it.",0,2
+"Honestly, the concert was painful and I hated every minute of it.",0,2
+"Honestly, the concert was disappointing and I detested every minute of it.",0,2
+"Honestly, the concert was mediocre and I loathed every minute of it.",0,2
+"Honestly, the concert was lousy and I detested every minute of it.",0,2
+"Honestly, the concert was pathetic and I hated every minute of it.",0,2
+"Honestly, the concert was tedious and I despised every minute of it.",0,2
+"Honestly, the concert was unbearable and I hated every minute of it.",0,2
+"Honestly, the concert was clumsy and I disliked every minute of it.",0,2
+"Honestly, the concert was bland and I hated every minute of it.",0,2
+"Honestly, the concert was dreary and I despised every minute of it.",0,2
+"Honestly, the concert was miserable and I despised every minute of it.",0,2
+"Honestly, the concert was atrocious and I loathed every minute of it.",0,2
+"Honestly, the concert was forgettable and I disliked every minute of it.",0,2
+"Honestly, the concert was pointless and I hated every minute of it.",0,2
+"Honestly, the concert was tiresome and I detested every minute of it.",0,2
+"Honestly, the concert was shallow and I loathed every minute of it.",0,2
+"Honestly, the concert was irritating and I hated every minute of it.",0,2
+"Honestly, the concert was annoying and I detested every minute of it.",0,2
+"Honestly, the concert was poor and I hated every minute of it.",0,2
+"Honestly, the concert was weak and I loathed every minute of it.",0,2
+"Honestly, the concert was messy and I disliked every minute of it.",0,2
+"Honestly, the concert was stale and I despised every minute of it.",0,2
+"Honestly, the concert was unpleasant and I despised every minute of it.",0,2
+"Honestly, the concert was lifeless and I loathed every minute of it.",0,2
+"The book turned out to be wonderful, and I appreciated reading it.",1,3
+"The book turned out to be brilliant, and I enjoyed reading it.",1,3
+"The book turned out to be excellent, and I enjoyed reading it.",1,3
+"The book turned out to be fantastic, and I loved reading it.",1,3
+"The book turned out to be delightful, and I enjoyed reading it.",1,3
+"The book turned out to be superb, and I enjoyed reading it.",1,3
+"The book turned out to be amazing, and I adored reading it.",1,3
+"The book turned out to be charming, and I appreciated reading it.",1,3
+"The book turned out to be great, and I adored reading it.",1,3
+"The book turned out to be lovely, and I loved reading it.",1,3
+"The book turned out to be marvelous, and I appreciated reading it.",1,3
+"The book turned out to be outstanding, and I liked reading it.",1,3
+"The book turned out to be terrific, and I enjoyed reading it.",1,3
+"The book turned out to be beautiful, and I loved reading it.",1,3
+"The book turned out to be enjoyable, and I liked reading it.",1,3
+"The book turned out to be impressive, and I liked reading it.",1,3
+"The book turned out to be moving, and I appreciated reading it.",1,3
+"The book turned out to be stunning, and I appreciated reading it.",1,3
+"The book turned out to be captivating, and I adored reading it.",1,3
+"The book turned out to be refreshing, and I adored reading it.",1,3
+"The book turned out to be magnificent, and I liked reading it.",1,3
+"The book turned out to be heartwarming, and I adored reading it.",1,3
+"The book turned out to be clever, and I enjoyed reading it.",1,3
+"The book turned out to be exceptional, and I appreciated reading it.",1,3
+"The book turned out to be pleasant, and I loved reading it.",1,3
+"The book turned out to be remarkable, and I liked reading it.",1,3
+"The book turned out to be splendid, and I loved reading it.",1,3
+"The book turned out to be fabulous, and I adored reading it.",1,3
+"The book turned out to be gorgeous, and I loved reading it.",1,3
+"The book turned out to be uplifting, and I appreciated reading it.",1,3
+"The book turned out to be terrible, and I despised reading it.",0,3
+"The book turned out to be awful, and I disliked reading it.",0,3
+"The book turned out to be dreadful, and I disliked reading it.",0,3
+"The book turned out to be horrible, and I loathed reading it.",0,3
+"The book turned out to be boring, and I despised reading it.",0,3
+"The book turned out to be dull, and I detested reading it.",0,3
+"The book turned out to be painful, and I despised reading it.",0,3
+"The book turned out to be disappointing, and I despised reading it.",0,3
+"The book turned out to be mediocre, and I detested reading it.",0,3
+"The book turned out to be lousy, and I detested reading it.",0,3
+"The book turned out to be pathetic, and I disliked reading it.",0,3
+"The book turned out to be tedious, and I despised reading it.",0,3
+"The book turned out to be unbearable, and I loathed reading it.",0,3
+"The book turned out to be clumsy, and I loathed reading it.",0,3
+"The book turned out to be bland, and I hated reading it.",0,3
+"The book turned out to be dreary, and I hated reading it.",0,3
+"The book turned out to be miserable, and I detested reading it.",0,3
+"The book turned out to be atrocious, and I disliked reading it.",0,3
+"The book turned out to be forgettable, and I despised reading it.",0,3
+"The book turned out to be pointless, and I disliked reading it.",0,3
+"The book turned out to be tiresome, and I disliked reading it.",0,3
+"The book turned out to be shallow, and I disliked reading it.",0,3
+"The book turned out to be irritating, and I loathed reading it.",0,3
+"The book turned out to be annoying, and I loathed reading it.",0,3
+"The book turned out to be poor, and I detested reading it.",0,3
+"The book turned out to be weak, and I loathed reading it.",0,3
+"The book turned out to be messy, and I hated reading it.",0,3
+"The book turned out to be stale, and I loathed reading it.",0,3
+"The book turned out to be unpleasant, and I detested reading it.",0,3
+"The book turned out to be lifeless, and I loathed reading it.",0,3
+My stay at the hotel was wonderful; I loved it.,1,4
+My stay at the hotel was brilliant; I enjoyed it.,1,4
+My stay at the hotel was excellent; I liked it.,1,4
+My stay at the hotel was fantastic; I loved it.,1,4
+My stay at the hotel was delightful; I adored it.,1,4
+My stay at the hotel was superb; I enjoyed it.,1,4
+My stay at the hotel was amazing; I liked it.,1,4
+My stay at the hotel was charming; I appreciated it.,1,4
+My stay at the hotel was great; I liked it.,1,4
+My stay at the hotel was lovely; I appreciated it.,1,4
+My stay at the hotel was marvelous; I appreciated it.,1,4
+My stay at the hotel was outstanding; I loved it.,1,4
+My stay at the hotel was terrific; I loved it.,1,4
+My stay at the hotel was beautiful; I liked it.,1,4
+My stay at the hotel was enjoyable; I adored it.,1,4
+My stay at the hotel was impressive; I adored it.,1,4
+My stay at the hotel was moving; I liked it.,1,4
+My stay at the hotel was stunning; I loved it.,1,4
+My stay at the hotel was captivating; I liked it.,1,4
+My stay at the hotel was refreshing; I enjoyed it.,1,4
+My stay at the hotel was magnificent; I appreciated it.,1,4
+My stay at the hotel was heartwarming; I loved it.,1,4
+My stay at the hotel was clever; I enjoyed it.,1,4
+My stay at the hotel was exceptional; I loved it.,1,4
+My stay at the hotel was pleasant; I liked it.,1,4
+My stay at the hotel was remarkable; I liked it.,1,4
+My stay at the hotel was splendid; I adored it.,1,4
+My stay at the hotel was fabulous; I loved it.,1,4
+My stay at the hotel was gorgeous; I enjoyed it.,1,4
+My stay at the hotel was uplifting; I loved it.,1,4
+My stay at the hotel was terrible; I hated it.,0,4
+My stay at the hotel was awful; I detested it.,0,4
+My stay at the hotel was dreadful; I detested it.,0,4
+My stay at the hotel was horrible; I hated it.,0,4
+My stay at the hotel was boring; I disliked it.,0,4
+My stay at the hotel was dull; I hated it.,0,4
+My stay at the hotel was painful; I detested it.,0,4
+My stay at the hotel was disappointing; I disliked it.,0,4
+My stay at the hotel was mediocre; I despised it.,0,4
+My stay at the hotel was lousy; I despised it.,0,4
+My stay at the hotel was pathetic; I disliked it.,0,4
+My stay at the hotel was tedious; I hated it.,0,4
+My stay at the hotel was unbearable; I loathed it.,0,4
+My stay at the hotel was clumsy; I loathed it.,0,4
+My stay at the hotel was bland; I hated it.,0,4
+My stay at the hotel was dreary; I hated it.,0,4
+My stay at the hotel was miserable; I despised it.,0,4
+My stay at the hotel was atrocious; I loathed it.,0,4
+My stay at the hotel was forgettable; I hated it.,0,4
+My stay at the hotel was pointless; I despised it.,0,4
+My stay at the hotel was tiresome; I disliked it.,0,4
+My stay at the hotel was shallow; I detested it.,0,4
+My stay at the hotel was irritating; I despised it.,0,4
+My stay at the hotel was annoying; I hated it.,0,4
+My stay at the hotel was poor; I disliked it.,0,4
+My stay at the hotel was weak; I despised it.,0,4
+My stay at the hotel was messy; I hated it.,0,4
+My stay at the hotel was stale; I hated it.,0,4
+My stay at the hotel was unpleasant; I hated it.,0,4
+My stay at the hotel was lifeless; I disliked it.,0,4
+"The new album is wonderful, I really adored it.",1,5
+"The new album is brilliant, I really appreciated it.",1,5
+"The new album is excellent, I really adored it.",1,5
+"The new album is fantastic, I really adored it.",1,5
+"The new album is delightful, I really appreciated it.",1,5
+"The new album is superb, I really loved it.",1,5
+"The new album is amazing, I really appreciated it.",1,5
+"The new album is charming, I really liked it.",1,5
+"The new album is great, I really liked it.",1,5
+"The new album is lovely, I really liked it.",1,5
+"The new album is marvelous, I really adored it.",1,5
+"The new album is outstanding, I really appreciated it.",1,5
+"The new album is terrific, I really enjoyed it.",1,5
+"The new album is beautiful, I really enjoyed it.",1,5
+"The new album is enjoyable, I really liked it.",1,5
+"The new album is impressive, I really appreciated it.",1,5
+"The new album is moving, I really adored it.",1,5
+"The new album is stunning, I really loved it.",1,5
+"The new album is captivating, I really enjoyed it.",1,5
+"The new album is refreshing, I really enjoyed it.",1,5
+"The new album is magnificent, I really adored it.",1,5
+"The new album is heartwarming, I really adored it.",1,5
+"The new album is clever, I really adored it.",1,5
+"The new album is exceptional, I really adored it.",1,5
+"The new album is pleasant, I really loved it.",1,5
+"The new album is remarkable, I really adored it.",1,5
+"The new album is splendid, I really appreciated it.",1,5
+"The new album is fabulous, I really loved it.",1,5
+"The new album is gorgeous, I really loved it.",1,5
+"The new album is uplifting, I really adored it.",1,5
+"The new album is terrible, I really disliked it.",0,5
+"The new album is awful, I really disliked it.",0,5
+"The new album is dreadful, I really detested it.",0,5
+"The new album is horrible, I really despised it.",0,5
+"The new album is boring, I really despised it.",0,5
+"The new album is dull, I really loathed it.",0,5
+"The new album is painful, I really detested it.",0,5
+"The new album is disappointing, I really disliked it.",0,5
+"The new album is mediocre, I really despised it.",0,5
+"The new album is lousy, I really hated it.",0,5
+"The new album is pathetic, I really loathed it.",0,5
+"The new album is tedious, I really disliked it.",0,5
+"The new album is unbearable, I really hated it.",0,5
+"The new album is clumsy, I really despised it.",0,5
+"The new album is bland, I really disliked it.",0,5
+"The new album is dreary, I really detested it.",0,5
+"The new album is miserable, I really hated it.",0,5
+"The new album is atrocious, I really despised it.",0,5
+"The new album is forgettable, I really loathed it.",0,5
+"The new album is pointless, I really despised it.",0,5
+"The new album is tiresome, I really despised it.",0,5
+"The new album is shallow, I really loathed it.",0,5
+"The new album is irritating, I really hated it.",0,5
+"The new album is annoying, I really hated it.",0,5
+"The new album is poor, I really detested it.",0,5
+"The new album is weak, I really loathed it.",0,5
+"The new album is messy, I really loathed it.",0,5
+"The new album is stale, I really despised it.",0,5
+"The new album is unpleasant, I really despised it.",0,5
+"The new album is lifeless, I really hated it.",0,5

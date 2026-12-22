@@ -1,0 +1,1441 @@
+statement,label,start_month,offset,target_month,target_idx,template_id,pair_id
+"If a subscription starts in March and renews one months later, the renewal month is",0,March,1,April,3,1,March_1
+"If a lease begins in March for a term of six months, it ends in",0,March,6,September,8,4,March_6
+An event scheduled nine months after October will take place in,1,October,9,July,6,3,October_9
+"The project begins in June and lasts six months, so it concludes in",1,June,6,December,11,0,June_6
+"If a lease begins in May for a term of five months, it ends in",0,May,5,October,9,4,May_5
+"If planting happens in September and harvest is five months later, harvest is in",1,September,5,February,1,6,September_5
+A shipment departing in August with a eleven-month transit arrives in,1,August,11,July,6,9,August_11
+A shipment departing in November with a seven-month transit arrives in,1,November,7,June,5,9,November_7
+"If the first milestone is in April and the next is twelve months later, it falls in",0,April,12,April,3,8,April_12
+"If a subscription starts in September and renews five months later, the renewal month is",1,September,5,February,1,1,September_5
+"If a lease begins in February for a term of two months, it ends in",0,February,2,April,3,4,February_2
+"The project begins in October and lasts eight months, so it concludes in",1,October,8,June,5,0,October_8
+"If the first milestone is in June and the next is twelve months later, it falls in",1,June,12,June,5,8,June_12
+"If planting happens in July and harvest is five months later, harvest is in",1,July,5,December,11,6,July_5
+"The project begins in December and lasts ten months, so it concludes in",0,December,10,October,9,0,December_10
+A shipment departing in January with a ten-month transit arrives in,0,January,10,November,10,9,January_10
+"If a lease begins in October for a term of twelve months, it ends in",0,October,12,October,9,4,October_12
+A report published one months after the April issue comes out in,0,April,1,May,4,5,April_1
+A warranty issued in February that runs for seven months expires in,0,February,7,September,8,2,February_7
+A warranty issued in June that runs for three months expires in,0,June,3,September,8,2,June_3
+"If the first milestone is in April and the next is five months later, it falls in",0,April,5,September,8,8,April_5
+A course starting in February and running four months finishes in,1,February,4,June,5,7,February_4
+A course starting in December and running one months finishes in,1,December,1,January,0,7,December_1
+"If a lease begins in April for a term of nine months, it ends in",1,April,9,January,0,4,April_9
+A report published four months after the September issue comes out in,1,September,4,January,0,5,September_4
+A report published three months after the March issue comes out in,1,March,3,June,5,5,March_3
+"If a lease begins in July for a term of seven months, it ends in",1,July,7,February,1,4,July_7
+A warranty issued in November that runs for eight months expires in,1,November,8,July,6,2,November_8
+"The project begins in May and lasts four months, so it concludes in",0,May,4,September,8,0,May_4
+"If a subscription starts in November and renews seven months later, the renewal month is",1,November,7,June,5,1,November_7
+"If planting happens in March and harvest is seven months later, harvest is in",0,March,7,October,9,6,March_7
+A course starting in September and running ten months finishes in,1,September,10,July,6,7,September_10
+"If planting happens in October and harvest is eight months later, harvest is in",1,October,8,June,5,6,October_8
+"If a lease begins in June for a term of one months, it ends in",1,June,1,July,6,4,June_1
+An event scheduled eight months after September will take place in,0,September,8,May,4,3,September_8
+A report published eight months after the November issue comes out in,1,November,8,July,6,5,November_8
+"The project begins in May and lasts two months, so it concludes in",1,May,2,July,6,0,May_2
+"If a subscription starts in November and renews eleven months later, the renewal month is",0,November,11,October,9,1,November_11
+"If the first milestone is in January and the next is eight months later, it falls in",0,January,8,September,8,8,January_8
+"The project begins in March and lasts six months, so it concludes in",0,March,6,September,8,0,March_6
+A warranty issued in February that runs for eleven months expires in,1,February,11,January,0,2,February_11
+A course starting in July and running one months finishes in,1,July,1,August,7,7,July_1
+A warranty issued in December that runs for eleven months expires in,0,December,11,November,10,2,December_11
+"If a subscription starts in November and renews twelve months later, the renewal month is",0,November,12,November,10,1,November_12
+A report published five months after the May issue comes out in,0,May,5,October,9,5,May_5
+A shipment departing in March with a ten-month transit arrives in,1,March,10,January,0,9,March_10
+"The project begins in June and lasts eight months, so it concludes in",1,June,8,February,1,0,June_8
+"If a subscription starts in September and renews one months later, the renewal month is",0,September,1,October,9,1,September_1
+A shipment departing in November with a one-month transit arrives in,1,November,1,December,11,9,November_1
+A warranty issued in April that runs for one months expires in,0,April,1,May,4,2,April_1
+A course starting in September and running two months finishes in,0,September,2,November,10,7,September_2
+"If a lease begins in February for a term of ten months, it ends in",1,February,10,December,11,4,February_10
+A shipment departing in July with a nine-month transit arrives in,0,July,9,April,3,9,July_9
+"If the first milestone is in February and the next is ten months later, it falls in",1,February,10,December,11,8,February_10
+"If a lease begins in August for a term of one months, it ends in",0,August,1,September,8,4,August_1
+"If planting happens in April and harvest is ten months later, harvest is in",1,April,10,February,1,6,April_10
+A warranty issued in December that runs for nine months expires in,0,December,9,September,8,2,December_9
+A course starting in June and running eight months finishes in,1,June,8,February,1,7,June_8
+"If planting happens in October and harvest is three months later, harvest is in",1,October,3,January,0,6,October_3
+"The project begins in November and lasts four months, so it concludes in",0,November,4,March,2,0,November_4
+An event scheduled seven months after September will take place in,0,September,7,April,3,3,September_7
+A shipment departing in November with a four-month transit arrives in,0,November,4,March,2,9,November_4
+A shipment departing in July with a twelve-month transit arrives in,1,July,12,July,6,9,July_12
+"If a subscription starts in August and renews ten months later, the renewal month is",1,August,10,June,5,1,August_10
+A shipment departing in November with a six-month transit arrives in,0,November,6,May,4,9,November_6
+"If a subscription starts in May and renews seven months later, the renewal month is",1,May,7,December,11,1,May_7
+"If the first milestone is in October and the next is eleven months later, it falls in",0,October,11,September,8,8,October_11
+"The project begins in April and lasts nine months, so it concludes in",1,April,9,January,0,0,April_9
+"If planting happens in July and harvest is eleven months later, harvest is in",1,July,11,June,5,6,July_11
+A course starting in August and running eleven months finishes in,1,August,11,July,6,7,August_11
+A report published two months after the July issue comes out in,0,July,2,September,8,5,July_2
+A warranty issued in June that runs for six months expires in,1,June,6,December,11,2,June_6
+A report published eight months after the June issue comes out in,1,June,8,February,1,5,June_8
+"The project begins in July and lasts five months, so it concludes in",1,July,5,December,11,0,July_5
+A warranty issued in January that runs for ten months expires in,0,January,10,November,10,2,January_10
+A warranty issued in July that runs for eleven months expires in,1,July,11,June,5,2,July_11
+"If the first milestone is in July and the next is nine months later, it falls in",0,July,9,April,3,8,July_9
+An event scheduled eleven months after April will take place in,0,April,11,March,2,3,April_11
+"If a lease begins in April for a term of eleven months, it ends in",0,April,11,March,2,4,April_11
+"If a lease begins in January for a term of ten months, it ends in",0,January,10,November,10,4,January_10
+A warranty issued in August that runs for three months expires in,0,August,3,November,10,2,August_3
+"The project begins in July and lasts seven months, so it concludes in",1,July,7,February,1,0,July_7
+"If a lease begins in February for a term of nine months, it ends in",0,February,9,November,10,4,February_9
+A course starting in July and running six months finishes in,1,July,6,January,0,7,July_6
+"If the first milestone is in November and the next is two months later, it falls in",1,November,2,January,0,8,November_2
+"If the first milestone is in July and the next is twelve months later, it falls in",1,July,12,July,6,8,July_12
+"If a subscription starts in July and renews five months later, the renewal month is",1,July,5,December,11,1,July_5
+"The project begins in June and lasts eleven months, so it concludes in",0,June,11,May,4,0,June_11
+"The project begins in February and lasts four months, so it concludes in",1,February,4,June,5,0,February_4
+A warranty issued in December that runs for six months expires in,1,December,6,June,5,2,December_6
+A warranty issued in February that runs for four months expires in,1,February,4,June,5,2,February_4
+A course starting in February and running five months finishes in,1,February,5,July,6,7,February_5
+A course starting in April and running five months finishes in,0,April,5,September,8,7,April_5
+An event scheduled eight months after December will take place in,1,December,8,August,7,3,December_8
+A warranty issued in December that runs for four months expires in,0,December,4,April,3,2,December_4
+A warranty issued in November that runs for four months expires in,0,November,4,March,2,2,November_4
+A warranty issued in November that runs for six months expires in,0,November,6,May,4,2,November_6
+"If the first milestone is in June and the next is six months later, it falls in",1,June,6,December,11,8,June_6
+A course starting in March and running one months finishes in,0,March,1,April,3,7,March_1
+"If a subscription starts in March and renews eight months later, the renewal month is",0,March,8,November,10,1,March_8
+"If a lease begins in November for a term of eleven months, it ends in",0,November,11,October,9,4,November_11
+A course starting in October and running five months finishes in,0,October,5,March,2,7,October_5
+A report published twelve months after the March issue comes out in,0,March,12,March,2,5,March_12
+"If a subscription starts in December and renews two months later, the renewal month is",1,December,2,February,1,1,December_2
+A report published ten months after the December issue comes out in,0,December,10,October,9,5,December_10
+"If a lease begins in February for a term of twelve months, it ends in",1,February,12,February,1,4,February_12
+A shipment departing in September with a four-month transit arrives in,1,September,4,January,0,9,September_4
+An event scheduled four months after April will take place in,1,April,4,August,7,3,April_4
+A shipment departing in June with a seven-month transit arrives in,1,June,7,January,0,9,June_7
+A report published one months after the January issue comes out in,1,January,1,February,1,5,January_1
+A warranty issued in June that runs for eleven months expires in,0,June,11,May,4,2,June_11
+A report published nine months after the August issue comes out in,0,August,9,May,4,5,August_9
+An event scheduled ten months after April will take place in,1,April,10,February,1,3,April_10
+A warranty issued in July that runs for eight months expires in,0,July,8,March,2,2,July_8
+"If planting happens in August and harvest is one months later, harvest is in",0,August,1,September,8,6,August_1
+A report published seven months after the August issue comes out in,0,August,7,March,2,5,August_7
+A course starting in October and running six months finishes in,0,October,6,April,3,7,October_6
+"If a lease begins in July for a term of four months, it ends in",0,July,4,November,10,4,July_4
+"If planting happens in February and harvest is ten months later, harvest is in",1,February,10,December,11,6,February_10
+"If planting happens in December and harvest is four months later, harvest is in",0,December,4,April,3,6,December_4
+"If a subscription starts in August and renews four months later, the renewal month is",1,August,4,December,11,1,August_4
+A warranty issued in February that runs for ten months expires in,1,February,10,December,11,2,February_10
+A report published eleven months after the October issue comes out in,0,October,11,September,8,5,October_11
+"The project begins in April and lasts eight months, so it concludes in",1,April,8,December,11,0,April_8
+"If planting happens in November and harvest is two months later, harvest is in",1,November,2,January,0,6,November_2
+An event scheduled eleven months after July will take place in,1,July,11,June,5,3,July_11
+"If the first milestone is in April and the next is ten months later, it falls in",1,April,10,February,1,8,April_10
+An event scheduled three months after June will take place in,0,June,3,September,8,3,June_3
+"The project begins in September and lasts six months, so it concludes in",0,September,6,March,2,0,September_6
+"If a lease begins in November for a term of six months, it ends in",0,November,6,May,4,4,November_6
+A report published six months after the December issue comes out in,1,December,6,June,5,5,December_6
+"If planting happens in October and harvest is seven months later, harvest is in",0,October,7,May,4,6,October_7
+"If a lease begins in April for a term of ten months, it ends in",1,April,10,February,1,4,April_10
+A report published two months after the April issue comes out in,1,April,2,June,5,5,April_2
+"If a subscription starts in May and renews one months later, the renewal month is",1,May,1,June,5,1,May_1
+An event scheduled three months after July will take place in,0,July,3,October,9,3,July_3
+A shipment departing in August with a seven-month transit arrives in,0,August,7,March,2,9,August_7
+"If a subscription starts in September and renews eight months later, the renewal month is",0,September,8,May,4,1,September_8
+A shipment departing in December with a three-month transit arrives in,0,December,3,March,2,9,December_3
+A shipment departing in November with a twelve-month transit arrives in,0,November,12,November,10,9,November_12
+"If a lease begins in May for a term of eight months, it ends in",1,May,8,January,0,4,May_8
+"If a lease begins in October for a term of eight months, it ends in",1,October,8,June,5,4,October_8
+"If a lease begins in September for a term of eight months, it ends in",0,September,8,May,4,4,September_8
+"If a subscription starts in October and renews eight months later, the renewal month is",1,October,8,June,5,1,October_8
+"The project begins in March and lasts nine months, so it concludes in",1,March,9,December,11,0,March_9
+"If a lease begins in April for a term of three months, it ends in",1,April,3,July,6,4,April_3
+A warranty issued in September that runs for eleven months expires in,1,September,11,August,7,2,September_11
+A report published five months after the January issue comes out in,1,January,5,June,5,5,January_5
+"If planting happens in March and harvest is eleven months later, harvest is in",1,March,11,February,1,6,March_11
+"If planting happens in July and harvest is seven months later, harvest is in",1,July,7,February,1,6,July_7
+"If a subscription starts in February and renews eight months later, the renewal month is",0,February,8,October,9,1,February_8
+"If planting happens in June and harvest is two months later, harvest is in",1,June,2,August,7,6,June_2
+A course starting in December and running twelve months finishes in,1,December,12,December,11,7,December_12
+"If a lease begins in June for a term of three months, it ends in",0,June,3,September,8,4,June_3
+A report published eight months after the July issue comes out in,0,July,8,March,2,5,July_8
+An event scheduled two months after May will take place in,1,May,2,July,6,3,May_2
+"If planting happens in July and harvest is three months later, harvest is in",0,July,3,October,9,6,July_3
+"If a subscription starts in October and renews ten months later, the renewal month is",1,October,10,August,7,1,October_10
+An event scheduled eleven months after September will take place in,1,September,11,August,7,3,September_11
+"If a subscription starts in July and renews three months later, the renewal month is",0,July,3,October,9,1,July_3
+"If planting happens in October and harvest is eleven months later, harvest is in",0,October,11,September,8,6,October_11
+"If a subscription starts in November and renews eight months later, the renewal month is",1,November,8,July,6,1,November_8
+"If a lease begins in October for a term of ten months, it ends in",1,October,10,August,7,4,October_10
+An event scheduled ten months after November will take place in,0,November,10,September,8,3,November_10
+A course starting in March and running three months finishes in,1,March,3,June,5,7,March_3
+"The project begins in June and lasts four months, so it concludes in",0,June,4,October,9,0,June_4
+"If a lease begins in May for a term of eleven months, it ends in",0,May,11,April,3,4,May_11
+"If a subscription starts in April and renews five months later, the renewal month is",0,April,5,September,8,1,April_5
+"If a subscription starts in May and renews twelve months later, the renewal month is",0,May,12,May,4,1,May_12
+"If a lease begins in December for a term of nine months, it ends in",0,December,9,September,8,4,December_9
+"If a lease begins in August for a term of ten months, it ends in",1,August,10,June,5,4,August_10
+"If planting happens in February and harvest is seven months later, harvest is in",0,February,7,September,8,6,February_7
+A course starting in April and running twelve months finishes in,0,April,12,April,3,7,April_12
+A report published two months after the October issue comes out in,1,October,2,December,11,5,October_2
+"If planting happens in February and harvest is six months later, harvest is in",1,February,6,August,7,6,February_6
+A shipment departing in August with a twelve-month transit arrives in,1,August,12,August,7,9,August_12
+"The project begins in March and lasts seven months, so it concludes in",0,March,7,October,9,0,March_7
+"The project begins in May and lasts nine months, so it concludes in",1,May,9,February,1,0,May_9
+A shipment departing in April with a eight-month transit arrives in,1,April,8,December,11,9,April_8
+A report published three months after the August issue comes out in,0,August,3,November,10,5,August_3
+"If planting happens in May and harvest is six months later, harvest is in",0,May,6,November,10,6,May_6
+A warranty issued in May that runs for seven months expires in,1,May,7,December,11,2,May_7
+"If planting happens in May and harvest is one months later, harvest is in",1,May,1,June,5,6,May_1
+An event scheduled nine months after November will take place in,1,November,9,August,7,3,November_9
+A report published one months after the June issue comes out in,1,June,1,July,6,5,June_1
+A report published two months after the January issue comes out in,0,January,2,March,2,5,January_2
+A course starting in June and running six months finishes in,1,June,6,December,11,7,June_6
+A warranty issued in April that runs for nine months expires in,1,April,9,January,0,2,April_9
+An event scheduled ten months after December will take place in,0,December,10,October,9,3,December_10
+A course starting in September and running three months finishes in,1,September,3,December,11,7,September_3
+A report published three months after the May issue comes out in,1,May,3,August,7,5,May_3
+"The project begins in September and lasts four months, so it concludes in",1,September,4,January,0,0,September_4
+An event scheduled three months after December will take place in,0,December,3,March,2,3,December_3
+A course starting in February and running eight months finishes in,0,February,8,October,9,7,February_8
+A warranty issued in August that runs for nine months expires in,0,August,9,May,4,2,August_9
+"If a lease begins in January for a term of three months, it ends in",0,January,3,April,3,4,January_3
+"If the first milestone is in September and the next is eight months later, it falls in",0,September,8,May,4,8,September_8
+A shipment departing in February with a seven-month transit arrives in,0,February,7,September,8,9,February_7
+A shipment departing in January with a nine-month transit arrives in,0,January,9,October,9,9,January_9
+"If the first milestone is in October and the next is ten months later, it falls in",1,October,10,August,7,8,October_10
+"If a lease begins in January for a term of eight months, it ends in",0,January,8,September,8,4,January_8
+A course starting in August and running nine months finishes in,0,August,9,May,4,7,August_9
+"If planting happens in March and harvest is twelve months later, harvest is in",0,March,12,March,2,6,March_12
+"If the first milestone is in December and the next is two months later, it falls in",1,December,2,February,1,8,December_2
+"If the first milestone is in May and the next is twelve months later, it falls in",0,May,12,May,4,8,May_12
+A shipment departing in October with a ten-month transit arrives in,1,October,10,August,7,9,October_10
+A report published ten months after the April issue comes out in,1,April,10,February,1,5,April_10
+A shipment departing in September with a eleven-month transit arrives in,1,September,11,August,7,9,September_11
+A report published eight months after the December issue comes out in,1,December,8,August,7,5,December_8
+A report published eleven months after the May issue comes out in,0,May,11,April,3,5,May_11
+An event scheduled one months after November will take place in,1,November,1,December,11,3,November_1
+"If planting happens in February and harvest is eleven months later, harvest is in",1,February,11,January,0,6,February_11
+A shipment departing in December with a five-month transit arrives in,0,December,5,May,4,9,December_5
+A shipment departing in November with a eight-month transit arrives in,1,November,8,July,6,9,November_8
+A course starting in February and running three months finishes in,0,February,3,May,4,7,February_3
+A warranty issued in October that runs for three months expires in,1,October,3,January,0,2,October_3
+"If a subscription starts in June and renews five months later, the renewal month is",0,June,5,November,10,1,June_5
+"If the first milestone is in February and the next is eleven months later, it falls in",1,February,11,January,0,8,February_11
+"If a subscription starts in August and renews twelve months later, the renewal month is",1,August,12,August,7,1,August_12
+"The project begins in May and lasts eleven months, so it concludes in",0,May,11,April,3,0,May_11
+"If planting happens in June and harvest is three months later, harvest is in",0,June,3,September,8,6,June_3
+"If planting happens in March and harvest is five months later, harvest is in",1,March,5,August,7,6,March_5
+A warranty issued in May that runs for nine months expires in,1,May,9,February,1,2,May_9
+A report published one months after the September issue comes out in,0,September,1,October,9,5,September_1
+"The project begins in February and lasts twelve months, so it concludes in",1,February,12,February,1,0,February_12
+"The project begins in September and lasts twelve months, so it concludes in",0,September,12,September,8,0,September_12
+A warranty issued in December that runs for eight months expires in,1,December,8,August,7,2,December_8
+"If planting happens in May and harvest is eleven months later, harvest is in",0,May,11,April,3,6,May_11
+A shipment departing in April with a twelve-month transit arrives in,0,April,12,April,3,9,April_12
+"If the first milestone is in May and the next is four months later, it falls in",0,May,4,September,8,8,May_4
+"If the first milestone is in January and the next is ten months later, it falls in",0,January,10,November,10,8,January_10
+A warranty issued in June that runs for seven months expires in,1,June,7,January,0,2,June_7
+A course starting in March and running nine months finishes in,1,March,9,December,11,7,March_9
+A warranty issued in January that runs for two months expires in,0,January,2,March,2,2,January_2
+"If planting happens in August and harvest is six months later, harvest is in",1,August,6,February,1,6,August_6
+An event scheduled seven months after December will take place in,1,December,7,July,6,3,December_7
+"If the first milestone is in December and the next is five months later, it falls in",0,December,5,May,4,8,December_5
+An event scheduled two months after September will take place in,0,September,2,November,10,3,September_2
+"If the first milestone is in December and the next is twelve months later, it falls in",1,December,12,December,11,8,December_12
+A report published three months after the January issue comes out in,0,January,3,April,3,5,January_3
+"If a lease begins in July for a term of two months, it ends in",0,July,2,September,8,4,July_2
+A report published eight months after the January issue comes out in,0,January,8,September,8,5,January_8
+"If a subscription starts in August and renews six months later, the renewal month is",1,August,6,February,1,1,August_6
+A course starting in July and running two months finishes in,0,July,2,September,8,7,July_2
+A course starting in August and running five months finishes in,1,August,5,January,0,7,August_5
+"If a subscription starts in May and renews five months later, the renewal month is",0,May,5,October,9,1,May_5
+A shipment departing in March with a three-month transit arrives in,1,March,3,June,5,9,March_3
+"The project begins in November and lasts nine months, so it concludes in",1,November,9,August,7,0,November_9
+"If the first milestone is in May and the next is ten months later, it falls in",0,May,10,March,2,8,May_10
+"The project begins in July and lasts ten months, so it concludes in",0,July,10,May,4,0,July_10
+A shipment departing in May with a seven-month transit arrives in,1,May,7,December,11,9,May_7
+A warranty issued in August that runs for ten months expires in,1,August,10,June,5,2,August_10
+A course starting in September and running eight months finishes in,0,September,8,May,4,7,September_8
+An event scheduled eleven months after May will take place in,0,May,11,April,3,3,May_11
+"If the first milestone is in July and the next is eight months later, it falls in",0,July,8,March,2,8,July_8
+"The project begins in October and lasts four months, so it concludes in",1,October,4,February,1,0,October_4
+"If the first milestone is in July and the next is three months later, it falls in",0,July,3,October,9,8,July_3
+"If a lease begins in December for a term of eleven months, it ends in",0,December,11,November,10,4,December_11
+"If planting happens in April and harvest is seven months later, harvest is in",0,April,7,November,10,6,April_7
+A warranty issued in July that runs for twelve months expires in,1,July,12,July,6,2,July_12
+"If planting happens in November and harvest is five months later, harvest is in",0,November,5,April,3,6,November_5
+An event scheduled ten months after October will take place in,1,October,10,August,7,3,October_10
+A course starting in December and running five months finishes in,0,December,5,May,4,7,December_5
+"If planting happens in April and harvest is nine months later, harvest is in",1,April,9,January,0,6,April_9
+"If the first milestone is in July and the next is ten months later, it falls in",0,July,10,May,4,8,July_10
+A warranty issued in July that runs for two months expires in,0,July,2,September,8,2,July_2
+A shipment departing in December with a two-month transit arrives in,1,December,2,February,1,9,December_2
+"If planting happens in August and harvest is eleven months later, harvest is in",1,August,11,July,6,6,August_11
+A shipment departing in February with a eight-month transit arrives in,0,February,8,October,9,9,February_8
+A warranty issued in July that runs for six months expires in,1,July,6,January,0,2,July_6
+An event scheduled one months after January will take place in,1,January,1,February,1,3,January_1
+A warranty issued in July that runs for four months expires in,0,July,4,November,10,2,July_4
+"If planting happens in November and harvest is three months later, harvest is in",1,November,3,February,1,6,November_3
+A course starting in November and running eleven months finishes in,0,November,11,October,9,7,November_11
+"If a lease begins in May for a term of three months, it ends in",1,May,3,August,7,4,May_3
+"If a lease begins in May for a term of seven months, it ends in",1,May,7,December,11,4,May_7
+"If planting happens in November and harvest is six months later, harvest is in",0,November,6,May,4,6,November_6
+"If a subscription starts in October and renews three months later, the renewal month is",1,October,3,January,0,1,October_3
+A course starting in April and running ten months finishes in,1,April,10,February,1,7,April_10
+"If a lease begins in April for a term of six months, it ends in",0,April,6,October,9,4,April_6
+A shipment departing in October with a five-month transit arrives in,0,October,5,March,2,9,October_5
+A report published five months after the July issue comes out in,1,July,5,December,11,5,July_5
+"The project begins in August and lasts three months, so it concludes in",0,August,3,November,10,0,August_3
+A shipment departing in June with a twelve-month transit arrives in,1,June,12,June,5,9,June_12
+"If a subscription starts in November and renews two months later, the renewal month is",1,November,2,January,0,1,November_2
+A shipment departing in November with a ten-month transit arrives in,0,November,10,September,8,9,November_10
+An event scheduled two months after June will take place in,1,June,2,August,7,3,June_2
+A shipment departing in April with a nine-month transit arrives in,1,April,9,January,0,9,April_9
+A course starting in December and running nine months finishes in,0,December,9,September,8,7,December_9
+"If a lease begins in September for a term of six months, it ends in",0,September,6,March,2,4,September_6
+"If a subscription starts in July and renews six months later, the renewal month is",1,July,6,January,0,1,July_6
+"The project begins in October and lasts six months, so it concludes in",0,October,6,April,3,0,October_6
+A report published six months after the November issue comes out in,0,November,6,May,4,5,November_6
+"If the first milestone is in December and the next is ten months later, it falls in",0,December,10,October,9,8,December_10
+"If a subscription starts in March and renews seven months later, the renewal month is",0,March,7,October,9,1,March_7
+An event scheduled twelve months after April will take place in,0,April,12,April,3,3,April_12
+A warranty issued in May that runs for eleven months expires in,0,May,11,April,3,2,May_11
+A shipment departing in December with a nine-month transit arrives in,0,December,9,September,8,9,December_9
+"If planting happens in June and harvest is eleven months later, harvest is in",0,June,11,May,4,6,June_11
+"If planting happens in April and harvest is six months later, harvest is in",0,April,6,October,9,6,April_6
+An event scheduled seven months after May will take place in,1,May,7,December,11,3,May_7
+A shipment departing in May with a four-month transit arrives in,0,May,4,September,8,9,May_4
+A course starting in December and running ten months finishes in,0,December,10,October,9,7,December_10
+"The project begins in March and lasts eight months, so it concludes in",0,March,8,November,10,0,March_8
+"If a subscription starts in June and renews seven months later, the renewal month is",1,June,7,January,0,1,June_7
+"If planting happens in March and harvest is six months later, harvest is in",0,March,6,September,8,6,March_6
+A shipment departing in November with a nine-month transit arrives in,1,November,9,August,7,9,November_9
+A report published one months after the March issue comes out in,0,March,1,April,3,5,March_1
+A report published six months after the June issue comes out in,1,June,6,December,11,5,June_6
+A warranty issued in March that runs for five months expires in,1,March,5,August,7,2,March_5
+"If a subscription starts in April and renews nine months later, the renewal month is",1,April,9,January,0,1,April_9
+A shipment departing in December with a eight-month transit arrives in,1,December,8,August,7,9,December_8
+A warranty issued in December that runs for one months expires in,1,December,1,January,0,2,December_1
+"If a lease begins in January for a term of seven months, it ends in",1,January,7,August,7,4,January_7
+A warranty issued in March that runs for eleven months expires in,1,March,11,February,1,2,March_11
+"The project begins in July and lasts twelve months, so it concludes in",1,July,12,July,6,0,July_12
+"The project begins in May and lasts one months, so it concludes in",1,May,1,June,5,0,May_1
+"If a subscription starts in January and renews twelve months later, the renewal month is",1,January,12,January,0,1,January_12
+"If the first milestone is in July and the next is eleven months later, it falls in",1,July,11,June,5,8,July_11
+A course starting in August and running six months finishes in,1,August,6,February,1,7,August_6
+A warranty issued in May that runs for four months expires in,0,May,4,September,8,2,May_4
+A course starting in July and running eleven months finishes in,1,July,11,June,5,7,July_11
+A shipment departing in January with a seven-month transit arrives in,1,January,7,August,7,9,January_7
+A shipment departing in May with a three-month transit arrives in,1,May,3,August,7,9,May_3
+An event scheduled four months after February will take place in,1,February,4,June,5,3,February_4
+"If a subscription starts in March and renews twelve months later, the renewal month is",0,March,12,March,2,1,March_12
+"If the first milestone is in May and the next is five months later, it falls in",0,May,5,October,9,8,May_5
+"If the first milestone is in April and the next is nine months later, it falls in",1,April,9,January,0,8,April_9
+An event scheduled seven months after March will take place in,0,March,7,October,9,3,March_7
+A course starting in September and running four months finishes in,1,September,4,January,0,7,September_4
+"If planting happens in March and harvest is one months later, harvest is in",0,March,1,April,3,6,March_1
+A course starting in November and running four months finishes in,0,November,4,March,2,7,November_4
+A course starting in December and running eleven months finishes in,0,December,11,November,10,7,December_11
+A warranty issued in August that runs for six months expires in,1,August,6,February,1,2,August_6
+An event scheduled four months after January will take place in,0,January,4,May,4,3,January_4
+A shipment departing in December with a one-month transit arrives in,1,December,1,January,0,9,December_1
+An event scheduled twelve months after August will take place in,1,August,12,August,7,3,August_12
+"If a lease begins in January for a term of nine months, it ends in",0,January,9,October,9,4,January_9
+"If a subscription starts in September and renews four months later, the renewal month is",1,September,4,January,0,1,September_4
+"If the first milestone is in July and the next is two months later, it falls in",0,July,2,September,8,8,July_2
+An event scheduled six months after May will take place in,0,May,6,November,10,3,May_6
+"If a lease begins in November for a term of nine months, it ends in",1,November,9,August,7,4,November_9
+"If the first milestone is in March and the next is seven months later, it falls in",0,March,7,October,9,8,March_7
+A warranty issued in June that runs for four months expires in,0,June,4,October,9,2,June_4
+A shipment departing in June with a eleven-month transit arrives in,0,June,11,May,4,9,June_11
+A report published eleven months after the September issue comes out in,1,September,11,August,7,5,September_11
+An event scheduled ten months after February will take place in,1,February,10,December,11,3,February_10
+A report published ten months after the August issue comes out in,1,August,10,June,5,5,August_10
+"The project begins in May and lasts seven months, so it concludes in",1,May,7,December,11,0,May_7
+"If planting happens in July and harvest is ten months later, harvest is in",0,July,10,May,4,6,July_10
+A report published eleven months after the December issue comes out in,0,December,11,November,10,5,December_11
+A warranty issued in March that runs for one months expires in,0,March,1,April,3,2,March_1
+A report published ten months after the November issue comes out in,0,November,10,September,8,5,November_10
+"The project begins in October and lasts two months, so it concludes in",1,October,2,December,11,0,October_2
+"If planting happens in November and harvest is four months later, harvest is in",0,November,4,March,2,6,November_4
+"The project begins in September and lasts five months, so it concludes in",1,September,5,February,1,0,September_5
+A warranty issued in August that runs for eleven months expires in,1,August,11,July,6,2,August_11
+"If a lease begins in April for a term of seven months, it ends in",0,April,7,November,10,4,April_7
+"If planting happens in May and harvest is four months later, harvest is in",0,May,4,September,8,6,May_4
+"If the first milestone is in April and the next is six months later, it falls in",0,April,6,October,9,8,April_6
+A warranty issued in January that runs for nine months expires in,0,January,9,October,9,2,January_9
+A course starting in May and running ten months finishes in,0,May,10,March,2,7,May_10
+"If the first milestone is in June and the next is eight months later, it falls in",1,June,8,February,1,8,June_8
+"If the first milestone is in November and the next is twelve months later, it falls in",0,November,12,November,10,8,November_12
+"If a subscription starts in December and renews eleven months later, the renewal month is",0,December,11,November,10,1,December_11
+A shipment departing in August with a two-month transit arrives in,0,August,2,October,9,9,August_2
+A shipment departing in July with a three-month transit arrives in,0,July,3,October,9,9,July_3
+"The project begins in November and lasts seven months, so it concludes in",1,November,7,June,5,0,November_7
+A course starting in August and running seven months finishes in,0,August,7,March,2,7,August_7
+A warranty issued in January that runs for five months expires in,1,January,5,June,5,2,January_5
+"If a lease begins in August for a term of eleven months, it ends in",1,August,11,July,6,4,August_11
+A course starting in February and running seven months finishes in,0,February,7,September,8,7,February_7
+A warranty issued in June that runs for eight months expires in,1,June,8,February,1,2,June_8
+"If a subscription starts in March and renews three months later, the renewal month is",1,March,3,June,5,1,March_3
+"If a lease begins in December for a term of three months, it ends in",0,December,3,March,2,4,December_3
+A report published nine months after the April issue comes out in,1,April,9,January,0,5,April_9
+A course starting in January and running eleven months finishes in,1,January,11,December,11,7,January_11
+"If a subscription starts in June and renews six months later, the renewal month is",1,June,6,December,11,1,June_6
+An event scheduled eight months after February will take place in,0,February,8,October,9,3,February_8
+"The project begins in December and lasts nine months, so it concludes in",0,December,9,September,8,0,December_9
+A course starting in March and running twelve months finishes in,0,March,12,March,2,7,March_12
+"If a lease begins in March for a term of three months, it ends in",1,March,3,June,5,4,March_3
+"If planting happens in December and harvest is three months later, harvest is in",0,December,3,March,2,6,December_3
+A shipment departing in March with a five-month transit arrives in,1,March,5,August,7,9,March_5
+"If planting happens in December and harvest is twelve months later, harvest is in",1,December,12,December,11,6,December_12
+A report published six months after the February issue comes out in,1,February,6,August,7,5,February_6
+"If a subscription starts in May and renews eight months later, the renewal month is",1,May,8,January,0,1,May_8
+"If a lease begins in September for a term of nine months, it ends in",1,September,9,June,5,4,September_9
+"If the first milestone is in April and the next is one months later, it falls in",0,April,1,May,4,8,April_1
+A shipment departing in September with a three-month transit arrives in,1,September,3,December,11,9,September_3
+A warranty issued in December that runs for three months expires in,0,December,3,March,2,2,December_3
+A warranty issued in December that runs for ten months expires in,0,December,10,October,9,2,December_10
+"The project begins in January and lasts eleven months, so it concludes in",1,January,11,December,11,0,January_11
+"If a subscription starts in January and renews four months later, the renewal month is",0,January,4,May,4,1,January_4
+"If a lease begins in August for a term of five months, it ends in",1,August,5,January,0,4,August_5
+"If a subscription starts in December and renews seven months later, the renewal month is",1,December,7,July,6,1,December_7
+A warranty issued in January that runs for eleven months expires in,1,January,11,December,11,2,January_11
+"If planting happens in April and harvest is five months later, harvest is in",0,April,5,September,8,6,April_5
+A warranty issued in January that runs for four months expires in,0,January,4,May,4,2,January_4
+An event scheduled three months after November will take place in,1,November,3,February,1,3,November_3
+"If planting happens in October and harvest is twelve months later, harvest is in",0,October,12,October,9,6,October_12
+An event scheduled ten months after July will take place in,0,July,10,May,4,3,July_10
+"The project begins in November and lasts ten months, so it concludes in",0,November,10,September,8,0,November_10
+"If a lease begins in February for a term of one months, it ends in",0,February,1,March,2,4,February_1
+A warranty issued in April that runs for eight months expires in,1,April,8,December,11,2,April_8
+A warranty issued in March that runs for twelve months expires in,0,March,12,March,2,2,March_12
+"If a lease begins in May for a term of six months, it ends in",0,May,6,November,10,4,May_6
+A course starting in March and running ten months finishes in,1,March,10,January,0,7,March_10
+A course starting in March and running five months finishes in,1,March,5,August,7,7,March_5
+"The project begins in December and lasts four months, so it concludes in",0,December,4,April,3,0,December_4
+"If a lease begins in December for a term of four months, it ends in",0,December,4,April,3,4,December_4
+A course starting in March and running two months finishes in,0,March,2,May,4,7,March_2
+"If a lease begins in August for a term of nine months, it ends in",0,August,9,May,4,4,August_9
+A report published five months after the February issue comes out in,1,February,5,July,6,5,February_5
+"If a lease begins in March for a term of eight months, it ends in",0,March,8,November,10,4,March_8
+A course starting in April and running six months finishes in,0,April,6,October,9,7,April_6
+"If a lease begins in April for a term of four months, it ends in",1,April,4,August,7,4,April_4
+"If a subscription starts in February and renews three months later, the renewal month is",0,February,3,May,4,1,February_3
+"If planting happens in July and harvest is one months later, harvest is in",1,July,1,August,7,6,July_1
+"If the first milestone is in August and the next is seven months later, it falls in",0,August,7,March,2,8,August_7
+An event scheduled five months after September will take place in,1,September,5,February,1,3,September_5
+An event scheduled six months after March will take place in,0,March,6,September,8,3,March_6
+"If a lease begins in August for a term of seven months, it ends in",0,August,7,March,2,4,August_7
+"If the first milestone is in August and the next is ten months later, it falls in",1,August,10,June,5,8,August_10
+A report published twelve months after the April issue comes out in,0,April,12,April,3,5,April_12
+An event scheduled seven months after August will take place in,0,August,7,March,2,3,August_7
+"If a lease begins in November for a term of ten months, it ends in",0,November,10,September,8,4,November_10
+"If a lease begins in February for a term of four months, it ends in",1,February,4,June,5,4,February_4
+A course starting in November and running six months finishes in,0,November,6,May,4,7,November_6
+"If the first milestone is in April and the next is three months later, it falls in",1,April,3,July,6,8,April_3
+An event scheduled seven months after January will take place in,1,January,7,August,7,3,January_7
+"If a lease begins in September for a term of one months, it ends in",0,September,1,October,9,4,September_1
+"The project begins in September and lasts one months, so it concludes in",0,September,1,October,9,0,September_1
+"If the first milestone is in February and the next is three months later, it falls in",0,February,3,May,4,8,February_3
+An event scheduled eight months after January will take place in,0,January,8,September,8,3,January_8
+A shipment departing in June with a five-month transit arrives in,0,June,5,November,10,9,June_5
+A warranty issued in November that runs for three months expires in,1,November,3,February,1,2,November_3
+A shipment departing in April with a seven-month transit arrives in,0,April,7,November,10,9,April_7
+A course starting in October and running one months finishes in,0,October,1,November,10,7,October_1
+"If a subscription starts in February and renews one months later, the renewal month is",0,February,1,March,2,1,February_1
+An event scheduled twelve months after December will take place in,1,December,12,December,11,3,December_12
+"If a lease begins in February for a term of eleven months, it ends in",1,February,11,January,0,4,February_11
+"If a lease begins in February for a term of three months, it ends in",0,February,3,May,4,4,February_3
+An event scheduled nine months after March will take place in,1,March,9,December,11,3,March_9
+A warranty issued in September that runs for seven months expires in,0,September,7,April,3,2,September_7
+"If a lease begins in January for a term of six months, it ends in",1,January,6,July,6,4,January_6
+A report published five months after the September issue comes out in,1,September,5,February,1,5,September_5
+"If the first milestone is in August and the next is four months later, it falls in",1,August,4,December,11,8,August_4
+"If planting happens in April and harvest is eleven months later, harvest is in",0,April,11,March,2,6,April_11
+"If a lease begins in February for a term of seven months, it ends in",0,February,7,September,8,4,February_7
+A course starting in October and running two months finishes in,1,October,2,December,11,7,October_2
+"If the first milestone is in February and the next is five months later, it falls in",1,February,5,July,6,8,February_5
+A report published four months after the April issue comes out in,1,April,4,August,7,5,April_4
+A warranty issued in February that runs for nine months expires in,0,February,9,November,10,2,February_9
+"If a lease begins in August for a term of two months, it ends in",0,August,2,October,9,4,August_2
+A shipment departing in March with a two-month transit arrives in,0,March,2,May,4,9,March_2
+"If planting happens in February and harvest is twelve months later, harvest is in",1,February,12,February,1,6,February_12
+"If the first milestone is in March and the next is eleven months later, it falls in",1,March,11,February,1,8,March_11
+"If planting happens in July and harvest is nine months later, harvest is in",0,July,9,April,3,6,July_9
+A course starting in May and running twelve months finishes in,0,May,12,May,4,7,May_12
+A shipment departing in February with a eleven-month transit arrives in,1,February,11,January,0,9,February_11
+A warranty issued in June that runs for five months expires in,0,June,5,November,10,2,June_5
+A course starting in October and running twelve months finishes in,0,October,12,October,9,7,October_12
+"The project begins in November and lasts five months, so it concludes in",0,November,5,April,3,0,November_5
+"If a subscription starts in March and renews eleven months later, the renewal month is",1,March,11,February,1,1,March_11
+"If a subscription starts in December and renews twelve months later, the renewal month is",1,December,12,December,11,1,December_12
+A shipment departing in August with a nine-month transit arrives in,0,August,9,May,4,9,August_9
+"If the first milestone is in April and the next is four months later, it falls in",1,April,4,August,7,8,April_4
+A warranty issued in January that runs for seven months expires in,1,January,7,August,7,2,January_7
+"If planting happens in October and harvest is five months later, harvest is in",0,October,5,March,2,6,October_5
+A shipment departing in June with a ten-month transit arrives in,0,June,10,April,3,9,June_10
+A report published eleven months after the July issue comes out in,1,July,11,June,5,5,July_11
+"If the first milestone is in September and the next is three months later, it falls in",1,September,3,December,11,8,September_3
+"If planting happens in April and harvest is one months later, harvest is in",0,April,1,May,4,6,April_1
+"If a subscription starts in August and renews nine months later, the renewal month is",0,August,9,May,4,1,August_9
+"The project begins in August and lasts five months, so it concludes in",1,August,5,January,0,0,August_5
+A shipment departing in October with a seven-month transit arrives in,0,October,7,May,4,9,October_7
+"If planting happens in July and harvest is six months later, harvest is in",1,July,6,January,0,6,July_6
+"If the first milestone is in June and the next is seven months later, it falls in",1,June,7,January,0,8,June_7
+"If a lease begins in March for a term of eleven months, it ends in",1,March,11,February,1,4,March_11
+A shipment departing in April with a three-month transit arrives in,1,April,3,July,6,9,April_3
+"If planting happens in September and harvest is seven months later, harvest is in",0,September,7,April,3,6,September_7
+"If a lease begins in June for a term of eight months, it ends in",1,June,8,February,1,4,June_8
+A shipment departing in February with a two-month transit arrives in,0,February,2,April,3,9,February_2
+A report published eight months after the August issue comes out in,0,August,8,April,3,5,August_8
+A warranty issued in January that runs for three months expires in,0,January,3,April,3,2,January_3
+"If a subscription starts in December and renews ten months later, the renewal month is",0,December,10,October,9,1,December_10
+A report published seven months after the May issue comes out in,1,May,7,December,11,5,May_7
+A shipment departing in June with a nine-month transit arrives in,0,June,9,March,2,9,June_9
+An event scheduled twelve months after October will take place in,0,October,12,October,9,3,October_12
+A shipment departing in September with a seven-month transit arrives in,0,September,7,April,3,9,September_7
+"If a subscription starts in November and renews three months later, the renewal month is",1,November,3,February,1,1,November_3
+A warranty issued in April that runs for four months expires in,1,April,4,August,7,2,April_4
+A warranty issued in June that runs for one months expires in,1,June,1,July,6,2,June_1
+An event scheduled six months after June will take place in,1,June,6,December,11,3,June_6
+"The project begins in May and lasts twelve months, so it concludes in",0,May,12,May,4,0,May_12
+A warranty issued in October that runs for ten months expires in,1,October,10,August,7,2,October_10
+An event scheduled eleven months after August will take place in,1,August,11,July,6,3,August_11
+A shipment departing in June with a three-month transit arrives in,0,June,3,September,8,9,June_3
+An event scheduled one months after September will take place in,0,September,1,October,9,3,September_1
+"If planting happens in November and harvest is ten months later, harvest is in",0,November,10,September,8,6,November_10
+An event scheduled three months after May will take place in,1,May,3,August,7,3,May_3
+A course starting in November and running five months finishes in,0,November,5,April,3,7,November_5
+"If planting happens in November and harvest is one months later, harvest is in",1,November,1,December,11,6,November_1
+A report published three months after the September issue comes out in,1,September,3,December,11,5,September_3
+An event scheduled three months after March will take place in,1,March,3,June,5,3,March_3
+"If planting happens in October and harvest is two months later, harvest is in",1,October,2,December,11,6,October_2
+A report published three months after the June issue comes out in,0,June,3,September,8,5,June_3
+A warranty issued in April that runs for ten months expires in,1,April,10,February,1,2,April_10
+An event scheduled two months after January will take place in,0,January,2,March,2,3,January_2
+A course starting in April and running seven months finishes in,0,April,7,November,10,7,April_7
+A course starting in July and running ten months finishes in,0,July,10,May,4,7,July_10
+"If the first milestone is in November and the next is one months later, it falls in",1,November,1,December,11,8,November_1
+A course starting in February and running ten months finishes in,1,February,10,December,11,7,February_10
+A shipment departing in April with a five-month transit arrives in,0,April,5,September,8,9,April_5
+A warranty issued in April that runs for five months expires in,0,April,5,September,8,2,April_5
+A warranty issued in March that runs for seven months expires in,0,March,7,October,9,2,March_7
+A course starting in September and running five months finishes in,1,September,5,February,1,7,September_5
+"If the first milestone is in March and the next is one months later, it falls in",0,March,1,April,3,8,March_1
+"The project begins in February and lasts one months, so it concludes in",0,February,1,March,2,0,February_1
+"If a subscription starts in March and renews four months later, the renewal month is",1,March,4,July,6,1,March_4
+"If a subscription starts in October and renews nine months later, the renewal month is",1,October,9,July,6,1,October_9
+A report published nine months after the March issue comes out in,1,March,9,December,11,5,March_9
+A report published one months after the July issue comes out in,1,July,1,August,7,5,July_1
+A report published two months after the February issue comes out in,0,February,2,April,3,5,February_2
+"The project begins in December and lasts seven months, so it concludes in",1,December,7,July,6,0,December_7
+An event scheduled four months after December will take place in,0,December,4,April,3,3,December_4
+A report published ten months after the May issue comes out in,0,May,10,March,2,5,May_10
+"If a lease begins in December for a term of eight months, it ends in",1,December,8,August,7,4,December_8
+"The project begins in December and lasts eight months, so it concludes in",1,December,8,August,7,0,December_8
+"If the first milestone is in September and the next is twelve months later, it falls in",0,September,12,September,8,8,September_12
+"If a subscription starts in July and renews nine months later, the renewal month is",0,July,9,April,3,1,July_9
+An event scheduled four months after October will take place in,1,October,4,February,1,3,October_4
+A warranty issued in November that runs for two months expires in,1,November,2,January,0,2,November_2
+A warranty issued in April that runs for two months expires in,1,April,2,June,5,2,April_2
+A warranty issued in January that runs for twelve months expires in,1,January,12,January,0,2,January_12
+"If the first milestone is in April and the next is eleven months later, it falls in",0,April,11,March,2,8,April_11
+A course starting in August and running two months finishes in,0,August,2,October,9,7,August_2
+"If a lease begins in April for a term of eight months, it ends in",1,April,8,December,11,4,April_8
+A shipment departing in October with a eleven-month transit arrives in,0,October,11,September,8,9,October_11
+"If planting happens in January and harvest is ten months later, harvest is in",0,January,10,November,10,6,January_10
+A report published four months after the December issue comes out in,0,December,4,April,3,5,December_4
+An event scheduled twelve months after June will take place in,1,June,12,June,5,3,June_12
+"If a lease begins in November for a term of five months, it ends in",0,November,5,April,3,4,November_5
+"The project begins in January and lasts four months, so it concludes in",0,January,4,May,4,0,January_4
+"If planting happens in September and harvest is three months later, harvest is in",1,September,3,December,11,6,September_3
+An event scheduled twelve months after March will take place in,0,March,12,March,2,3,March_12
+A warranty issued in March that runs for ten months expires in,1,March,10,January,0,2,March_10
+"The project begins in January and lasts six months, so it concludes in",1,January,6,July,6,0,January_6
+"If planting happens in December and harvest is two months later, harvest is in",1,December,2,February,1,6,December_2
+"If the first milestone is in January and the next is six months later, it falls in",1,January,6,July,6,8,January_6
+A course starting in January and running six months finishes in,1,January,6,July,6,7,January_6
+"The project begins in April and lasts four months, so it concludes in",1,April,4,August,7,0,April_4
+An event scheduled three months after October will take place in,1,October,3,January,0,3,October_3
+"If a subscription starts in September and renews three months later, the renewal month is",1,September,3,December,11,1,September_3
+"The project begins in December and lasts five months, so it concludes in",0,December,5,May,4,0,December_5
+An event scheduled seven months after November will take place in,1,November,7,June,5,3,November_7
+"If a lease begins in December for a term of five months, it ends in",0,December,5,May,4,4,December_5
+"If a lease begins in May for a term of one months, it ends in",1,May,1,June,5,4,May_1
+A course starting in February and running eleven months finishes in,1,February,11,January,0,7,February_11
+A shipment departing in February with a five-month transit arrives in,1,February,5,July,6,9,February_5
+"If planting happens in September and harvest is eleven months later, harvest is in",1,September,11,August,7,6,September_11
+A course starting in July and running eight months finishes in,0,July,8,March,2,7,July_8
+A shipment departing in April with a four-month transit arrives in,1,April,4,August,7,9,April_4
+A warranty issued in August that runs for five months expires in,1,August,5,January,0,2,August_5
+A warranty issued in March that runs for three months expires in,1,March,3,June,5,2,March_3
+An event scheduled eleven months after January will take place in,1,January,11,December,11,3,January_11
+A warranty issued in March that runs for eight months expires in,0,March,8,November,10,2,March_8
+A report published ten months after the February issue comes out in,1,February,10,December,11,5,February_10
+A report published eleven months after the January issue comes out in,1,January,11,December,11,5,January_11
+A warranty issued in December that runs for five months expires in,0,December,5,May,4,2,December_5
+An event scheduled two months after November will take place in,1,November,2,January,0,3,November_2
+A report published eight months after the September issue comes out in,0,September,8,May,4,5,September_8
+"If the first milestone is in November and the next is three months later, it falls in",1,November,3,February,1,8,November_3
+"If the first milestone is in February and the next is six months later, it falls in",1,February,6,August,7,8,February_6
+"If the first milestone is in January and the next is four months later, it falls in",0,January,4,May,4,8,January_4
+"If a subscription starts in July and renews twelve months later, the renewal month is",1,July,12,July,6,1,July_12
+"If planting happens in March and harvest is two months later, harvest is in",0,March,2,May,4,6,March_2
+A report published two months after the March issue comes out in,0,March,2,May,4,5,March_2
+A shipment departing in December with a four-month transit arrives in,0,December,4,April,3,9,December_4
+A course starting in August and running one months finishes in,0,August,1,September,8,7,August_1
+"The project begins in June and lasts seven months, so it concludes in",1,June,7,January,0,0,June_7
+"If planting happens in September and harvest is eight months later, harvest is in",0,September,8,May,4,6,September_8
+"If a lease begins in January for a term of four months, it ends in",0,January,4,May,4,4,January_4
+A shipment departing in December with a seven-month transit arrives in,1,December,7,July,6,9,December_7
+"If a subscription starts in June and renews eight months later, the renewal month is",1,June,8,February,1,1,June_8
+"If planting happens in August and harvest is two months later, harvest is in",0,August,2,October,9,6,August_2
+A shipment departing in June with a two-month transit arrives in,1,June,2,August,7,9,June_2
+An event scheduled nine months after September will take place in,1,September,9,June,5,3,September_9
+"If the first milestone is in November and the next is nine months later, it falls in",1,November,9,August,7,8,November_9
+A course starting in April and running three months finishes in,1,April,3,July,6,7,April_3
+"The project begins in August and lasts two months, so it concludes in",0,August,2,October,9,0,August_2
+A shipment departing in January with a one-month transit arrives in,1,January,1,February,1,9,January_1
+"If planting happens in July and harvest is eight months later, harvest is in",0,July,8,March,2,6,July_8
+A report published five months after the November issue comes out in,0,November,5,April,3,5,November_5
+"If planting happens in June and harvest is nine months later, harvest is in",0,June,9,March,2,6,June_9
+A shipment departing in September with a one-month transit arrives in,0,September,1,October,9,9,September_1
+"If planting happens in September and harvest is four months later, harvest is in",1,September,4,January,0,6,September_4
+A shipment departing in May with a two-month transit arrives in,1,May,2,July,6,9,May_2
+"If planting happens in May and harvest is seven months later, harvest is in",1,May,7,December,11,6,May_7
+"If a subscription starts in November and renews ten months later, the renewal month is",0,November,10,September,8,1,November_10
+"If a lease begins in August for a term of six months, it ends in",1,August,6,February,1,4,August_6
+A warranty issued in July that runs for three months expires in,0,July,3,October,9,2,July_3
+"The project begins in January and lasts three months, so it concludes in",0,January,3,April,3,0,January_3
+"The project begins in January and lasts seven months, so it concludes in",1,January,7,August,7,0,January_7
+A warranty issued in February that runs for twelve months expires in,1,February,12,February,1,2,February_12
+"If a lease begins in April for a term of two months, it ends in",1,April,2,June,5,4,April_2
+"If planting happens in January and harvest is two months later, harvest is in",0,January,2,March,2,6,January_2
+A shipment departing in November with a five-month transit arrives in,0,November,5,April,3,9,November_5
+"If a subscription starts in June and renews twelve months later, the renewal month is",1,June,12,June,5,1,June_12
+"If the first milestone is in November and the next is six months later, it falls in",0,November,6,May,4,8,November_6
+"The project begins in March and lasts four months, so it concludes in",1,March,4,July,6,0,March_4
+A course starting in March and running eleven months finishes in,1,March,11,February,1,7,March_11
+A report published seven months after the July issue comes out in,1,July,7,February,1,5,July_7
+"If planting happens in October and harvest is six months later, harvest is in",0,October,6,April,3,6,October_6
+"If planting happens in April and harvest is two months later, harvest is in",1,April,2,June,5,6,April_2
+A course starting in October and running three months finishes in,1,October,3,January,0,7,October_3
+A report published two months after the June issue comes out in,1,June,2,August,7,5,June_2
+"If a subscription starts in October and renews five months later, the renewal month is",0,October,5,March,2,1,October_5
+"The project begins in March and lasts two months, so it concludes in",0,March,2,May,4,0,March_2
+A warranty issued in May that runs for one months expires in,1,May,1,June,5,2,May_1
+An event scheduled nine months after December will take place in,0,December,9,September,8,3,December_9
+"The project begins in April and lasts twelve months, so it concludes in",0,April,12,April,3,0,April_12
+"The project begins in September and lasts eleven months, so it concludes in",1,September,11,August,7,0,September_11
+A warranty issued in June that runs for two months expires in,1,June,2,August,7,2,June_2
+"The project begins in May and lasts eight months, so it concludes in",1,May,8,January,0,0,May_8
+A report published twelve months after the February issue comes out in,1,February,12,February,1,5,February_12
+"If a subscription starts in June and renews ten months later, the renewal month is",0,June,10,April,3,1,June_10
+"The project begins in November and lasts one months, so it concludes in",1,November,1,December,11,0,November_1
+A course starting in March and running four months finishes in,1,March,4,July,6,7,March_4
+"If a lease begins in September for a term of seven months, it ends in",0,September,7,April,3,4,September_7
+"The project begins in July and lasts one months, so it concludes in",1,July,1,August,7,0,July_1
+"If planting happens in May and harvest is twelve months later, harvest is in",0,May,12,May,4,6,May_12
+A course starting in April and running four months finishes in,1,April,4,August,7,7,April_4
+"The project begins in April and lasts ten months, so it concludes in",1,April,10,February,1,0,April_10
+"If the first milestone is in June and the next is two months later, it falls in",1,June,2,August,7,8,June_2
+An event scheduled eight months after August will take place in,0,August,8,April,3,3,August_8
+"If the first milestone is in March and the next is four months later, it falls in",1,March,4,July,6,8,March_4
+"If planting happens in June and harvest is one months later, harvest is in",1,June,1,July,6,6,June_1
+A report published seven months after the April issue comes out in,0,April,7,November,10,5,April_7
+An event scheduled six months after September will take place in,0,September,6,March,2,3,September_6
+"If a lease begins in March for a term of four months, it ends in",1,March,4,July,6,4,March_4
+An event scheduled ten months after March will take place in,1,March,10,January,0,3,March_10
+"If the first milestone is in February and the next is four months later, it falls in",1,February,4,June,5,8,February_4
+"If the first milestone is in July and the next is four months later, it falls in",0,July,4,November,10,8,July_4
+"If a lease begins in December for a term of seven months, it ends in",1,December,7,July,6,4,December_7
+"If planting happens in January and harvest is eleven months later, harvest is in",1,January,11,December,11,6,January_11
+"The project begins in June and lasts one months, so it concludes in",1,June,1,July,6,0,June_1
+"The project begins in August and lasts nine months, so it concludes in",0,August,9,May,4,0,August_9
+"If a lease begins in July for a term of three months, it ends in",0,July,3,October,9,4,July_3
+"If a subscription starts in May and renews three months later, the renewal month is",1,May,3,August,7,1,May_3
+"If a subscription starts in December and renews five months later, the renewal month is",0,December,5,May,4,1,December_5
+A warranty issued in June that runs for twelve months expires in,1,June,12,June,5,2,June_12
+An event scheduled four months after August will take place in,1,August,4,December,11,3,August_4
+A shipment departing in October with a eight-month transit arrives in,1,October,8,June,5,9,October_8
+"If a lease begins in November for a term of twelve months, it ends in",0,November,12,November,10,4,November_12
+"If a subscription starts in April and renews three months later, the renewal month is",1,April,3,July,6,1,April_3
+"The project begins in October and lasts three months, so it concludes in",1,October,3,January,0,0,October_3
+"If planting happens in December and harvest is nine months later, harvest is in",0,December,9,September,8,6,December_9
+A report published four months after the November issue comes out in,0,November,4,March,2,5,November_4
+"If a subscription starts in June and renews one months later, the renewal month is",1,June,1,July,6,1,June_1
+A report published twelve months after the October issue comes out in,0,October,12,October,9,5,October_12
+"The project begins in May and lasts five months, so it concludes in",0,May,5,October,9,0,May_5
+An event scheduled six months after October will take place in,0,October,6,April,3,3,October_6
+A course starting in February and running twelve months finishes in,1,February,12,February,1,7,February_12
+A report published nine months after the September issue comes out in,1,September,9,June,5,5,September_9
+A report published nine months after the June issue comes out in,0,June,9,March,2,5,June_9
+"If planting happens in August and harvest is three months later, harvest is in",0,August,3,November,10,6,August_3
+"If a subscription starts in April and renews four months later, the renewal month is",1,April,4,August,7,1,April_4
+"The project begins in December and lasts six months, so it concludes in",1,December,6,June,5,0,December_6
+A shipment departing in July with a seven-month transit arrives in,1,July,7,February,1,9,July_7
+"The project begins in July and lasts nine months, so it concludes in",0,July,9,April,3,0,July_9
+"If the first milestone is in February and the next is one months later, it falls in",0,February,1,March,2,8,February_1
+"The project begins in September and lasts ten months, so it concludes in",1,September,10,July,6,0,September_10
+An event scheduled two months after October will take place in,1,October,2,December,11,3,October_2
+"If a lease begins in September for a term of eleven months, it ends in",1,September,11,August,7,4,September_11
+An event scheduled one months after May will take place in,1,May,1,June,5,3,May_1
+"If a subscription starts in February and renews ten months later, the renewal month is",1,February,10,December,11,1,February_10
+"If a subscription starts in September and renews nine months later, the renewal month is",1,September,9,June,5,1,September_9
+A warranty issued in February that runs for eight months expires in,0,February,8,October,9,2,February_8
+An event scheduled three months after February will take place in,0,February,3,May,4,3,February_3
+"If the first milestone is in February and the next is nine months later, it falls in",0,February,9,November,10,8,February_9
+A warranty issued in April that runs for eleven months expires in,0,April,11,March,2,2,April_11
+"The project begins in September and lasts two months, so it concludes in",0,September,2,November,10,0,September_2
+A course starting in November and running ten months finishes in,0,November,10,September,8,7,November_10
+"If planting happens in January and harvest is six months later, harvest is in",1,January,6,July,6,6,January_6
+"The project begins in September and lasts seven months, so it concludes in",0,September,7,April,3,0,September_7
+An event scheduled three months after January will take place in,0,January,3,April,3,3,January_3
+A shipment departing in October with a two-month transit arrives in,1,October,2,December,11,9,October_2
+"If the first milestone is in December and the next is four months later, it falls in",0,December,4,April,3,8,December_4
+A report published five months after the August issue comes out in,1,August,5,January,0,5,August_5
+A shipment departing in January with a eleven-month transit arrives in,1,January,11,December,11,9,January_11
+A warranty issued in February that runs for three months expires in,0,February,3,May,4,2,February_3
+"If the first milestone is in June and the next is one months later, it falls in",1,June,1,July,6,8,June_1
+"If the first milestone is in February and the next is twelve months later, it falls in",1,February,12,February,1,8,February_12
+A warranty issued in September that runs for five months expires in,1,September,5,February,1,2,September_5
+"If a subscription starts in August and renews eight months later, the renewal month is",0,August,8,April,3,1,August_8
+"If the first milestone is in April and the next is eight months later, it falls in",1,April,8,December,11,8,April_8
+A course starting in January and running three months finishes in,0,January,3,April,3,7,January_3
+A warranty issued in February that runs for six months expires in,1,February,6,August,7,2,February_6
+"The project begins in October and lasts ten months, so it concludes in",1,October,10,August,7,0,October_10
+"If the first milestone is in January and the next is twelve months later, it falls in",1,January,12,January,0,8,January_12
+"If a lease begins in September for a term of two months, it ends in",0,September,2,November,10,4,September_2
+"If a subscription starts in September and renews ten months later, the renewal month is",1,September,10,July,6,1,September_10
+A course starting in April and running nine months finishes in,1,April,9,January,0,7,April_9
+A course starting in March and running eight months finishes in,0,March,8,November,10,7,March_8
+"The project begins in June and lasts twelve months, so it concludes in",1,June,12,June,5,0,June_12
+"The project begins in August and lasts eleven months, so it concludes in",1,August,11,July,6,0,August_11
+"If planting happens in August and harvest is five months later, harvest is in",1,August,5,January,0,6,August_5
+"The project begins in March and lasts ten months, so it concludes in",1,March,10,January,0,0,March_10
+"If the first milestone is in December and the next is nine months later, it falls in",0,December,9,September,8,8,December_9
+An event scheduled five months after February will take place in,1,February,5,July,6,3,February_5
+An event scheduled two months after February will take place in,0,February,2,April,3,3,February_2
+A report published two months after the September issue comes out in,0,September,2,November,10,5,September_2
+A course starting in August and running eight months finishes in,0,August,8,April,3,7,August_8
+A course starting in June and running one months finishes in,1,June,1,July,6,7,June_1
+"If planting happens in September and harvest is six months later, harvest is in",0,September,6,March,2,6,September_6
+"The project begins in July and lasts six months, so it concludes in",1,July,6,January,0,0,July_6
+"The project begins in August and lasts one months, so it concludes in",0,August,1,September,8,0,August_1
+"If the first milestone is in August and the next is eight months later, it falls in",0,August,8,April,3,8,August_8
+"The project begins in July and lasts eleven months, so it concludes in",1,July,11,June,5,0,July_11
+An event scheduled two months after March will take place in,0,March,2,May,4,3,March_2
+A report published seven months after the November issue comes out in,1,November,7,June,5,5,November_7
+"If a lease begins in September for a term of five months, it ends in",1,September,5,February,1,4,September_5
+A shipment departing in January with a four-month transit arrives in,0,January,4,May,4,9,January_4
+A course starting in March and running six months finishes in,0,March,6,September,8,7,March_6
+An event scheduled five months after January will take place in,1,January,5,June,5,3,January_5
+"If a lease begins in June for a term of nine months, it ends in",0,June,9,March,2,4,June_9
+A report published eleven months after the March issue comes out in,1,March,11,February,1,5,March_11
+A course starting in January and running two months finishes in,0,January,2,March,2,7,January_2
+A course starting in December and running seven months finishes in,1,December,7,July,6,7,December_7
+A warranty issued in October that runs for nine months expires in,1,October,9,July,6,2,October_9
+"If the first milestone is in September and the next is six months later, it falls in",0,September,6,March,2,8,September_6
+A course starting in April and running eleven months finishes in,0,April,11,March,2,7,April_11
+"If the first milestone is in March and the next is ten months later, it falls in",1,March,10,January,0,8,March_10
+"The project begins in September and lasts nine months, so it concludes in",1,September,9,June,5,0,September_9
+"If a lease begins in March for a term of ten months, it ends in",1,March,10,January,0,4,March_10
+A report published six months after the August issue comes out in,1,August,6,February,1,5,August_6
+A course starting in October and running nine months finishes in,1,October,9,July,6,7,October_9
+A report published seven months after the December issue comes out in,1,December,7,July,6,5,December_7
+"The project begins in June and lasts three months, so it concludes in",0,June,3,September,8,0,June_3
+"If a subscription starts in December and renews six months later, the renewal month is",1,December,6,June,5,1,December_6
+"If planting happens in June and harvest is ten months later, harvest is in",0,June,10,April,3,6,June_10
+"If a subscription starts in August and renews eleven months later, the renewal month is",1,August,11,July,6,1,August_11
+"If a subscription starts in July and renews eight months later, the renewal month is",0,July,8,March,2,1,July_8
+"If a subscription starts in January and renews two months later, the renewal month is",0,January,2,March,2,1,January_2
+A shipment departing in May with a one-month transit arrives in,1,May,1,June,5,9,May_1
+A warranty issued in August that runs for two months expires in,0,August,2,October,9,2,August_2
+"The project begins in October and lasts eleven months, so it concludes in",0,October,11,September,8,0,October_11
+A course starting in July and running four months finishes in,0,July,4,November,10,7,July_4
+"If a subscription starts in September and renews eleven months later, the renewal month is",1,September,11,August,7,1,September_11
+A shipment departing in August with a eight-month transit arrives in,0,August,8,April,3,9,August_8
+"The project begins in January and lasts ten months, so it concludes in",0,January,10,November,10,0,January_10
+An event scheduled six months after February will take place in,1,February,6,August,7,3,February_6
+"If a lease begins in December for a term of one months, it ends in",1,December,1,January,0,4,December_1
+"If a subscription starts in October and renews four months later, the renewal month is",1,October,4,February,1,1,October_4
+"If a lease begins in February for a term of six months, it ends in",1,February,6,August,7,4,February_6
+A warranty issued in September that runs for six months expires in,0,September,6,March,2,2,September_6
+A course starting in June and running twelve months finishes in,1,June,12,June,5,7,June_12
+A shipment departing in April with a eleven-month transit arrives in,0,April,11,March,2,9,April_11
+An event scheduled six months after November will take place in,0,November,6,May,4,3,November_6
+"If the first milestone is in August and the next is two months later, it falls in",0,August,2,October,9,8,August_2
+A report published four months after the May issue comes out in,0,May,4,September,8,5,May_4
+An event scheduled five months after March will take place in,1,March,5,August,7,3,March_5
+A report published four months after the January issue comes out in,0,January,4,May,4,5,January_4
+A shipment departing in March with a nine-month transit arrives in,1,March,9,December,11,9,March_9
+"If a subscription starts in January and renews one months later, the renewal month is",1,January,1,February,1,1,January_1
+An event scheduled ten months after June will take place in,0,June,10,April,3,3,June_10
+A course starting in May and running two months finishes in,1,May,2,July,6,7,May_2
+A report published eight months after the February issue comes out in,0,February,8,October,9,5,February_8
+A shipment departing in March with a twelve-month transit arrives in,0,March,12,March,2,9,March_12
+A report published twelve months after the January issue comes out in,1,January,12,January,0,5,January_12
+An event scheduled twelve months after September will take place in,0,September,12,September,8,3,September_12
+"If a subscription starts in March and renews ten months later, the renewal month is",1,March,10,January,0,1,March_10
+A shipment departing in August with a ten-month transit arrives in,1,August,10,June,5,9,August_10
+"If a lease begins in November for a term of two months, it ends in",1,November,2,January,0,4,November_2
+"If planting happens in January and harvest is four months later, harvest is in",0,January,4,May,4,6,January_4
+"If planting happens in November and harvest is seven months later, harvest is in",1,November,7,June,5,6,November_7
+A report published four months after the August issue comes out in,1,August,4,December,11,5,August_4
+"If planting happens in January and harvest is one months later, harvest is in",1,January,1,February,1,6,January_1
+A shipment departing in December with a six-month transit arrives in,1,December,6,June,5,9,December_6
+"The project begins in January and lasts eight months, so it concludes in",0,January,8,September,8,0,January_8
+"If planting happens in January and harvest is twelve months later, harvest is in",1,January,12,January,0,6,January_12
+"If a lease begins in August for a term of eight months, it ends in",0,August,8,April,3,4,August_8
+A course starting in September and running twelve months finishes in,0,September,12,September,8,7,September_12
+A warranty issued in June that runs for ten months expires in,0,June,10,April,3,2,June_10
+A report published four months after the June issue comes out in,0,June,4,October,9,5,June_4
+"If the first milestone is in February and the next is seven months later, it falls in",0,February,7,September,8,8,February_7
+A warranty issued in April that runs for six months expires in,0,April,6,October,9,2,April_6
+"If planting happens in December and harvest is five months later, harvest is in",0,December,5,May,4,6,December_5
+A course starting in August and running twelve months finishes in,1,August,12,August,7,7,August_12
+A course starting in June and running seven months finishes in,1,June,7,January,0,7,June_7
+"If a subscription starts in October and renews seven months later, the renewal month is",0,October,7,May,4,1,October_7
+A shipment departing in July with a four-month transit arrives in,0,July,4,November,10,9,July_4
+A warranty issued in August that runs for one months expires in,0,August,1,September,8,2,August_1
+A course starting in October and running four months finishes in,1,October,4,February,1,7,October_4
+A report published one months after the December issue comes out in,1,December,1,January,0,5,December_1
+"The project begins in December and lasts eleven months, so it concludes in",0,December,11,November,10,0,December_11
+An event scheduled ten months after August will take place in,1,August,10,June,5,3,August_10
+A course starting in August and running three months finishes in,0,August,3,November,10,7,August_3
+A shipment departing in March with a seven-month transit arrives in,0,March,7,October,9,9,March_7
+A course starting in June and running eleven months finishes in,0,June,11,May,4,7,June_11
+A shipment departing in August with a six-month transit arrives in,1,August,6,February,1,9,August_6
+An event scheduled nine months after January will take place in,0,January,9,October,9,3,January_9
+An event scheduled four months after September will take place in,1,September,4,January,0,3,September_4
+"If the first milestone is in September and the next is five months later, it falls in",1,September,5,February,1,8,September_5
+"If a subscription starts in July and renews eleven months later, the renewal month is",1,July,11,June,5,1,July_11
+"If planting happens in September and harvest is nine months later, harvest is in",1,September,9,June,5,6,September_9
+"If a subscription starts in August and renews one months later, the renewal month is",0,August,1,September,8,1,August_1
+"If the first milestone is in July and the next is six months later, it falls in",1,July,6,January,0,8,July_6
+"If the first milestone is in August and the next is twelve months later, it falls in",1,August,12,August,7,8,August_12
+"If a subscription starts in June and renews nine months later, the renewal month is",0,June,9,March,2,1,June_9
+"The project begins in July and lasts eight months, so it concludes in",0,July,8,March,2,0,July_8
+"If a subscription starts in January and renews five months later, the renewal month is",1,January,5,June,5,1,January_5
+A report published eleven months after the August issue comes out in,1,August,11,July,6,5,August_11
+"If planting happens in December and harvest is ten months later, harvest is in",0,December,10,October,9,6,December_10
+"If a lease begins in August for a term of twelve months, it ends in",1,August,12,August,7,4,August_12
+A course starting in September and running seven months finishes in,0,September,7,April,3,7,September_7
+A course starting in July and running five months finishes in,1,July,5,December,11,7,July_5
+A report published nine months after the October issue comes out in,1,October,9,July,6,5,October_9
+"The project begins in December and lasts two months, so it concludes in",1,December,2,February,1,0,December_2
+A course starting in May and running eleven months finishes in,0,May,11,April,3,7,May_11
+A warranty issued in November that runs for one months expires in,1,November,1,December,11,2,November_1
+"If the first milestone is in October and the next is three months later, it falls in",1,October,3,January,0,8,October_3
+An event scheduled four months after July will take place in,0,July,4,November,10,3,July_4
+"If the first milestone is in April and the next is two months later, it falls in",1,April,2,June,5,8,April_2
+An event scheduled one months after July will take place in,1,July,1,August,7,3,July_1
+A shipment departing in August with a one-month transit arrives in,0,August,1,September,8,9,August_1
+A warranty issued in May that runs for twelve months expires in,0,May,12,May,4,2,May_12
+A warranty issued in September that runs for three months expires in,1,September,3,December,11,2,September_3
+"The project begins in January and lasts one months, so it concludes in",1,January,1,February,1,0,January_1
+A warranty issued in July that runs for one months expires in,1,July,1,August,7,2,July_1
+A report published one months after the October issue comes out in,0,October,1,November,10,5,October_1
+A shipment departing in June with a six-month transit arrives in,1,June,6,December,11,9,June_6
+An event scheduled eight months after April will take place in,1,April,8,December,11,3,April_8
+"If the first milestone is in July and the next is seven months later, it falls in",1,July,7,February,1,8,July_7
+"The project begins in May and lasts ten months, so it concludes in",0,May,10,March,2,0,May_10
+"If a lease begins in June for a term of two months, it ends in",1,June,2,August,7,4,June_2
+A shipment departing in September with a eight-month transit arrives in,0,September,8,May,4,9,September_8
+"If planting happens in November and harvest is eleven months later, harvest is in",0,November,11,October,9,6,November_11
+"If planting happens in July and harvest is four months later, harvest is in",0,July,4,November,10,6,July_4
+"If a subscription starts in March and renews five months later, the renewal month is",1,March,5,August,7,1,March_5
+An event scheduled seven months after February will take place in,0,February,7,September,8,3,February_7
+"The project begins in November and lasts six months, so it concludes in",0,November,6,May,4,0,November_6
+"If planting happens in April and harvest is four months later, harvest is in",1,April,4,August,7,6,April_4
+An event scheduled three months after September will take place in,1,September,3,December,11,3,September_3
+"If a lease begins in December for a term of six months, it ends in",1,December,6,June,5,4,December_6
+"The project begins in August and lasts seven months, so it concludes in",0,August,7,March,2,0,August_7
+A shipment departing in September with a two-month transit arrives in,0,September,2,November,10,9,September_2
+"If a subscription starts in April and renews two months later, the renewal month is",1,April,2,June,5,1,April_2
+"If planting happens in June and harvest is seven months later, harvest is in",1,June,7,January,0,6,June_7
+A report published seven months after the June issue comes out in,1,June,7,January,0,5,June_7
+A warranty issued in November that runs for seven months expires in,1,November,7,June,5,2,November_7
+"If a subscription starts in September and renews twelve months later, the renewal month is",0,September,12,September,8,1,September_12
+"The project begins in June and lasts ten months, so it concludes in",0,June,10,April,3,0,June_10
+A report published twelve months after the July issue comes out in,1,July,12,July,6,5,July_12
+"The project begins in November and lasts twelve months, so it concludes in",0,November,12,November,10,0,November_12
+A warranty issued in February that runs for one months expires in,0,February,1,March,2,2,February_1
+"If planting happens in July and harvest is twelve months later, harvest is in",1,July,12,July,6,6,July_12
+A warranty issued in April that runs for three months expires in,1,April,3,July,6,2,April_3
+A shipment departing in October with a four-month transit arrives in,1,October,4,February,1,9,October_4
+A course starting in June and running three months finishes in,0,June,3,September,8,7,June_3
+An event scheduled eight months after June will take place in,1,June,8,February,1,3,June_8
+"If planting happens in July and harvest is two months later, harvest is in",0,July,2,September,8,6,July_2
+A report published five months after the October issue comes out in,0,October,5,March,2,5,October_5
+A warranty issued in July that runs for five months expires in,1,July,5,December,11,2,July_5
+An event scheduled four months after June will take place in,0,June,4,October,9,3,June_4
+A shipment departing in April with a ten-month transit arrives in,1,April,10,February,1,9,April_10
+A warranty issued in May that runs for three months expires in,1,May,3,August,7,2,May_3
+A warranty issued in December that runs for two months expires in,1,December,2,February,1,2,December_2
+"If a subscription starts in February and renews nine months later, the renewal month is",0,February,9,November,10,1,February_9
+"The project begins in March and lasts five months, so it concludes in",1,March,5,August,7,0,March_5
+An event scheduled one months after August will take place in,0,August,1,September,8,3,August_1
+"If a subscription starts in May and renews two months later, the renewal month is",1,May,2,July,6,1,May_2
+A course starting in May and running three months finishes in,1,May,3,August,7,7,May_3
+A shipment departing in February with a one-month transit arrives in,0,February,1,March,2,9,February_1
+A shipment departing in January with a twelve-month transit arrives in,1,January,12,January,0,9,January_12
+"If a subscription starts in March and renews two months later, the renewal month is",0,March,2,May,4,1,March_2
+"If planting happens in December and harvest is eleven months later, harvest is in",0,December,11,November,10,6,December_11
+"If a lease begins in July for a term of five months, it ends in",1,July,5,December,11,4,July_5
+"If a subscription starts in March and renews six months later, the renewal month is",0,March,6,September,8,1,March_6
+An event scheduled three months after August will take place in,0,August,3,November,10,3,August_3
+"If the first milestone is in February and the next is two months later, it falls in",0,February,2,April,3,8,February_2
+"If the first milestone is in November and the next is ten months later, it falls in",0,November,10,September,8,8,November_10
+An event scheduled twelve months after May will take place in,0,May,12,May,4,3,May_12
+"The project begins in July and lasts two months, so it concludes in",0,July,2,September,8,0,July_2
+"If the first milestone is in May and the next is three months later, it falls in",1,May,3,August,7,8,May_3
+"If a lease begins in January for a term of twelve months, it ends in",1,January,12,January,0,4,January_12
+A report published seven months after the March issue comes out in,0,March,7,October,9,5,March_7
+"If a lease begins in July for a term of ten months, it ends in",0,July,10,May,4,4,July_10
+A report published three months after the November issue comes out in,1,November,3,February,1,5,November_3
+"If a subscription starts in August and renews seven months later, the renewal month is",0,August,7,March,2,1,August_7
+A report published one months after the February issue comes out in,0,February,1,March,2,5,February_1
+"If a subscription starts in June and renews eleven months later, the renewal month is",0,June,11,May,4,1,June_11
+"If a subscription starts in February and renews seven months later, the renewal month is",0,February,7,September,8,1,February_7
+"The project begins in December and lasts one months, so it concludes in",1,December,1,January,0,0,December_1
+A course starting in May and running eight months finishes in,1,May,8,January,0,7,May_8
+"If a subscription starts in July and renews seven months later, the renewal month is",1,July,7,February,1,1,July_7
+"If the first milestone is in March and the next is three months later, it falls in",1,March,3,June,5,8,March_3
+"If a subscription starts in April and renews six months later, the renewal month is",0,April,6,October,9,1,April_6
+"The project begins in April and lasts six months, so it concludes in",0,April,6,October,9,0,April_6
+"If a lease begins in October for a term of nine months, it ends in",1,October,9,July,6,4,October_9
+"The project begins in October and lasts one months, so it concludes in",0,October,1,November,10,0,October_1
+"The project begins in April and lasts three months, so it concludes in",1,April,3,July,6,0,April_3
+An event scheduled five months after December will take place in,0,December,5,May,4,3,December_5
+"If planting happens in May and harvest is five months later, harvest is in",0,May,5,October,9,6,May_5
+"If the first milestone is in June and the next is five months later, it falls in",0,June,5,November,10,8,June_5
+A shipment departing in August with a five-month transit arrives in,1,August,5,January,0,9,August_5
+An event scheduled four months after May will take place in,0,May,4,September,8,3,May_4
+An event scheduled one months after April will take place in,0,April,1,May,4,3,April_1
+"If planting happens in March and harvest is three months later, harvest is in",1,March,3,June,5,6,March_3
+"The project begins in March and lasts one months, so it concludes in",0,March,1,April,3,0,March_1
+"If planting happens in June and harvest is eight months later, harvest is in",1,June,8,February,1,6,June_8
+A shipment departing in February with a ten-month transit arrives in,1,February,10,December,11,9,February_10
+"The project begins in June and lasts nine months, so it concludes in",0,June,9,March,2,0,June_9
+"If planting happens in February and harvest is nine months later, harvest is in",0,February,9,November,10,6,February_9
+"If the first milestone is in June and the next is three months later, it falls in",0,June,3,September,8,8,June_3
+A warranty issued in July that runs for seven months expires in,1,July,7,February,1,2,July_7
+An event scheduled two months after July will take place in,0,July,2,September,8,3,July_2
+A report published eleven months after the November issue comes out in,0,November,11,October,9,5,November_11
+A shipment departing in January with a six-month transit arrives in,1,January,6,July,6,9,January_6
+A warranty issued in August that runs for twelve months expires in,1,August,12,August,7,2,August_12
+A report published three months after the February issue comes out in,0,February,3,May,4,5,February_3
+"If a lease begins in December for a term of ten months, it ends in",0,December,10,October,9,4,December_10
+"If the first milestone is in November and the next is eleven months later, it falls in",0,November,11,October,9,8,November_11
+An event scheduled eleven months after February will take place in,1,February,11,January,0,3,February_11
+"If a subscription starts in November and renews one months later, the renewal month is",1,November,1,December,11,1,November_1
+"The project begins in July and lasts four months, so it concludes in",0,July,4,November,10,0,July_4
+"If planting happens in May and harvest is three months later, harvest is in",1,May,3,August,7,6,May_3
+"If a subscription starts in August and renews five months later, the renewal month is",1,August,5,January,0,1,August_5
+An event scheduled one months after February will take place in,0,February,1,March,2,3,February_1
+A warranty issued in September that runs for twelve months expires in,0,September,12,September,8,2,September_12
+"If a lease begins in March for a term of twelve months, it ends in",0,March,12,March,2,4,March_12
+"If a subscription starts in March and renews nine months later, the renewal month is",1,March,9,December,11,1,March_9
+"The project begins in February and lasts seven months, so it concludes in",0,February,7,September,8,0,February_7
+"If the first milestone is in October and the next is one months later, it falls in",0,October,1,November,10,8,October_1
+"If planting happens in December and harvest is six months later, harvest is in",1,December,6,June,5,6,December_6
+A warranty issued in May that runs for six months expires in,0,May,6,November,10,2,May_6
+"If the first milestone is in October and the next is two months later, it falls in",1,October,2,December,11,8,October_2
+"If planting happens in February and harvest is four months later, harvest is in",1,February,4,June,5,6,February_4
+"If a lease begins in February for a term of eight months, it ends in",0,February,8,October,9,4,February_8
+"The project begins in June and lasts two months, so it concludes in",1,June,2,August,7,0,June_2
+"If the first milestone is in May and the next is eleven months later, it falls in",0,May,11,April,3,8,May_11
+"If a subscription starts in November and renews nine months later, the renewal month is",1,November,9,August,7,1,November_9
+"If the first milestone is in January and the next is nine months later, it falls in",0,January,9,October,9,8,January_9
+"If planting happens in January and harvest is nine months later, harvest is in",0,January,9,October,9,6,January_9
+A course starting in July and running twelve months finishes in,1,July,12,July,6,7,July_12
+A shipment departing in May with a nine-month transit arrives in,1,May,9,February,1,9,May_9
+"If a subscription starts in December and renews three months later, the renewal month is",0,December,3,March,2,1,December_3
+A course starting in September and running eleven months finishes in,1,September,11,August,7,7,September_11
+"If a lease begins in October for a term of eleven months, it ends in",0,October,11,September,8,4,October_11
+A warranty issued in July that runs for nine months expires in,0,July,9,April,3,2,July_9
+A shipment departing in March with a eight-month transit arrives in,0,March,8,November,10,9,March_8
+"The project begins in April and lasts one months, so it concludes in",0,April,1,May,4,0,April_1
+A report published four months after the February issue comes out in,1,February,4,June,5,5,February_4
+"If the first milestone is in November and the next is eight months later, it falls in",1,November,8,July,6,8,November_8
+"If a lease begins in August for a term of three months, it ends in",0,August,3,November,10,4,August_3
+A shipment departing in July with a six-month transit arrives in,1,July,6,January,0,9,July_6
+A shipment departing in January with a three-month transit arrives in,0,January,3,April,3,9,January_3
+An event scheduled eight months after October will take place in,1,October,8,June,5,3,October_8
+A course starting in December and running six months finishes in,1,December,6,June,5,7,December_6
+"If a lease begins in October for a term of five months, it ends in",0,October,5,March,2,4,October_5
+A report published seven months after the February issue comes out in,0,February,7,September,8,5,February_7
+"If a subscription starts in April and renews twelve months later, the renewal month is",0,April,12,April,3,1,April_12
+"If planting happens in May and harvest is eight months later, harvest is in",1,May,8,January,0,6,May_8
+An event scheduled one months after March will take place in,0,March,1,April,3,3,March_1
+"If planting happens in January and harvest is five months later, harvest is in",1,January,5,June,5,6,January_5
+A warranty issued in September that runs for ten months expires in,1,September,10,July,6,2,September_10
+"If a lease begins in September for a term of four months, it ends in",1,September,4,January,0,4,September_4
+A report published five months after the April issue comes out in,0,April,5,September,8,5,April_5
+A shipment departing in November with a two-month transit arrives in,1,November,2,January,0,9,November_2
+A report published nine months after the January issue comes out in,0,January,9,October,9,5,January_9
+A warranty issued in November that runs for twelve months expires in,0,November,12,November,10,2,November_12
+A warranty issued in August that runs for four months expires in,1,August,4,December,11,2,August_4
+A warranty issued in November that runs for five months expires in,0,November,5,April,3,2,November_5
+"The project begins in July and lasts three months, so it concludes in",0,July,3,October,9,0,July_3
+A shipment departing in May with a five-month transit arrives in,0,May,5,October,9,9,May_5
+A shipment departing in December with a twelve-month transit arrives in,1,December,12,December,11,9,December_12
+An event scheduled nine months after June will take place in,0,June,9,March,2,3,June_9
+A report published ten months after the September issue comes out in,1,September,10,July,6,5,September_10
+"If a subscription starts in May and renews four months later, the renewal month is",0,May,4,September,8,1,May_4
+A course starting in September and running nine months finishes in,1,September,9,June,5,7,September_9
+"If a lease begins in April for a term of five months, it ends in",0,April,5,September,8,4,April_5
+"The project begins in October and lasts seven months, so it concludes in",0,October,7,May,4,0,October_7
+A warranty issued in November that runs for ten months expires in,0,November,10,September,8,2,November_10
+"If a lease begins in March for a term of two months, it ends in",0,March,2,May,4,4,March_2
+"If planting happens in September and harvest is ten months later, harvest is in",1,September,10,July,6,6,September_10
+"If planting happens in May and harvest is ten months later, harvest is in",0,May,10,March,2,6,May_10
+"If a lease begins in March for a term of five months, it ends in",1,March,5,August,7,4,March_5
+A shipment departing in July with a eleven-month transit arrives in,1,July,11,June,5,9,July_11
+"The project begins in August and lasts six months, so it concludes in",1,August,6,February,1,0,August_6
+A report published nine months after the November issue comes out in,1,November,9,August,7,5,November_9
+A course starting in August and running ten months finishes in,1,August,10,June,5,7,August_10
+A shipment departing in July with a ten-month transit arrives in,0,July,10,May,4,9,July_10
+A report published ten months after the March issue comes out in,1,March,10,January,0,5,March_10
+An event scheduled seven months after June will take place in,1,June,7,January,0,3,June_7
+A course starting in November and running seven months finishes in,1,November,7,June,5,7,November_7
+A shipment departing in August with a four-month transit arrives in,1,August,4,December,11,9,August_4
+A course starting in December and running two months finishes in,1,December,2,February,1,7,December_2
+A course starting in November and running twelve months finishes in,0,November,12,November,10,7,November_12
+"The project begins in January and lasts twelve months, so it concludes in",1,January,12,January,0,0,January_12
+A warranty issued in October that runs for one months expires in,0,October,1,November,10,2,October_1
+"If a subscription starts in December and renews nine months later, the renewal month is",0,December,9,September,8,1,December_9
+An event scheduled four months after November will take place in,0,November,4,March,2,3,November_4
+"The project begins in April and lasts seven months, so it concludes in",0,April,7,November,10,0,April_7
+A report published two months after the November issue comes out in,1,November,2,January,0,5,November_2
+"If a subscription starts in February and renews twelve months later, the renewal month is",1,February,12,February,1,1,February_12
+A warranty issued in November that runs for nine months expires in,1,November,9,August,7,2,November_9
+"If a lease begins in January for a term of one months, it ends in",1,January,1,February,1,4,January_1
+A report published seven months after the October issue comes out in,0,October,7,May,4,5,October_7
+"If a subscription starts in November and renews four months later, the renewal month is",0,November,4,March,2,1,November_4
+A course starting in July and running nine months finishes in,0,July,9,April,3,7,July_9
+A warranty issued in December that runs for seven months expires in,1,December,7,July,6,2,December_7
+"If a lease begins in October for a term of seven months, it ends in",0,October,7,May,4,4,October_7
+"If the first milestone is in March and the next is six months later, it falls in",0,March,6,September,8,8,March_6
+"If the first milestone is in June and the next is eleven months later, it falls in",0,June,11,May,4,8,June_11
+An event scheduled five months after October will take place in,0,October,5,March,2,3,October_5
+A shipment departing in May with a six-month transit arrives in,0,May,6,November,10,9,May_6
+"If a lease begins in September for a term of three months, it ends in",1,September,3,December,11,4,September_3
+"If a lease begins in October for a term of six months, it ends in",0,October,6,April,3,4,October_6
+"If planting happens in April and harvest is eight months later, harvest is in",1,April,8,December,11,6,April_8
+"If the first milestone is in October and the next is nine months later, it falls in",1,October,9,July,6,8,October_9
+A report published twelve months after the November issue comes out in,0,November,12,November,10,5,November_12
+A shipment departing in October with a six-month transit arrives in,0,October,6,April,3,9,October_6
+"If a subscription starts in February and renews four months later, the renewal month is",1,February,4,June,5,1,February_4
+"If planting happens in March and harvest is eight months later, harvest is in",0,March,8,November,10,6,March_8
+A course starting in December and running three months finishes in,0,December,3,March,2,7,December_3
+"If a subscription starts in October and renews six months later, the renewal month is",0,October,6,April,3,1,October_6
+A warranty issued in April that runs for twelve months expires in,0,April,12,April,3,2,April_12
+A shipment departing in May with a ten-month transit arrives in,0,May,10,March,2,9,May_10
+An event scheduled twelve months after July will take place in,1,July,12,July,6,3,July_12
+A course starting in January and running eight months finishes in,0,January,8,September,8,7,January_8
+A report published one months after the May issue comes out in,1,May,1,June,5,5,May_1
+"If the first milestone is in October and the next is six months later, it falls in",0,October,6,April,3,8,October_6
+A report published six months after the April issue comes out in,0,April,6,October,9,5,April_6
+A course starting in May and running six months finishes in,0,May,6,November,10,7,May_6
+An event scheduled six months after August will take place in,1,August,6,February,1,3,August_6
+"The project begins in February and lasts eleven months, so it concludes in",1,February,11,January,0,0,February_11
+A warranty issued in June that runs for nine months expires in,0,June,9,March,2,2,June_9
+"If the first milestone is in June and the next is ten months later, it falls in",0,June,10,April,3,8,June_10
+A warranty issued in May that runs for five months expires in,0,May,5,October,9,2,May_5
+A warranty issued in December that runs for twelve months expires in,1,December,12,December,11,2,December_12
+An event scheduled six months after April will take place in,0,April,6,October,9,3,April_6
+"If a subscription starts in July and renews two months later, the renewal month is",0,July,2,September,8,1,July_2
+"If planting happens in April and harvest is twelve months later, harvest is in",0,April,12,April,3,6,April_12
+"If the first milestone is in January and the next is five months later, it falls in",1,January,5,June,5,8,January_5
+A course starting in January and running four months finishes in,0,January,4,May,4,7,January_4
+A shipment departing in September with a ten-month transit arrives in,1,September,10,July,6,9,September_10
+"The project begins in August and lasts ten months, so it concludes in",1,August,10,June,5,0,August_10
+A course starting in January and running one months finishes in,1,January,1,February,1,7,January_1
+"If a lease begins in November for a term of one months, it ends in",1,November,1,December,11,4,November_1
+"If planting happens in December and harvest is one months later, harvest is in",1,December,1,January,0,6,December_1
+"If a subscription starts in January and renews ten months later, the renewal month is",0,January,10,November,10,1,January_10
+"If the first milestone is in September and the next is two months later, it falls in",0,September,2,November,10,8,September_2
+A shipment departing in December with a eleven-month transit arrives in,0,December,11,November,10,9,December_11
+A report published ten months after the June issue comes out in,0,June,10,April,3,5,June_10
+"If a lease begins in January for a term of five months, it ends in",1,January,5,June,5,4,January_5
+"If a lease begins in November for a term of eight months, it ends in",1,November,8,July,6,4,November_8
+"If the first milestone is in May and the next is nine months later, it falls in",1,May,9,February,1,8,May_9
+An event scheduled eight months after May will take place in,1,May,8,January,0,3,May_8
+An event scheduled eight months after November will take place in,1,November,8,July,6,3,November_8
+A report published ten months after the July issue comes out in,0,July,10,May,4,5,July_10
+An event scheduled nine months after July will take place in,0,July,9,April,3,3,July_9
+"If a lease begins in May for a term of ten months, it ends in",0,May,10,March,2,4,May_10
+"If the first milestone is in December and the next is one months later, it falls in",1,December,1,January,0,8,December_1
+A report published eleven months after the June issue comes out in,0,June,11,May,4,5,June_11
+"The project begins in October and lasts nine months, so it concludes in",1,October,9,July,6,0,October_9
+A report published nine months after the February issue comes out in,0,February,9,November,10,5,February_9
+A report published three months after the October issue comes out in,1,October,3,January,0,5,October_3
+"The project begins in October and lasts twelve months, so it concludes in",0,October,12,October,9,0,October_12
+"If a lease begins in July for a term of nine months, it ends in",0,July,9,April,3,4,July_9
+"If a lease begins in May for a term of twelve months, it ends in",0,May,12,May,4,4,May_12
+A warranty issued in July that runs for ten months expires in,0,July,10,May,4,2,July_10
+"If a subscription starts in November and renews five months later, the renewal month is",0,November,5,April,3,1,November_5
+"If a lease begins in July for a term of eight months, it ends in",0,July,8,March,2,4,July_8
+"If planting happens in June and harvest is twelve months later, harvest is in",1,June,12,June,5,6,June_12
+A report published seven months after the September issue comes out in,0,September,7,April,3,5,September_7
+"If planting happens in January and harvest is three months later, harvest is in",0,January,3,April,3,6,January_3
+"The project begins in April and lasts eleven months, so it concludes in",0,April,11,March,2,0,April_11
+"If the first milestone is in August and the next is five months later, it falls in",1,August,5,January,0,8,August_5
+"If planting happens in November and harvest is eight months later, harvest is in",1,November,8,July,6,6,November_8
+"If planting happens in February and harvest is one months later, harvest is in",0,February,1,March,2,6,February_1
+A report published six months after the May issue comes out in,0,May,6,November,10,5,May_6
+"The project begins in January and lasts five months, so it concludes in",1,January,5,June,5,0,January_5
+"If planting happens in December and harvest is eight months later, harvest is in",1,December,8,August,7,6,December_8
+"If the first milestone is in September and the next is four months later, it falls in",1,September,4,January,0,8,September_4
+"If a subscription starts in October and renews twelve months later, the renewal month is",0,October,12,October,9,1,October_12
+"If the first milestone is in October and the next is four months later, it falls in",1,October,4,February,1,8,October_4
+A shipment departing in February with a nine-month transit arrives in,0,February,9,November,10,9,February_9
+An event scheduled twelve months after January will take place in,1,January,12,January,0,3,January_12
+"If planting happens in December and harvest is seven months later, harvest is in",1,December,7,July,6,6,December_7
+A course starting in June and running ten months finishes in,0,June,10,April,3,7,June_10
+A report published ten months after the October issue comes out in,1,October,10,August,7,5,October_10
+"If the first milestone is in December and the next is three months later, it falls in",0,December,3,March,2,8,December_3
+A warranty issued in February that runs for five months expires in,1,February,5,July,6,2,February_5
+A course starting in November and running one months finishes in,1,November,1,December,11,7,November_1
+A warranty issued in March that runs for two months expires in,0,March,2,May,4,2,March_2
+"If a subscription starts in January and renews six months later, the renewal month is",1,January,6,July,6,1,January_6
+An event scheduled eleven months after December will take place in,0,December,11,November,10,3,December_11
+"The project begins in May and lasts three months, so it concludes in",1,May,3,August,7,0,May_3
+A course starting in October and running ten months finishes in,1,October,10,August,7,7,October_10
+A report published seven months after the January issue comes out in,1,January,7,August,7,5,January_7
+A report published six months after the October issue comes out in,0,October,6,April,3,5,October_6
+An event scheduled three months after April will take place in,1,April,3,July,6,3,April_3
+"If planting happens in September and harvest is twelve months later, harvest is in",0,September,12,September,8,6,September_12
+"If a lease begins in July for a term of six months, it ends in",1,July,6,January,0,4,July_6
+A warranty issued in October that runs for four months expires in,1,October,4,February,1,2,October_4
+An event scheduled eight months after July will take place in,0,July,8,March,2,3,July_8
+A warranty issued in March that runs for nine months expires in,1,March,9,December,11,2,March_9
+"The project begins in February and lasts eight months, so it concludes in",0,February,8,October,9,0,February_8
+"If a lease begins in October for a term of one months, it ends in",0,October,1,November,10,4,October_1
+"The project begins in March and lasts twelve months, so it concludes in",0,March,12,March,2,0,March_12
+"If planting happens in April and harvest is three months later, harvest is in",1,April,3,July,6,6,April_3
+A report published twelve months after the September issue comes out in,0,September,12,September,8,5,September_12
+"If the first milestone is in December and the next is eight months later, it falls in",1,December,8,August,7,8,December_8
+A warranty issued in October that runs for twelve months expires in,0,October,12,October,9,2,October_12
+"If planting happens in May and harvest is nine months later, harvest is in",1,May,9,February,1,6,May_9
+An event scheduled ten months after September will take place in,1,September,10,July,6,3,September_10
+A report published three months after the April issue comes out in,1,April,3,July,6,5,April_3
+A course starting in May and running seven months finishes in,1,May,7,December,11,7,May_7
+"If a subscription starts in September and renews six months later, the renewal month is",0,September,6,March,2,1,September_6
+A report published five months after the June issue comes out in,0,June,5,November,10,5,June_5
+An event scheduled ten months after May will take place in,0,May,10,March,2,3,May_10
+"If a subscription starts in January and renews eleven months later, the renewal month is",1,January,11,December,11,1,January_11
+"If planting happens in September and harvest is two months later, harvest is in",0,September,2,November,10,6,September_2
+A report published two months after the December issue comes out in,1,December,2,February,1,5,December_2
+"If a lease begins in May for a term of two months, it ends in",1,May,2,July,6,4,May_2
+"If a lease begins in October for a term of two months, it ends in",1,October,2,December,11,4,October_2
+An event scheduled six months after December will take place in,1,December,6,June,5,3,December_6
+A shipment departing in July with a five-month transit arrives in,1,July,5,December,11,9,July_5
+"The project begins in February and lasts six months, so it concludes in",1,February,6,August,7,0,February_6
+"The project begins in November and lasts eight months, so it concludes in",1,November,8,July,6,0,November_8
+"If planting happens in June and harvest is four months later, harvest is in",0,June,4,October,9,6,June_4
+"If planting happens in October and harvest is nine months later, harvest is in",1,October,9,July,6,6,October_9
+A shipment departing in October with a nine-month transit arrives in,1,October,9,July,6,9,October_9
+"If a subscription starts in April and renews eleven months later, the renewal month is",0,April,11,March,2,1,April_11
+"If planting happens in November and harvest is nine months later, harvest is in",1,November,9,August,7,6,November_9
+A shipment departing in October with a three-month transit arrives in,1,October,3,January,0,9,October_3
+"If the first milestone is in May and the next is two months later, it falls in",1,May,2,July,6,8,May_2
+"If a lease begins in March for a term of seven months, it ends in",0,March,7,October,9,4,March_7
+"If a subscription starts in April and renews one months later, the renewal month is",0,April,1,May,4,1,April_1
+A warranty issued in February that runs for two months expires in,0,February,2,April,3,2,February_2
+An event scheduled five months after June will take place in,0,June,5,November,10,3,June_5
+A shipment departing in February with a six-month transit arrives in,1,February,6,August,7,9,February_6
+"If the first milestone is in May and the next is six months later, it falls in",0,May,6,November,10,8,May_6
+"If the first milestone is in March and the next is twelve months later, it falls in",0,March,12,March,2,8,March_12
+An event scheduled two months after August will take place in,0,August,2,October,9,3,August_2
+A course starting in June and running two months finishes in,1,June,2,August,7,7,June_2
+An event scheduled nine months after April will take place in,1,April,9,January,0,3,April_9
+"If a subscription starts in February and renews two months later, the renewal month is",0,February,2,April,3,1,February_2
+"The project begins in February and lasts five months, so it concludes in",1,February,5,July,6,0,February_5
+A course starting in June and running five months finishes in,0,June,5,November,10,7,June_5
+An event scheduled seven months after October will take place in,0,October,7,May,4,3,October_7
+"If a lease begins in July for a term of eleven months, it ends in",1,July,11,June,5,4,July_11
+"If the first milestone is in March and the next is two months later, it falls in",0,March,2,May,4,8,March_2
+A course starting in January and running twelve months finishes in,1,January,12,January,0,7,January_12
+"If the first milestone is in May and the next is seven months later, it falls in",1,May,7,December,11,8,May_7
+"If planting happens in August and harvest is twelve months later, harvest is in",1,August,12,August,7,6,August_12
+A shipment departing in May with a twelve-month transit arrives in,0,May,12,May,4,9,May_12
+"If a subscription starts in December and renews eight months later, the renewal month is",1,December,8,August,7,1,December_8
+A report published six months after the July issue comes out in,1,July,6,January,0,5,July_6
+"If a subscription starts in July and renews ten months later, the renewal month is",0,July,10,May,4,1,July_10
+"The project begins in March and lasts three months, so it concludes in",1,March,3,June,5,0,March_3
+An event scheduled six months after January will take place in,1,January,6,July,6,3,January_6
+A shipment departing in September with a nine-month transit arrives in,1,September,9,June,5,9,September_9
+"If a subscription starts in August and renews two months later, the renewal month is",0,August,2,October,9,1,August_2
+"The project begins in April and lasts two months, so it concludes in",1,April,2,June,5,0,April_2
+A report published six months after the March issue comes out in,0,March,6,September,8,5,March_6
+A course starting in April and running two months finishes in,1,April,2,June,5,7,April_2
+An event scheduled two months after April will take place in,1,April,2,June,5,3,April_2
+"If the first milestone is in July and the next is five months later, it falls in",1,July,5,December,11,8,July_5
+A shipment departing in October with a twelve-month transit arrives in,0,October,12,October,9,9,October_12
+"If a lease begins in October for a term of four months, it ends in",1,October,4,February,1,4,October_4
+A shipment departing in March with a six-month transit arrives in,0,March,6,September,8,9,March_6
+"If a lease begins in June for a term of four months, it ends in",0,June,4,October,9,4,June_4
+"If the first milestone is in August and the next is nine months later, it falls in",0,August,9,May,4,8,August_9
+"If the first milestone is in January and the next is seven months later, it falls in",1,January,7,August,7,8,January_7
+"If the first milestone is in May and the next is one months later, it falls in",1,May,1,June,5,8,May_1
+A shipment departing in February with a three-month transit arrives in,0,February,3,May,4,9,February_3
+A report published nine months after the July issue comes out in,0,July,9,April,3,5,July_9
+"If a subscription starts in February and renews five months later, the renewal month is",1,February,5,July,6,1,February_5
+"If planting happens in August and harvest is nine months later, harvest is in",0,August,9,May,4,6,August_9
+A report published six months after the September issue comes out in,0,September,6,March,2,5,September_6
+"If the first milestone is in June and the next is nine months later, it falls in",0,June,9,March,2,8,June_9
+"If planting happens in February and harvest is two months later, harvest is in",0,February,2,April,3,6,February_2
+"If planting happens in May and harvest is two months later, harvest is in",1,May,2,July,6,6,May_2
+"If a subscription starts in January and renews nine months later, the renewal month is",0,January,9,October,9,1,January_9
+A shipment departing in March with a one-month transit arrives in,0,March,1,April,3,9,March_1
+An event scheduled six months after July will take place in,1,July,6,January,0,3,July_6
+A course starting in November and running eight months finishes in,1,November,8,July,6,7,November_8
+"If the first milestone is in August and the next is eleven months later, it falls in",1,August,11,July,6,8,August_11
+"The project begins in September and lasts eight months, so it concludes in",0,September,8,May,4,0,September_8
+"If a lease begins in January for a term of eleven months, it ends in",1,January,11,December,11,4,January_11
+"If the first milestone is in November and the next is five months later, it falls in",0,November,5,April,3,8,November_5
+A course starting in December and running four months finishes in,0,December,4,April,3,7,December_4
+"The project begins in May and lasts six months, so it concludes in",0,May,6,November,10,0,May_6
+"If a subscription starts in January and renews eight months later, the renewal month is",0,January,8,September,8,1,January_8
+A warranty issued in October that runs for eight months expires in,1,October,8,June,5,2,October_8
+A shipment departing in September with a six-month transit arrives in,0,September,6,March,2,9,September_6
+"If a subscription starts in June and renews four months later, the renewal month is",0,June,4,October,9,1,June_4
+A shipment departing in August with a three-month transit arrives in,0,August,3,November,10,9,August_3
+A course starting in October and running seven months finishes in,0,October,7,May,4,7,October_7
+"The project begins in January and lasts nine months, so it concludes in",0,January,9,October,9,0,January_9
+A course starting in January and running seven months finishes in,1,January,7,August,7,7,January_7
+"If the first milestone is in December and the next is seven months later, it falls in",1,December,7,July,6,8,December_7
+A course starting in May and running five months finishes in,0,May,5,October,9,7,May_5
+An event scheduled nine months after February will take place in,0,February,9,November,10,3,February_9
+"If a subscription starts in October and renews two months later, the renewal month is",1,October,2,December,11,1,October_2
+"If planting happens in March and harvest is nine months later, harvest is in",1,March,9,December,11,6,March_9
+"If the first milestone is in September and the next is eleven months later, it falls in",1,September,11,August,7,8,September_11
+"If planting happens in February and harvest is five months later, harvest is in",1,February,5,July,6,6,February_5
+A shipment departing in June with a four-month transit arrives in,0,June,4,October,9,9,June_4
+"If a lease begins in April for a term of twelve months, it ends in",0,April,12,April,3,4,April_12
+A warranty issued in May that runs for ten months expires in,0,May,10,March,2,2,May_10
+"If the first milestone is in August and the next is one months later, it falls in",0,August,1,September,8,8,August_1
+"If a subscription starts in October and renews eleven months later, the renewal month is",0,October,11,September,8,1,October_11
+"If a subscription starts in January and renews seven months later, the renewal month is",1,January,7,August,7,1,January_7
+An event scheduled five months after April will take place in,0,April,5,September,8,3,April_5
+"If a lease begins in June for a term of five months, it ends in",0,June,5,November,10,4,June_5
+A shipment departing in November with a eleven-month transit arrives in,0,November,11,October,9,9,November_11
+A shipment departing in June with a one-month transit arrives in,1,June,1,July,6,9,June_1
+An event scheduled eleven months after October will take place in,0,October,11,September,8,3,October_11
+"If planting happens in June and harvest is five months later, harvest is in",0,June,5,November,10,6,June_5
+An event scheduled nine months after May will take place in,1,May,9,February,1,3,May_9
+A shipment departing in January with a eight-month transit arrives in,0,January,8,September,8,9,January_8
+"If the first milestone is in February and the next is eight months later, it falls in",0,February,8,October,9,8,February_8
+"If a subscription starts in January and renews three months later, the renewal month is",0,January,3,April,3,1,January_3
+A warranty issued in October that runs for seven months expires in,0,October,7,May,4,2,October_7
+"If planting happens in August and harvest is seven months later, harvest is in",0,August,7,March,2,6,August_7
+A shipment departing in May with a eight-month transit arrives in,1,May,8,January,0,9,May_8
+"If a lease begins in July for a term of twelve months, it ends in",1,July,12,July,6,4,July_12
+An event scheduled eight months after March will take place in,0,March,8,November,10,3,March_8
+"If a subscription starts in April and renews seven months later, the renewal month is",0,April,7,November,10,1,April_7
+A course starting in December and running eight months finishes in,1,December,8,August,7,7,December_8
+"If the first milestone is in July and the next is one months later, it falls in",1,July,1,August,7,8,July_1
+"If a lease begins in March for a term of nine months, it ends in",1,March,9,December,11,4,March_9
+"The project begins in December and lasts twelve months, so it concludes in",1,December,12,December,11,0,December_12
+A report published eight months after the March issue comes out in,0,March,8,November,10,5,March_8
+"If planting happens in October and harvest is ten months later, harvest is in",1,October,10,August,7,6,October_10
+"If a subscription starts in May and renews six months later, the renewal month is",0,May,6,November,10,1,May_6
+"If planting happens in February and harvest is eight months later, harvest is in",0,February,8,October,9,6,February_8
+"If a subscription starts in December and renews four months later, the renewal month is",0,December,4,April,3,1,December_4
+A warranty issued in January that runs for six months expires in,1,January,6,July,6,2,January_6
+A shipment departing in February with a four-month transit arrives in,1,February,4,June,5,9,February_4
+A warranty issued in October that runs for five months expires in,0,October,5,March,2,2,October_5
+"The project begins in November and lasts three months, so it concludes in",1,November,3,February,1,0,November_3
+"If the first milestone is in May and the next is eight months later, it falls in",1,May,8,January,0,8,May_8
+"If a subscription starts in May and renews eleven months later, the renewal month is",0,May,11,April,3,1,May_11
+A report published eight months after the October issue comes out in,1,October,8,June,5,5,October_8
+"If a subscription starts in September and renews seven months later, the renewal month is",0,September,7,April,3,1,September_7
+A shipment departing in July with a one-month transit arrives in,1,July,1,August,7,9,July_1
+A shipment departing in May with a eleven-month transit arrives in,0,May,11,April,3,9,May_11
+"If the first milestone is in January and the next is two months later, it falls in",0,January,2,March,2,8,January_2
+A warranty issued in September that runs for one months expires in,0,September,1,October,9,2,September_1
+"If the first milestone is in October and the next is twelve months later, it falls in",0,October,12,October,9,8,October_12
+A report published three months after the December issue comes out in,0,December,3,March,2,5,December_3
+"If a subscription starts in July and renews four months later, the renewal month is",0,July,4,November,10,1,July_4
+"If a lease begins in June for a term of six months, it ends in",1,June,6,December,11,4,June_6
+"The project begins in January and lasts two months, so it concludes in",0,January,2,March,2,0,January_2
+"The project begins in October and lasts five months, so it concludes in",0,October,5,March,2,0,October_5
+"If a lease begins in November for a term of three months, it ends in",1,November,3,February,1,4,November_3
+A shipment departing in July with a eight-month transit arrives in,0,July,8,March,2,9,July_8
+"If planting happens in August and harvest is four months later, harvest is in",1,August,4,December,11,6,August_4
+"If the first milestone is in December and the next is six months later, it falls in",1,December,6,June,5,8,December_6
+A shipment departing in January with a five-month transit arrives in,1,January,5,June,5,9,January_5
+An event scheduled ten months after January will take place in,0,January,10,November,10,3,January_10
+A course starting in November and running nine months finishes in,1,November,9,August,7,7,November_9
+"If the first milestone is in September and the next is nine months later, it falls in",1,September,9,June,5,8,September_9
+"If a lease begins in August for a term of four months, it ends in",1,August,4,December,11,4,August_4
+A shipment departing in February with a twelve-month transit arrives in,1,February,12,February,1,9,February_12
+"If the first milestone is in September and the next is ten months later, it falls in",1,September,10,July,6,8,September_10
+"If the first milestone is in November and the next is seven months later, it falls in",1,November,7,June,5,8,November_7
+A warranty issued in March that runs for six months expires in,0,March,6,September,8,2,March_6
+"If a lease begins in July for a term of one months, it ends in",1,July,1,August,7,4,July_1
+"If a lease begins in December for a term of two months, it ends in",1,December,2,February,1,4,December_2
+"If planting happens in October and harvest is one months later, harvest is in",0,October,1,November,10,6,October_1
+"If a lease begins in May for a term of four months, it ends in",0,May,4,September,8,4,May_4
+"If a lease begins in May for a term of nine months, it ends in",1,May,9,February,1,4,May_9
+"If the first milestone is in September and the next is one months later, it falls in",0,September,1,October,9,8,September_1
+A shipment departing in October with a one-month transit arrives in,0,October,1,November,10,9,October_1
+"If the first milestone is in September and the next is seven months later, it falls in",0,September,7,April,3,8,September_7
+A shipment departing in March with a eleven-month transit arrives in,1,March,11,February,1,9,March_11
+A report published four months after the July issue comes out in,0,July,4,November,10,5,July_4
+"If a lease begins in June for a term of ten months, it ends in",0,June,10,April,3,4,June_10
+A course starting in January and running five months finishes in,1,January,5,June,5,7,January_5
+An event scheduled five months after November will take place in,0,November,5,April,3,3,November_5
+"If a lease begins in September for a term of ten months, it ends in",1,September,10,July,6,4,September_10
+"If a lease begins in January for a term of two months, it ends in",0,January,2,March,2,4,January_2
+A course starting in September and running six months finishes in,0,September,6,March,2,7,September_6
+"If the first milestone is in October and the next is seven months later, it falls in",0,October,7,May,4,8,October_7
+"If the first milestone is in March and the next is eight months later, it falls in",0,March,8,November,10,8,March_8
+An event scheduled nine months after August will take place in,0,August,9,May,4,3,August_9
+A course starting in May and running four months finishes in,0,May,4,September,8,7,May_4
+An event scheduled one months after October will take place in,0,October,1,November,10,3,October_1
+"If the first milestone is in April and the next is seven months later, it falls in",0,April,7,November,10,8,April_7
+A report published five months after the March issue comes out in,1,March,5,August,7,5,March_5
+A shipment departing in April with a two-month transit arrives in,1,April,2,June,5,9,April_2
+An event scheduled five months after May will take place in,0,May,5,October,9,3,May_5
+"The project begins in August and lasts twelve months, so it concludes in",1,August,12,August,7,0,August_12
+A course starting in February and running one months finishes in,0,February,1,March,2,7,February_1
+An event scheduled twelve months after November will take place in,0,November,12,November,10,3,November_12
+"If the first milestone is in October and the next is five months later, it falls in",0,October,5,March,2,8,October_5
+A report published eleven months after the February issue comes out in,1,February,11,January,0,5,February_11
+A report published twelve months after the December issue comes out in,1,December,12,December,11,5,December_12
+"If planting happens in March and harvest is four months later, harvest is in",1,March,4,July,6,6,March_4
+A course starting in March and running seven months finishes in,0,March,7,October,9,7,March_7
+"If a subscription starts in June and renews three months later, the renewal month is",0,June,3,September,8,1,June_3
+A warranty issued in September that runs for nine months expires in,1,September,9,June,5,2,September_9
+A report published three months after the July issue comes out in,0,July,3,October,9,5,July_3
+"If planting happens in January and harvest is seven months later, harvest is in",1,January,7,August,7,6,January_7
+A warranty issued in October that runs for two months expires in,1,October,2,December,11,2,October_2
+A report published eleven months after the April issue comes out in,0,April,11,March,2,5,April_11
+A shipment departing in March with a four-month transit arrives in,1,March,4,July,6,9,March_4
+"If the first milestone is in August and the next is six months later, it falls in",1,August,6,February,1,8,August_6
+A course starting in February and running nine months finishes in,0,February,9,November,10,7,February_9
+"If a lease begins in June for a term of seven months, it ends in",1,June,7,January,0,4,June_7
+"If a lease begins in April for a term of one months, it ends in",0,April,1,May,4,4,April_1
+"If planting happens in September and harvest is one months later, harvest is in",0,September,1,October,9,6,September_1
+A report published six months after the January issue comes out in,1,January,6,July,6,5,January_6
+"If a lease begins in September for a term of twelve months, it ends in",0,September,12,September,8,4,September_12
+"The project begins in September and lasts three months, so it concludes in",1,September,3,December,11,0,September_3
+A report published one months after the August issue comes out in,0,August,1,September,8,5,August_1
+A warranty issued in October that runs for eleven months expires in,0,October,11,September,8,2,October_11
+An event scheduled eleven months after June will take place in,0,June,11,May,4,3,June_11
+A course starting in June and running four months finishes in,0,June,4,October,9,7,June_4
+A course starting in May and running one months finishes in,1,May,1,June,5,7,May_1
+"If planting happens in June and harvest is six months later, harvest is in",1,June,6,December,11,6,June_6
+A report published twelve months after the May issue comes out in,0,May,12,May,4,5,May_12
+"If a subscription starts in May and renews nine months later, the renewal month is",1,May,9,February,1,1,May_9
+"The project begins in December and lasts three months, so it concludes in",0,December,3,March,2,0,December_3
+A course starting in April and running eight months finishes in,1,April,8,December,11,7,April_8
+"The project begins in April and lasts five months, so it concludes in",0,April,5,September,8,0,April_5
+A course starting in January and running ten months finishes in,0,January,10,November,10,7,January_10
+"If a subscription starts in August and renews three months later, the renewal month is",0,August,3,November,10,1,August_3
+A warranty issued in August that runs for seven months expires in,0,August,7,March,2,2,August_7
+A warranty issued in January that runs for one months expires in,1,January,1,February,1,2,January_1
+A warranty issued in November that runs for eleven months expires in,0,November,11,October,9,2,November_11
+A warranty issued in September that runs for eight months expires in,0,September,8,May,4,2,September_8
+"If a lease begins in February for a term of five months, it ends in",1,February,5,July,6,4,February_5
+"If the first milestone is in January and the next is eleven months later, it falls in",1,January,11,December,11,8,January_11
+A course starting in July and running seven months finishes in,1,July,7,February,1,7,July_7
+"If a lease begins in June for a term of twelve months, it ends in",1,June,12,June,5,4,June_12
+"If the first milestone is in January and the next is one months later, it falls in",1,January,1,February,1,8,January_1
+An event scheduled five months after August will take place in,1,August,5,January,0,3,August_5
+"The project begins in June and lasts five months, so it concludes in",0,June,5,November,10,0,June_5
+"The project begins in February and lasts three months, so it concludes in",0,February,3,May,4,0,February_3
+"If the first milestone is in March and the next is five months later, it falls in",1,March,5,August,7,8,March_5
+A course starting in May and running nine months finishes in,1,May,9,February,1,7,May_9
+An event scheduled one months after June will take place in,1,June,1,July,6,3,June_1
+A warranty issued in August that runs for eight months expires in,0,August,8,April,3,2,August_8
+"If a subscription starts in April and renews eight months later, the renewal month is",1,April,8,December,11,1,April_8
+A report published eight months after the April issue comes out in,1,April,8,December,11,5,April_8
+"If a subscription starts in July and renews one months later, the renewal month is",1,July,1,August,7,1,July_1
+A report published twelve months after the June issue comes out in,1,June,12,June,5,5,June_12
+A course starting in June and running nine months finishes in,0,June,9,March,2,7,June_9
+"If planting happens in February and harvest is three months later, harvest is in",0,February,3,May,4,6,February_3
+A warranty issued in May that runs for two months expires in,1,May,2,July,6,2,May_2
+"If a lease begins in December for a term of twelve months, it ends in",1,December,12,December,11,4,December_12
+A warranty issued in January that runs for eight months expires in,0,January,8,September,8,2,January_8
+A course starting in January and running nine months finishes in,0,January,9,October,9,7,January_9
+"If the first milestone is in November and the next is four months later, it falls in",0,November,4,March,2,8,November_4
+An event scheduled twelve months after February will take place in,1,February,12,February,1,3,February_12
+A shipment departing in December with a ten-month transit arrives in,0,December,10,October,9,9,December_10
+A report published twelve months after the August issue comes out in,1,August,12,August,7,5,August_12
+"If a subscription starts in November and renews six months later, the renewal month is",0,November,6,May,4,1,November_6
+"If planting happens in November and harvest is twelve months later, harvest is in",0,November,12,November,10,6,November_12
+"If a subscription starts in May and renews ten months later, the renewal month is",0,May,10,March,2,1,May_10
+"If a subscription starts in February and renews six months later, the renewal month is",1,February,6,August,7,1,February_6
+A report published ten months after the January issue comes out in,0,January,10,November,10,5,January_10
+A warranty issued in October that runs for six months expires in,0,October,6,April,3,2,October_6
+"If a lease begins in November for a term of seven months, it ends in",1,November,7,June,5,4,November_7
+A course starting in November and running two months finishes in,1,November,2,January,0,7,November_2
+An event scheduled two months after December will take place in,1,December,2,February,1,3,December_2
+A course starting in February and running two months finishes in,0,February,2,April,3,7,February_2
+A course starting in February and running six months finishes in,1,February,6,August,7,7,February_6
+A course starting in September and running one months finishes in,0,September,1,October,9,7,September_1
+"If a subscription starts in June and renews two months later, the renewal month is",1,June,2,August,7,1,June_2
+"The project begins in March and lasts eleven months, so it concludes in",1,March,11,February,1,0,March_11
+A report published eight months after the May issue comes out in,1,May,8,January,0,5,May_8
+An event scheduled five months after July will take place in,1,July,5,December,11,3,July_5
+A shipment departing in November with a three-month transit arrives in,1,November,3,February,1,9,November_3
+"The project begins in August and lasts eight months, so it concludes in",0,August,8,April,3,0,August_8
+A shipment departing in June with a eight-month transit arrives in,1,June,8,February,1,9,June_8
+"If planting happens in March and harvest is ten months later, harvest is in",1,March,10,January,0,6,March_10
+An event scheduled one months after December will take place in,1,December,1,January,0,3,December_1
+A shipment departing in July with a two-month transit arrives in,0,July,2,September,8,9,July_2
+A report published nine months after the May issue comes out in,1,May,9,February,1,5,May_9
+"If a subscription starts in September and renews two months later, the renewal month is",0,September,2,November,10,1,September_2
+"The project begins in February and lasts two months, so it concludes in",0,February,2,April,3,0,February_2
+A warranty issued in March that runs for four months expires in,1,March,4,July,6,2,March_4
+"If a lease begins in March for a term of one months, it ends in",0,March,1,April,3,4,March_1
+A warranty issued in September that runs for four months expires in,1,September,4,January,0,2,September_4
+A shipment departing in January with a two-month transit arrives in,0,January,2,March,2,9,January_2
+"If a subscription starts in February and renews eleven months later, the renewal month is",1,February,11,January,0,1,February_11
+A report published one months after the November issue comes out in,1,November,1,December,11,5,November_1
+"The project begins in February and lasts nine months, so it concludes in",0,February,9,November,10,0,February_9
+"If a lease begins in June for a term of eleven months, it ends in",0,June,11,May,4,4,June_11
+"If the first milestone is in January and the next is three months later, it falls in",0,January,3,April,3,8,January_3
+A report published four months after the October issue comes out in,1,October,4,February,1,5,October_4
+"If the first milestone is in October and the next is eight months later, it falls in",1,October,8,June,5,8,October_8
+An event scheduled eleven months after November will take place in,0,November,11,October,9,3,November_11
+A shipment departing in September with a twelve-month transit arrives in,0,September,12,September,8,9,September_12
+"If a lease begins in October for a term of three months, it ends in",1,October,3,January,0,4,October_3
+"If planting happens in August and harvest is ten months later, harvest is in",1,August,10,June,5,6,August_10
+"If a subscription starts in April and renews ten months later, the renewal month is",1,April,10,February,1,1,April_10
+"If planting happens in October and harvest is four months later, harvest is in",1,October,4,February,1,6,October_4
+"If a lease begins in November for a term of four months, it ends in",0,November,4,March,2,4,November_4
+An event scheduled seven months after July will take place in,1,July,7,February,1,3,July_7
+A course starting in July and running three months finishes in,0,July,3,October,9,7,July_3
+An event scheduled seven months after April will take place in,0,April,7,November,10,3,April_7
+A report published five months after the December issue comes out in,0,December,5,May,4,5,December_5
+A report published four months after the March issue comes out in,1,March,4,July,6,5,March_4
+"If a subscription starts in October and renews one months later, the renewal month is",0,October,1,November,10,1,October_1
+"The project begins in February and lasts ten months, so it concludes in",1,February,10,December,11,0,February_10
+A shipment departing in April with a six-month transit arrives in,0,April,6,October,9,9,April_6
+An event scheduled four months after March will take place in,1,March,4,July,6,3,March_4
+"If the first milestone is in March and the next is nine months later, it falls in",1,March,9,December,11,8,March_9
+"If a subscription starts in December and renews one months later, the renewal month is",1,December,1,January,0,1,December_1
+"If planting happens in August and harvest is eight months later, harvest is in",0,August,8,April,3,6,August_8
+"If the first milestone is in June and the next is four months later, it falls in",0,June,4,October,9,8,June_4
+A warranty issued in September that runs for two months expires in,0,September,2,November,10,2,September_2
+A report published two months after the August issue comes out in,0,August,2,October,9,5,August_2
+A warranty issued in May that runs for eight months expires in,1,May,8,January,0,2,May_8
+A report published two months after the May issue comes out in,1,May,2,July,6,5,May_2
+A shipment departing in April with a one-month transit arrives in,0,April,1,May,4,9,April_1
+"The project begins in November and lasts eleven months, so it concludes in",0,November,11,October,9,0,November_11
+"If planting happens in January and harvest is eight months later, harvest is in",0,January,8,September,8,6,January_8
+A course starting in October and running eight months finishes in,1,October,8,June,5,7,October_8
+A shipment departing in September with a five-month transit arrives in,1,September,5,February,1,9,September_5
+"The project begins in August and lasts four months, so it concludes in",1,August,4,December,11,0,August_4
+A warranty issued in April that runs for seven months expires in,0,April,7,November,10,2,April_7
+"If the first milestone is in August and the next is three months later, it falls in",0,August,3,November,10,8,August_3
+An event scheduled eleven months after March will take place in,1,March,11,February,1,3,March_11
+"The project begins in November and lasts two months, so it concludes in",1,November,2,January,0,0,November_2
+A course starting in April and running one months finishes in,0,April,1,May,4,7,April_1
+A course starting in August and running four months finishes in,1,August,4,December,11,7,August_4
+A course starting in November and running three months finishes in,1,November,3,February,1,7,November_3
+"If the first milestone is in December and the next is eleven months later, it falls in",0,December,11,November,10,8,December_11
+A report published nine months after the December issue comes out in,0,December,9,September,8,5,December_9
+A course starting in October and running eleven months finishes in,0,October,11,September,8,7,October_11

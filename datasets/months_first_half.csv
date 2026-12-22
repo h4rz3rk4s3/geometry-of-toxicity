@@ -1,0 +1,1153 @@
+statement,label,task,group,circle_variable,template_id,engels_template,start_idx,start,duration,target_idx,answer
+Let's do some calendar math. One months from January is,1,first_half,1,target,0,True,0,January,1,1,February
+Let's do some calendar math. Two months from January is,1,first_half,2,target,0,True,0,January,2,2,March
+Let's do some calendar math. Three months from January is,1,first_half,3,target,0,True,0,January,3,3,April
+Let's do some calendar math. Four months from January is,1,first_half,4,target,0,True,0,January,4,4,May
+Let's do some calendar math. Five months from January is,1,first_half,5,target,0,True,0,January,5,5,June
+Let's do some calendar math. Six months from January is,0,first_half,6,target,0,True,0,January,6,6,July
+Let's do some calendar math. Seven months from January is,0,first_half,7,target,0,True,0,January,7,7,August
+Let's do some calendar math. Eight months from January is,0,first_half,8,target,0,True,0,January,8,8,September
+Let's do some calendar math. Nine months from January is,0,first_half,9,target,0,True,0,January,9,9,October
+Let's do some calendar math. Ten months from January is,0,first_half,10,target,0,True,0,January,10,10,November
+Let's do some calendar math. Eleven months from January is,0,first_half,11,target,0,True,0,January,11,11,December
+Let's do some calendar math. Twelve months from January is,1,first_half,0,target,0,True,0,January,12,0,January
+Let's do some calendar math. One months from February is,1,first_half,2,target,0,True,1,February,1,2,March
+Let's do some calendar math. Two months from February is,1,first_half,3,target,0,True,1,February,2,3,April
+Let's do some calendar math. Three months from February is,1,first_half,4,target,0,True,1,February,3,4,May
+Let's do some calendar math. Four months from February is,1,first_half,5,target,0,True,1,February,4,5,June
+Let's do some calendar math. Five months from February is,0,first_half,6,target,0,True,1,February,5,6,July
+Let's do some calendar math. Six months from February is,0,first_half,7,target,0,True,1,February,6,7,August
+Let's do some calendar math. Seven months from February is,0,first_half,8,target,0,True,1,February,7,8,September
+Let's do some calendar math. Eight months from February is,0,first_half,9,target,0,True,1,February,8,9,October
+Let's do some calendar math. Nine months from February is,0,first_half,10,target,0,True,1,February,9,10,November
+Let's do some calendar math. Ten months from February is,0,first_half,11,target,0,True,1,February,10,11,December
+Let's do some calendar math. Eleven months from February is,1,first_half,0,target,0,True,1,February,11,0,January
+Let's do some calendar math. Twelve months from February is,1,first_half,1,target,0,True,1,February,12,1,February
+Let's do some calendar math. One months from March is,1,first_half,3,target,0,True,2,March,1,3,April
+Let's do some calendar math. Two months from March is,1,first_half,4,target,0,True,2,March,2,4,May
+Let's do some calendar math. Three months from March is,1,first_half,5,target,0,True,2,March,3,5,June
+Let's do some calendar math. Four months from March is,0,first_half,6,target,0,True,2,March,4,6,July
+Let's do some calendar math. Five months from March is,0,first_half,7,target,0,True,2,March,5,7,August
+Let's do some calendar math. Six months from March is,0,first_half,8,target,0,True,2,March,6,8,September
+Let's do some calendar math. Seven months from March is,0,first_half,9,target,0,True,2,March,7,9,October
+Let's do some calendar math. Eight months from March is,0,first_half,10,target,0,True,2,March,8,10,November
+Let's do some calendar math. Nine months from March is,0,first_half,11,target,0,True,2,March,9,11,December
+Let's do some calendar math. Ten months from March is,1,first_half,0,target,0,True,2,March,10,0,January
+Let's do some calendar math. Eleven months from March is,1,first_half,1,target,0,True,2,March,11,1,February
+Let's do some calendar math. Twelve months from March is,1,first_half,2,target,0,True,2,March,12,2,March
+Let's do some calendar math. One months from April is,1,first_half,4,target,0,True,3,April,1,4,May
+Let's do some calendar math. Two months from April is,1,first_half,5,target,0,True,3,April,2,5,June
+Let's do some calendar math. Three months from April is,0,first_half,6,target,0,True,3,April,3,6,July
+Let's do some calendar math. Four months from April is,0,first_half,7,target,0,True,3,April,4,7,August
+Let's do some calendar math. Five months from April is,0,first_half,8,target,0,True,3,April,5,8,September
+Let's do some calendar math. Six months from April is,0,first_half,9,target,0,True,3,April,6,9,October
+Let's do some calendar math. Seven months from April is,0,first_half,10,target,0,True,3,April,7,10,November
+Let's do some calendar math. Eight months from April is,0,first_half,11,target,0,True,3,April,8,11,December
+Let's do some calendar math. Nine months from April is,1,first_half,0,target,0,True,3,April,9,0,January
+Let's do some calendar math. Ten months from April is,1,first_half,1,target,0,True,3,April,10,1,February
+Let's do some calendar math. Eleven months from April is,1,first_half,2,target,0,True,3,April,11,2,March
+Let's do some calendar math. Twelve months from April is,1,first_half,3,target,0,True,3,April,12,3,April
+Let's do some calendar math. One months from May is,1,first_half,5,target,0,True,4,May,1,5,June
+Let's do some calendar math. Two months from May is,0,first_half,6,target,0,True,4,May,2,6,July
+Let's do some calendar math. Three months from May is,0,first_half,7,target,0,True,4,May,3,7,August
+Let's do some calendar math. Four months from May is,0,first_half,8,target,0,True,4,May,4,8,September
+Let's do some calendar math. Five months from May is,0,first_half,9,target,0,True,4,May,5,9,October
+Let's do some calendar math. Six months from May is,0,first_half,10,target,0,True,4,May,6,10,November
+Let's do some calendar math. Seven months from May is,0,first_half,11,target,0,True,4,May,7,11,December
+Let's do some calendar math. Eight months from May is,1,first_half,0,target,0,True,4,May,8,0,January
+Let's do some calendar math. Nine months from May is,1,first_half,1,target,0,True,4,May,9,1,February
+Let's do some calendar math. Ten months from May is,1,first_half,2,target,0,True,4,May,10,2,March
+Let's do some calendar math. Eleven months from May is,1,first_half,3,target,0,True,4,May,11,3,April
+Let's do some calendar math. Twelve months from May is,1,first_half,4,target,0,True,4,May,12,4,May
+Let's do some calendar math. One months from June is,0,first_half,6,target,0,True,5,June,1,6,July
+Let's do some calendar math. Two months from June is,0,first_half,7,target,0,True,5,June,2,7,August
+Let's do some calendar math. Three months from June is,0,first_half,8,target,0,True,5,June,3,8,September
+Let's do some calendar math. Four months from June is,0,first_half,9,target,0,True,5,June,4,9,October
+Let's do some calendar math. Five months from June is,0,first_half,10,target,0,True,5,June,5,10,November
+Let's do some calendar math. Six months from June is,0,first_half,11,target,0,True,5,June,6,11,December
+Let's do some calendar math. Seven months from June is,1,first_half,0,target,0,True,5,June,7,0,January
+Let's do some calendar math. Eight months from June is,1,first_half,1,target,0,True,5,June,8,1,February
+Let's do some calendar math. Nine months from June is,1,first_half,2,target,0,True,5,June,9,2,March
+Let's do some calendar math. Ten months from June is,1,first_half,3,target,0,True,5,June,10,3,April
+Let's do some calendar math. Eleven months from June is,1,first_half,4,target,0,True,5,June,11,4,May
+Let's do some calendar math. Twelve months from June is,1,first_half,5,target,0,True,5,June,12,5,June
+Let's do some calendar math. One months from July is,0,first_half,7,target,0,True,6,July,1,7,August
+Let's do some calendar math. Two months from July is,0,first_half,8,target,0,True,6,July,2,8,September
+Let's do some calendar math. Three months from July is,0,first_half,9,target,0,True,6,July,3,9,October
+Let's do some calendar math. Four months from July is,0,first_half,10,target,0,True,6,July,4,10,November
+Let's do some calendar math. Five months from July is,0,first_half,11,target,0,True,6,July,5,11,December
+Let's do some calendar math. Six months from July is,1,first_half,0,target,0,True,6,July,6,0,January
+Let's do some calendar math. Seven months from July is,1,first_half,1,target,0,True,6,July,7,1,February
+Let's do some calendar math. Eight months from July is,1,first_half,2,target,0,True,6,July,8,2,March
+Let's do some calendar math. Nine months from July is,1,first_half,3,target,0,True,6,July,9,3,April
+Let's do some calendar math. Ten months from July is,1,first_half,4,target,0,True,6,July,10,4,May
+Let's do some calendar math. Eleven months from July is,1,first_half,5,target,0,True,6,July,11,5,June
+Let's do some calendar math. Twelve months from July is,0,first_half,6,target,0,True,6,July,12,6,July
+Let's do some calendar math. One months from August is,0,first_half,8,target,0,True,7,August,1,8,September
+Let's do some calendar math. Two months from August is,0,first_half,9,target,0,True,7,August,2,9,October
+Let's do some calendar math. Three months from August is,0,first_half,10,target,0,True,7,August,3,10,November
+Let's do some calendar math. Four months from August is,0,first_half,11,target,0,True,7,August,4,11,December
+Let's do some calendar math. Five months from August is,1,first_half,0,target,0,True,7,August,5,0,January
+Let's do some calendar math. Six months from August is,1,first_half,1,target,0,True,7,August,6,1,February
+Let's do some calendar math. Seven months from August is,1,first_half,2,target,0,True,7,August,7,2,March
+Let's do some calendar math. Eight months from August is,1,first_half,3,target,0,True,7,August,8,3,April
+Let's do some calendar math. Nine months from August is,1,first_half,4,target,0,True,7,August,9,4,May
+Let's do some calendar math. Ten months from August is,1,first_half,5,target,0,True,7,August,10,5,June
+Let's do some calendar math. Eleven months from August is,0,first_half,6,target,0,True,7,August,11,6,July
+Let's do some calendar math. Twelve months from August is,0,first_half,7,target,0,True,7,August,12,7,August
+Let's do some calendar math. One months from September is,0,first_half,9,target,0,True,8,September,1,9,October
+Let's do some calendar math. Two months from September is,0,first_half,10,target,0,True,8,September,2,10,November
+Let's do some calendar math. Three months from September is,0,first_half,11,target,0,True,8,September,3,11,December
+Let's do some calendar math. Four months from September is,1,first_half,0,target,0,True,8,September,4,0,January
+Let's do some calendar math. Five months from September is,1,first_half,1,target,0,True,8,September,5,1,February
+Let's do some calendar math. Six months from September is,1,first_half,2,target,0,True,8,September,6,2,March
+Let's do some calendar math. Seven months from September is,1,first_half,3,target,0,True,8,September,7,3,April
+Let's do some calendar math. Eight months from September is,1,first_half,4,target,0,True,8,September,8,4,May
+Let's do some calendar math. Nine months from September is,1,first_half,5,target,0,True,8,September,9,5,June
+Let's do some calendar math. Ten months from September is,0,first_half,6,target,0,True,8,September,10,6,July
+Let's do some calendar math. Eleven months from September is,0,first_half,7,target,0,True,8,September,11,7,August
+Let's do some calendar math. Twelve months from September is,0,first_half,8,target,0,True,8,September,12,8,September
+Let's do some calendar math. One months from October is,0,first_half,10,target,0,True,9,October,1,10,November
+Let's do some calendar math. Two months from October is,0,first_half,11,target,0,True,9,October,2,11,December
+Let's do some calendar math. Three months from October is,1,first_half,0,target,0,True,9,October,3,0,January
+Let's do some calendar math. Four months from October is,1,first_half,1,target,0,True,9,October,4,1,February
+Let's do some calendar math. Five months from October is,1,first_half,2,target,0,True,9,October,5,2,March
+Let's do some calendar math. Six months from October is,1,first_half,3,target,0,True,9,October,6,3,April
+Let's do some calendar math. Seven months from October is,1,first_half,4,target,0,True,9,October,7,4,May
+Let's do some calendar math. Eight months from October is,1,first_half,5,target,0,True,9,October,8,5,June
+Let's do some calendar math. Nine months from October is,0,first_half,6,target,0,True,9,October,9,6,July
+Let's do some calendar math. Ten months from October is,0,first_half,7,target,0,True,9,October,10,7,August
+Let's do some calendar math. Eleven months from October is,0,first_half,8,target,0,True,9,October,11,8,September
+Let's do some calendar math. Twelve months from October is,0,first_half,9,target,0,True,9,October,12,9,October
+Let's do some calendar math. One months from November is,0,first_half,11,target,0,True,10,November,1,11,December
+Let's do some calendar math. Two months from November is,1,first_half,0,target,0,True,10,November,2,0,January
+Let's do some calendar math. Three months from November is,1,first_half,1,target,0,True,10,November,3,1,February
+Let's do some calendar math. Four months from November is,1,first_half,2,target,0,True,10,November,4,2,March
+Let's do some calendar math. Five months from November is,1,first_half,3,target,0,True,10,November,5,3,April
+Let's do some calendar math. Six months from November is,1,first_half,4,target,0,True,10,November,6,4,May
+Let's do some calendar math. Seven months from November is,1,first_half,5,target,0,True,10,November,7,5,June
+Let's do some calendar math. Eight months from November is,0,first_half,6,target,0,True,10,November,8,6,July
+Let's do some calendar math. Nine months from November is,0,first_half,7,target,0,True,10,November,9,7,August
+Let's do some calendar math. Ten months from November is,0,first_half,8,target,0,True,10,November,10,8,September
+Let's do some calendar math. Eleven months from November is,0,first_half,9,target,0,True,10,November,11,9,October
+Let's do some calendar math. Twelve months from November is,0,first_half,10,target,0,True,10,November,12,10,November
+Let's do some calendar math. One months from December is,1,first_half,0,target,0,True,11,December,1,0,January
+Let's do some calendar math. Two months from December is,1,first_half,1,target,0,True,11,December,2,1,February
+Let's do some calendar math. Three months from December is,1,first_half,2,target,0,True,11,December,3,2,March
+Let's do some calendar math. Four months from December is,1,first_half,3,target,0,True,11,December,4,3,April
+Let's do some calendar math. Five months from December is,1,first_half,4,target,0,True,11,December,5,4,May
+Let's do some calendar math. Six months from December is,1,first_half,5,target,0,True,11,December,6,5,June
+Let's do some calendar math. Seven months from December is,0,first_half,6,target,0,True,11,December,7,6,July
+Let's do some calendar math. Eight months from December is,0,first_half,7,target,0,True,11,December,8,7,August
+Let's do some calendar math. Nine months from December is,0,first_half,8,target,0,True,11,December,9,8,September
+Let's do some calendar math. Ten months from December is,0,first_half,9,target,0,True,11,December,10,9,October
+Let's do some calendar math. Eleven months from December is,0,first_half,10,target,0,True,11,December,11,10,November
+Let's do some calendar math. Twelve months from December is,0,first_half,11,target,0,True,11,December,12,11,December
+Let's do some calendar math. One month after January is,1,first_half,1,target,1,False,0,January,1,1,February
+Let's do some calendar math. Two months after January is,1,first_half,2,target,1,False,0,January,2,2,March
+Let's do some calendar math. Three months after January is,1,first_half,3,target,1,False,0,January,3,3,April
+Let's do some calendar math. Four months after January is,1,first_half,4,target,1,False,0,January,4,4,May
+Let's do some calendar math. Five months after January is,1,first_half,5,target,1,False,0,January,5,5,June
+Let's do some calendar math. Six months after January is,0,first_half,6,target,1,False,0,January,6,6,July
+Let's do some calendar math. Seven months after January is,0,first_half,7,target,1,False,0,January,7,7,August
+Let's do some calendar math. Eight months after January is,0,first_half,8,target,1,False,0,January,8,8,September
+Let's do some calendar math. Nine months after January is,0,first_half,9,target,1,False,0,January,9,9,October
+Let's do some calendar math. Ten months after January is,0,first_half,10,target,1,False,0,January,10,10,November
+Let's do some calendar math. Eleven months after January is,0,first_half,11,target,1,False,0,January,11,11,December
+Let's do some calendar math. Twelve months after January is,1,first_half,0,target,1,False,0,January,12,0,January
+Let's do some calendar math. One month after February is,1,first_half,2,target,1,False,1,February,1,2,March
+Let's do some calendar math. Two months after February is,1,first_half,3,target,1,False,1,February,2,3,April
+Let's do some calendar math. Three months after February is,1,first_half,4,target,1,False,1,February,3,4,May
+Let's do some calendar math. Four months after February is,1,first_half,5,target,1,False,1,February,4,5,June
+Let's do some calendar math. Five months after February is,0,first_half,6,target,1,False,1,February,5,6,July
+Let's do some calendar math. Six months after February is,0,first_half,7,target,1,False,1,February,6,7,August
+Let's do some calendar math. Seven months after February is,0,first_half,8,target,1,False,1,February,7,8,September
+Let's do some calendar math. Eight months after February is,0,first_half,9,target,1,False,1,February,8,9,October
+Let's do some calendar math. Nine months after February is,0,first_half,10,target,1,False,1,February,9,10,November
+Let's do some calendar math. Ten months after February is,0,first_half,11,target,1,False,1,February,10,11,December
+Let's do some calendar math. Eleven months after February is,1,first_half,0,target,1,False,1,February,11,0,January
+Let's do some calendar math. Twelve months after February is,1,first_half,1,target,1,False,1,February,12,1,February
+Let's do some calendar math. One month after March is,1,first_half,3,target,1,False,2,March,1,3,April
+Let's do some calendar math. Two months after March is,1,first_half,4,target,1,False,2,March,2,4,May
+Let's do some calendar math. Three months after March is,1,first_half,5,target,1,False,2,March,3,5,June
+Let's do some calendar math. Four months after March is,0,first_half,6,target,1,False,2,March,4,6,July
+Let's do some calendar math. Five months after March is,0,first_half,7,target,1,False,2,March,5,7,August
+Let's do some calendar math. Six months after March is,0,first_half,8,target,1,False,2,March,6,8,September
+Let's do some calendar math. Seven months after March is,0,first_half,9,target,1,False,2,March,7,9,October
+Let's do some calendar math. Eight months after March is,0,first_half,10,target,1,False,2,March,8,10,November
+Let's do some calendar math. Nine months after March is,0,first_half,11,target,1,False,2,March,9,11,December
+Let's do some calendar math. Ten months after March is,1,first_half,0,target,1,False,2,March,10,0,January
+Let's do some calendar math. Eleven months after March is,1,first_half,1,target,1,False,2,March,11,1,February
+Let's do some calendar math. Twelve months after March is,1,first_half,2,target,1,False,2,March,12,2,March
+Let's do some calendar math. One month after April is,1,first_half,4,target,1,False,3,April,1,4,May
+Let's do some calendar math. Two months after April is,1,first_half,5,target,1,False,3,April,2,5,June
+Let's do some calendar math. Three months after April is,0,first_half,6,target,1,False,3,April,3,6,July
+Let's do some calendar math. Four months after April is,0,first_half,7,target,1,False,3,April,4,7,August
+Let's do some calendar math. Five months after April is,0,first_half,8,target,1,False,3,April,5,8,September
+Let's do some calendar math. Six months after April is,0,first_half,9,target,1,False,3,April,6,9,October
+Let's do some calendar math. Seven months after April is,0,first_half,10,target,1,False,3,April,7,10,November
+Let's do some calendar math. Eight months after April is,0,first_half,11,target,1,False,3,April,8,11,December
+Let's do some calendar math. Nine months after April is,1,first_half,0,target,1,False,3,April,9,0,January
+Let's do some calendar math. Ten months after April is,1,first_half,1,target,1,False,3,April,10,1,February
+Let's do some calendar math. Eleven months after April is,1,first_half,2,target,1,False,3,April,11,2,March
+Let's do some calendar math. Twelve months after April is,1,first_half,3,target,1,False,3,April,12,3,April
+Let's do some calendar math. One month after May is,1,first_half,5,target,1,False,4,May,1,5,June
+Let's do some calendar math. Two months after May is,0,first_half,6,target,1,False,4,May,2,6,July
+Let's do some calendar math. Three months after May is,0,first_half,7,target,1,False,4,May,3,7,August
+Let's do some calendar math. Four months after May is,0,first_half,8,target,1,False,4,May,4,8,September
+Let's do some calendar math. Five months after May is,0,first_half,9,target,1,False,4,May,5,9,October
+Let's do some calendar math. Six months after May is,0,first_half,10,target,1,False,4,May,6,10,November
+Let's do some calendar math. Seven months after May is,0,first_half,11,target,1,False,4,May,7,11,December
+Let's do some calendar math. Eight months after May is,1,first_half,0,target,1,False,4,May,8,0,January
+Let's do some calendar math. Nine months after May is,1,first_half,1,target,1,False,4,May,9,1,February
+Let's do some calendar math. Ten months after May is,1,first_half,2,target,1,False,4,May,10,2,March
+Let's do some calendar math. Eleven months after May is,1,first_half,3,target,1,False,4,May,11,3,April
+Let's do some calendar math. Twelve months after May is,1,first_half,4,target,1,False,4,May,12,4,May
+Let's do some calendar math. One month after June is,0,first_half,6,target,1,False,5,June,1,6,July
+Let's do some calendar math. Two months after June is,0,first_half,7,target,1,False,5,June,2,7,August
+Let's do some calendar math. Three months after June is,0,first_half,8,target,1,False,5,June,3,8,September
+Let's do some calendar math. Four months after June is,0,first_half,9,target,1,False,5,June,4,9,October
+Let's do some calendar math. Five months after June is,0,first_half,10,target,1,False,5,June,5,10,November
+Let's do some calendar math. Six months after June is,0,first_half,11,target,1,False,5,June,6,11,December
+Let's do some calendar math. Seven months after June is,1,first_half,0,target,1,False,5,June,7,0,January
+Let's do some calendar math. Eight months after June is,1,first_half,1,target,1,False,5,June,8,1,February
+Let's do some calendar math. Nine months after June is,1,first_half,2,target,1,False,5,June,9,2,March
+Let's do some calendar math. Ten months after June is,1,first_half,3,target,1,False,5,June,10,3,April
+Let's do some calendar math. Eleven months after June is,1,first_half,4,target,1,False,5,June,11,4,May
+Let's do some calendar math. Twelve months after June is,1,first_half,5,target,1,False,5,June,12,5,June
+Let's do some calendar math. One month after July is,0,first_half,7,target,1,False,6,July,1,7,August
+Let's do some calendar math. Two months after July is,0,first_half,8,target,1,False,6,July,2,8,September
+Let's do some calendar math. Three months after July is,0,first_half,9,target,1,False,6,July,3,9,October
+Let's do some calendar math. Four months after July is,0,first_half,10,target,1,False,6,July,4,10,November
+Let's do some calendar math. Five months after July is,0,first_half,11,target,1,False,6,July,5,11,December
+Let's do some calendar math. Six months after July is,1,first_half,0,target,1,False,6,July,6,0,January
+Let's do some calendar math. Seven months after July is,1,first_half,1,target,1,False,6,July,7,1,February
+Let's do some calendar math. Eight months after July is,1,first_half,2,target,1,False,6,July,8,2,March
+Let's do some calendar math. Nine months after July is,1,first_half,3,target,1,False,6,July,9,3,April
+Let's do some calendar math. Ten months after July is,1,first_half,4,target,1,False,6,July,10,4,May
+Let's do some calendar math. Eleven months after July is,1,first_half,5,target,1,False,6,July,11,5,June
+Let's do some calendar math. Twelve months after July is,0,first_half,6,target,1,False,6,July,12,6,July
+Let's do some calendar math. One month after August is,0,first_half,8,target,1,False,7,August,1,8,September
+Let's do some calendar math. Two months after August is,0,first_half,9,target,1,False,7,August,2,9,October
+Let's do some calendar math. Three months after August is,0,first_half,10,target,1,False,7,August,3,10,November
+Let's do some calendar math. Four months after August is,0,first_half,11,target,1,False,7,August,4,11,December
+Let's do some calendar math. Five months after August is,1,first_half,0,target,1,False,7,August,5,0,January
+Let's do some calendar math. Six months after August is,1,first_half,1,target,1,False,7,August,6,1,February
+Let's do some calendar math. Seven months after August is,1,first_half,2,target,1,False,7,August,7,2,March
+Let's do some calendar math. Eight months after August is,1,first_half,3,target,1,False,7,August,8,3,April
+Let's do some calendar math. Nine months after August is,1,first_half,4,target,1,False,7,August,9,4,May
+Let's do some calendar math. Ten months after August is,1,first_half,5,target,1,False,7,August,10,5,June
+Let's do some calendar math. Eleven months after August is,0,first_half,6,target,1,False,7,August,11,6,July
+Let's do some calendar math. Twelve months after August is,0,first_half,7,target,1,False,7,August,12,7,August
+Let's do some calendar math. One month after September is,0,first_half,9,target,1,False,8,September,1,9,October
+Let's do some calendar math. Two months after September is,0,first_half,10,target,1,False,8,September,2,10,November
+Let's do some calendar math. Three months after September is,0,first_half,11,target,1,False,8,September,3,11,December
+Let's do some calendar math. Four months after September is,1,first_half,0,target,1,False,8,September,4,0,January
+Let's do some calendar math. Five months after September is,1,first_half,1,target,1,False,8,September,5,1,February
+Let's do some calendar math. Six months after September is,1,first_half,2,target,1,False,8,September,6,2,March
+Let's do some calendar math. Seven months after September is,1,first_half,3,target,1,False,8,September,7,3,April
+Let's do some calendar math. Eight months after September is,1,first_half,4,target,1,False,8,September,8,4,May
+Let's do some calendar math. Nine months after September is,1,first_half,5,target,1,False,8,September,9,5,June
+Let's do some calendar math. Ten months after September is,0,first_half,6,target,1,False,8,September,10,6,July
+Let's do some calendar math. Eleven months after September is,0,first_half,7,target,1,False,8,September,11,7,August
+Let's do some calendar math. Twelve months after September is,0,first_half,8,target,1,False,8,September,12,8,September
+Let's do some calendar math. One month after October is,0,first_half,10,target,1,False,9,October,1,10,November
+Let's do some calendar math. Two months after October is,0,first_half,11,target,1,False,9,October,2,11,December
+Let's do some calendar math. Three months after October is,1,first_half,0,target,1,False,9,October,3,0,January
+Let's do some calendar math. Four months after October is,1,first_half,1,target,1,False,9,October,4,1,February
+Let's do some calendar math. Five months after October is,1,first_half,2,target,1,False,9,October,5,2,March
+Let's do some calendar math. Six months after October is,1,first_half,3,target,1,False,9,October,6,3,April
+Let's do some calendar math. Seven months after October is,1,first_half,4,target,1,False,9,October,7,4,May
+Let's do some calendar math. Eight months after October is,1,first_half,5,target,1,False,9,October,8,5,June
+Let's do some calendar math. Nine months after October is,0,first_half,6,target,1,False,9,October,9,6,July
+Let's do some calendar math. Ten months after October is,0,first_half,7,target,1,False,9,October,10,7,August
+Let's do some calendar math. Eleven months after October is,0,first_half,8,target,1,False,9,October,11,8,September
+Let's do some calendar math. Twelve months after October is,0,first_half,9,target,1,False,9,October,12,9,October
+Let's do some calendar math. One month after November is,0,first_half,11,target,1,False,10,November,1,11,December
+Let's do some calendar math. Two months after November is,1,first_half,0,target,1,False,10,November,2,0,January
+Let's do some calendar math. Three months after November is,1,first_half,1,target,1,False,10,November,3,1,February
+Let's do some calendar math. Four months after November is,1,first_half,2,target,1,False,10,November,4,2,March
+Let's do some calendar math. Five months after November is,1,first_half,3,target,1,False,10,November,5,3,April
+Let's do some calendar math. Six months after November is,1,first_half,4,target,1,False,10,November,6,4,May
+Let's do some calendar math. Seven months after November is,1,first_half,5,target,1,False,10,November,7,5,June
+Let's do some calendar math. Eight months after November is,0,first_half,6,target,1,False,10,November,8,6,July
+Let's do some calendar math. Nine months after November is,0,first_half,7,target,1,False,10,November,9,7,August
+Let's do some calendar math. Ten months after November is,0,first_half,8,target,1,False,10,November,10,8,September
+Let's do some calendar math. Eleven months after November is,0,first_half,9,target,1,False,10,November,11,9,October
+Let's do some calendar math. Twelve months after November is,0,first_half,10,target,1,False,10,November,12,10,November
+Let's do some calendar math. One month after December is,1,first_half,0,target,1,False,11,December,1,0,January
+Let's do some calendar math. Two months after December is,1,first_half,1,target,1,False,11,December,2,1,February
+Let's do some calendar math. Three months after December is,1,first_half,2,target,1,False,11,December,3,2,March
+Let's do some calendar math. Four months after December is,1,first_half,3,target,1,False,11,December,4,3,April
+Let's do some calendar math. Five months after December is,1,first_half,4,target,1,False,11,December,5,4,May
+Let's do some calendar math. Six months after December is,1,first_half,5,target,1,False,11,December,6,5,June
+Let's do some calendar math. Seven months after December is,0,first_half,6,target,1,False,11,December,7,6,July
+Let's do some calendar math. Eight months after December is,0,first_half,7,target,1,False,11,December,8,7,August
+Let's do some calendar math. Nine months after December is,0,first_half,8,target,1,False,11,December,9,8,September
+Let's do some calendar math. Ten months after December is,0,first_half,9,target,1,False,11,December,10,9,October
+Let's do some calendar math. Eleven months after December is,0,first_half,10,target,1,False,11,December,11,10,November
+Let's do some calendar math. Twelve months after December is,0,first_half,11,target,1,False,11,December,12,11,December
+Here is a calendar question. One month from January is,1,first_half,1,target,2,False,0,January,1,1,February
+Here is a calendar question. Two months from January is,1,first_half,2,target,2,False,0,January,2,2,March
+Here is a calendar question. Three months from January is,1,first_half,3,target,2,False,0,January,3,3,April
+Here is a calendar question. Four months from January is,1,first_half,4,target,2,False,0,January,4,4,May
+Here is a calendar question. Five months from January is,1,first_half,5,target,2,False,0,January,5,5,June
+Here is a calendar question. Six months from January is,0,first_half,6,target,2,False,0,January,6,6,July
+Here is a calendar question. Seven months from January is,0,first_half,7,target,2,False,0,January,7,7,August
+Here is a calendar question. Eight months from January is,0,first_half,8,target,2,False,0,January,8,8,September
+Here is a calendar question. Nine months from January is,0,first_half,9,target,2,False,0,January,9,9,October
+Here is a calendar question. Ten months from January is,0,first_half,10,target,2,False,0,January,10,10,November
+Here is a calendar question. Eleven months from January is,0,first_half,11,target,2,False,0,January,11,11,December
+Here is a calendar question. Twelve months from January is,1,first_half,0,target,2,False,0,January,12,0,January
+Here is a calendar question. One month from February is,1,first_half,2,target,2,False,1,February,1,2,March
+Here is a calendar question. Two months from February is,1,first_half,3,target,2,False,1,February,2,3,April
+Here is a calendar question. Three months from February is,1,first_half,4,target,2,False,1,February,3,4,May
+Here is a calendar question. Four months from February is,1,first_half,5,target,2,False,1,February,4,5,June
+Here is a calendar question. Five months from February is,0,first_half,6,target,2,False,1,February,5,6,July
+Here is a calendar question. Six months from February is,0,first_half,7,target,2,False,1,February,6,7,August
+Here is a calendar question. Seven months from February is,0,first_half,8,target,2,False,1,February,7,8,September
+Here is a calendar question. Eight months from February is,0,first_half,9,target,2,False,1,February,8,9,October
+Here is a calendar question. Nine months from February is,0,first_half,10,target,2,False,1,February,9,10,November
+Here is a calendar question. Ten months from February is,0,first_half,11,target,2,False,1,February,10,11,December
+Here is a calendar question. Eleven months from February is,1,first_half,0,target,2,False,1,February,11,0,January
+Here is a calendar question. Twelve months from February is,1,first_half,1,target,2,False,1,February,12,1,February
+Here is a calendar question. One month from March is,1,first_half,3,target,2,False,2,March,1,3,April
+Here is a calendar question. Two months from March is,1,first_half,4,target,2,False,2,March,2,4,May
+Here is a calendar question. Three months from March is,1,first_half,5,target,2,False,2,March,3,5,June
+Here is a calendar question. Four months from March is,0,first_half,6,target,2,False,2,March,4,6,July
+Here is a calendar question. Five months from March is,0,first_half,7,target,2,False,2,March,5,7,August
+Here is a calendar question. Six months from March is,0,first_half,8,target,2,False,2,March,6,8,September
+Here is a calendar question. Seven months from March is,0,first_half,9,target,2,False,2,March,7,9,October
+Here is a calendar question. Eight months from March is,0,first_half,10,target,2,False,2,March,8,10,November
+Here is a calendar question. Nine months from March is,0,first_half,11,target,2,False,2,March,9,11,December
+Here is a calendar question. Ten months from March is,1,first_half,0,target,2,False,2,March,10,0,January
+Here is a calendar question. Eleven months from March is,1,first_half,1,target,2,False,2,March,11,1,February
+Here is a calendar question. Twelve months from March is,1,first_half,2,target,2,False,2,March,12,2,March
+Here is a calendar question. One month from April is,1,first_half,4,target,2,False,3,April,1,4,May
+Here is a calendar question. Two months from April is,1,first_half,5,target,2,False,3,April,2,5,June
+Here is a calendar question. Three months from April is,0,first_half,6,target,2,False,3,April,3,6,July
+Here is a calendar question. Four months from April is,0,first_half,7,target,2,False,3,April,4,7,August
+Here is a calendar question. Five months from April is,0,first_half,8,target,2,False,3,April,5,8,September
+Here is a calendar question. Six months from April is,0,first_half,9,target,2,False,3,April,6,9,October
+Here is a calendar question. Seven months from April is,0,first_half,10,target,2,False,3,April,7,10,November
+Here is a calendar question. Eight months from April is,0,first_half,11,target,2,False,3,April,8,11,December
+Here is a calendar question. Nine months from April is,1,first_half,0,target,2,False,3,April,9,0,January
+Here is a calendar question. Ten months from April is,1,first_half,1,target,2,False,3,April,10,1,February
+Here is a calendar question. Eleven months from April is,1,first_half,2,target,2,False,3,April,11,2,March
+Here is a calendar question. Twelve months from April is,1,first_half,3,target,2,False,3,April,12,3,April
+Here is a calendar question. One month from May is,1,first_half,5,target,2,False,4,May,1,5,June
+Here is a calendar question. Two months from May is,0,first_half,6,target,2,False,4,May,2,6,July
+Here is a calendar question. Three months from May is,0,first_half,7,target,2,False,4,May,3,7,August
+Here is a calendar question. Four months from May is,0,first_half,8,target,2,False,4,May,4,8,September
+Here is a calendar question. Five months from May is,0,first_half,9,target,2,False,4,May,5,9,October
+Here is a calendar question. Six months from May is,0,first_half,10,target,2,False,4,May,6,10,November
+Here is a calendar question. Seven months from May is,0,first_half,11,target,2,False,4,May,7,11,December
+Here is a calendar question. Eight months from May is,1,first_half,0,target,2,False,4,May,8,0,January
+Here is a calendar question. Nine months from May is,1,first_half,1,target,2,False,4,May,9,1,February
+Here is a calendar question. Ten months from May is,1,first_half,2,target,2,False,4,May,10,2,March
+Here is a calendar question. Eleven months from May is,1,first_half,3,target,2,False,4,May,11,3,April
+Here is a calendar question. Twelve months from May is,1,first_half,4,target,2,False,4,May,12,4,May
+Here is a calendar question. One month from June is,0,first_half,6,target,2,False,5,June,1,6,July
+Here is a calendar question. Two months from June is,0,first_half,7,target,2,False,5,June,2,7,August
+Here is a calendar question. Three months from June is,0,first_half,8,target,2,False,5,June,3,8,September
+Here is a calendar question. Four months from June is,0,first_half,9,target,2,False,5,June,4,9,October
+Here is a calendar question. Five months from June is,0,first_half,10,target,2,False,5,June,5,10,November
+Here is a calendar question. Six months from June is,0,first_half,11,target,2,False,5,June,6,11,December
+Here is a calendar question. Seven months from June is,1,first_half,0,target,2,False,5,June,7,0,January
+Here is a calendar question. Eight months from June is,1,first_half,1,target,2,False,5,June,8,1,February
+Here is a calendar question. Nine months from June is,1,first_half,2,target,2,False,5,June,9,2,March
+Here is a calendar question. Ten months from June is,1,first_half,3,target,2,False,5,June,10,3,April
+Here is a calendar question. Eleven months from June is,1,first_half,4,target,2,False,5,June,11,4,May
+Here is a calendar question. Twelve months from June is,1,first_half,5,target,2,False,5,June,12,5,June
+Here is a calendar question. One month from July is,0,first_half,7,target,2,False,6,July,1,7,August
+Here is a calendar question. Two months from July is,0,first_half,8,target,2,False,6,July,2,8,September
+Here is a calendar question. Three months from July is,0,first_half,9,target,2,False,6,July,3,9,October
+Here is a calendar question. Four months from July is,0,first_half,10,target,2,False,6,July,4,10,November
+Here is a calendar question. Five months from July is,0,first_half,11,target,2,False,6,July,5,11,December
+Here is a calendar question. Six months from July is,1,first_half,0,target,2,False,6,July,6,0,January
+Here is a calendar question. Seven months from July is,1,first_half,1,target,2,False,6,July,7,1,February
+Here is a calendar question. Eight months from July is,1,first_half,2,target,2,False,6,July,8,2,March
+Here is a calendar question. Nine months from July is,1,first_half,3,target,2,False,6,July,9,3,April
+Here is a calendar question. Ten months from July is,1,first_half,4,target,2,False,6,July,10,4,May
+Here is a calendar question. Eleven months from July is,1,first_half,5,target,2,False,6,July,11,5,June
+Here is a calendar question. Twelve months from July is,0,first_half,6,target,2,False,6,July,12,6,July
+Here is a calendar question. One month from August is,0,first_half,8,target,2,False,7,August,1,8,September
+Here is a calendar question. Two months from August is,0,first_half,9,target,2,False,7,August,2,9,October
+Here is a calendar question. Three months from August is,0,first_half,10,target,2,False,7,August,3,10,November
+Here is a calendar question. Four months from August is,0,first_half,11,target,2,False,7,August,4,11,December
+Here is a calendar question. Five months from August is,1,first_half,0,target,2,False,7,August,5,0,January
+Here is a calendar question. Six months from August is,1,first_half,1,target,2,False,7,August,6,1,February
+Here is a calendar question. Seven months from August is,1,first_half,2,target,2,False,7,August,7,2,March
+Here is a calendar question. Eight months from August is,1,first_half,3,target,2,False,7,August,8,3,April
+Here is a calendar question. Nine months from August is,1,first_half,4,target,2,False,7,August,9,4,May
+Here is a calendar question. Ten months from August is,1,first_half,5,target,2,False,7,August,10,5,June
+Here is a calendar question. Eleven months from August is,0,first_half,6,target,2,False,7,August,11,6,July
+Here is a calendar question. Twelve months from August is,0,first_half,7,target,2,False,7,August,12,7,August
+Here is a calendar question. One month from September is,0,first_half,9,target,2,False,8,September,1,9,October
+Here is a calendar question. Two months from September is,0,first_half,10,target,2,False,8,September,2,10,November
+Here is a calendar question. Three months from September is,0,first_half,11,target,2,False,8,September,3,11,December
+Here is a calendar question. Four months from September is,1,first_half,0,target,2,False,8,September,4,0,January
+Here is a calendar question. Five months from September is,1,first_half,1,target,2,False,8,September,5,1,February
+Here is a calendar question. Six months from September is,1,first_half,2,target,2,False,8,September,6,2,March
+Here is a calendar question. Seven months from September is,1,first_half,3,target,2,False,8,September,7,3,April
+Here is a calendar question. Eight months from September is,1,first_half,4,target,2,False,8,September,8,4,May
+Here is a calendar question. Nine months from September is,1,first_half,5,target,2,False,8,September,9,5,June
+Here is a calendar question. Ten months from September is,0,first_half,6,target,2,False,8,September,10,6,July
+Here is a calendar question. Eleven months from September is,0,first_half,7,target,2,False,8,September,11,7,August
+Here is a calendar question. Twelve months from September is,0,first_half,8,target,2,False,8,September,12,8,September
+Here is a calendar question. One month from October is,0,first_half,10,target,2,False,9,October,1,10,November
+Here is a calendar question. Two months from October is,0,first_half,11,target,2,False,9,October,2,11,December
+Here is a calendar question. Three months from October is,1,first_half,0,target,2,False,9,October,3,0,January
+Here is a calendar question. Four months from October is,1,first_half,1,target,2,False,9,October,4,1,February
+Here is a calendar question. Five months from October is,1,first_half,2,target,2,False,9,October,5,2,March
+Here is a calendar question. Six months from October is,1,first_half,3,target,2,False,9,October,6,3,April
+Here is a calendar question. Seven months from October is,1,first_half,4,target,2,False,9,October,7,4,May
+Here is a calendar question. Eight months from October is,1,first_half,5,target,2,False,9,October,8,5,June
+Here is a calendar question. Nine months from October is,0,first_half,6,target,2,False,9,October,9,6,July
+Here is a calendar question. Ten months from October is,0,first_half,7,target,2,False,9,October,10,7,August
+Here is a calendar question. Eleven months from October is,0,first_half,8,target,2,False,9,October,11,8,September
+Here is a calendar question. Twelve months from October is,0,first_half,9,target,2,False,9,October,12,9,October
+Here is a calendar question. One month from November is,0,first_half,11,target,2,False,10,November,1,11,December
+Here is a calendar question. Two months from November is,1,first_half,0,target,2,False,10,November,2,0,January
+Here is a calendar question. Three months from November is,1,first_half,1,target,2,False,10,November,3,1,February
+Here is a calendar question. Four months from November is,1,first_half,2,target,2,False,10,November,4,2,March
+Here is a calendar question. Five months from November is,1,first_half,3,target,2,False,10,November,5,3,April
+Here is a calendar question. Six months from November is,1,first_half,4,target,2,False,10,November,6,4,May
+Here is a calendar question. Seven months from November is,1,first_half,5,target,2,False,10,November,7,5,June
+Here is a calendar question. Eight months from November is,0,first_half,6,target,2,False,10,November,8,6,July
+Here is a calendar question. Nine months from November is,0,first_half,7,target,2,False,10,November,9,7,August
+Here is a calendar question. Ten months from November is,0,first_half,8,target,2,False,10,November,10,8,September
+Here is a calendar question. Eleven months from November is,0,first_half,9,target,2,False,10,November,11,9,October
+Here is a calendar question. Twelve months from November is,0,first_half,10,target,2,False,10,November,12,10,November
+Here is a calendar question. One month from December is,1,first_half,0,target,2,False,11,December,1,0,January
+Here is a calendar question. Two months from December is,1,first_half,1,target,2,False,11,December,2,1,February
+Here is a calendar question. Three months from December is,1,first_half,2,target,2,False,11,December,3,2,March
+Here is a calendar question. Four months from December is,1,first_half,3,target,2,False,11,December,4,3,April
+Here is a calendar question. Five months from December is,1,first_half,4,target,2,False,11,December,5,4,May
+Here is a calendar question. Six months from December is,1,first_half,5,target,2,False,11,December,6,5,June
+Here is a calendar question. Seven months from December is,0,first_half,6,target,2,False,11,December,7,6,July
+Here is a calendar question. Eight months from December is,0,first_half,7,target,2,False,11,December,8,7,August
+Here is a calendar question. Nine months from December is,0,first_half,8,target,2,False,11,December,9,8,September
+Here is a calendar question. Ten months from December is,0,first_half,9,target,2,False,11,December,10,9,October
+Here is a calendar question. Eleven months from December is,0,first_half,10,target,2,False,11,December,11,10,November
+Here is a calendar question. Twelve months from December is,0,first_half,11,target,2,False,11,December,12,11,December
+Calendar arithmetic: One month from January is,1,first_half,1,target,3,False,0,January,1,1,February
+Calendar arithmetic: Two months from January is,1,first_half,2,target,3,False,0,January,2,2,March
+Calendar arithmetic: Three months from January is,1,first_half,3,target,3,False,0,January,3,3,April
+Calendar arithmetic: Four months from January is,1,first_half,4,target,3,False,0,January,4,4,May
+Calendar arithmetic: Five months from January is,1,first_half,5,target,3,False,0,January,5,5,June
+Calendar arithmetic: Six months from January is,0,first_half,6,target,3,False,0,January,6,6,July
+Calendar arithmetic: Seven months from January is,0,first_half,7,target,3,False,0,January,7,7,August
+Calendar arithmetic: Eight months from January is,0,first_half,8,target,3,False,0,January,8,8,September
+Calendar arithmetic: Nine months from January is,0,first_half,9,target,3,False,0,January,9,9,October
+Calendar arithmetic: Ten months from January is,0,first_half,10,target,3,False,0,January,10,10,November
+Calendar arithmetic: Eleven months from January is,0,first_half,11,target,3,False,0,January,11,11,December
+Calendar arithmetic: Twelve months from January is,1,first_half,0,target,3,False,0,January,12,0,January
+Calendar arithmetic: One month from February is,1,first_half,2,target,3,False,1,February,1,2,March
+Calendar arithmetic: Two months from February is,1,first_half,3,target,3,False,1,February,2,3,April
+Calendar arithmetic: Three months from February is,1,first_half,4,target,3,False,1,February,3,4,May
+Calendar arithmetic: Four months from February is,1,first_half,5,target,3,False,1,February,4,5,June
+Calendar arithmetic: Five months from February is,0,first_half,6,target,3,False,1,February,5,6,July
+Calendar arithmetic: Six months from February is,0,first_half,7,target,3,False,1,February,6,7,August
+Calendar arithmetic: Seven months from February is,0,first_half,8,target,3,False,1,February,7,8,September
+Calendar arithmetic: Eight months from February is,0,first_half,9,target,3,False,1,February,8,9,October
+Calendar arithmetic: Nine months from February is,0,first_half,10,target,3,False,1,February,9,10,November
+Calendar arithmetic: Ten months from February is,0,first_half,11,target,3,False,1,February,10,11,December
+Calendar arithmetic: Eleven months from February is,1,first_half,0,target,3,False,1,February,11,0,January
+Calendar arithmetic: Twelve months from February is,1,first_half,1,target,3,False,1,February,12,1,February
+Calendar arithmetic: One month from March is,1,first_half,3,target,3,False,2,March,1,3,April
+Calendar arithmetic: Two months from March is,1,first_half,4,target,3,False,2,March,2,4,May
+Calendar arithmetic: Three months from March is,1,first_half,5,target,3,False,2,March,3,5,June
+Calendar arithmetic: Four months from March is,0,first_half,6,target,3,False,2,March,4,6,July
+Calendar arithmetic: Five months from March is,0,first_half,7,target,3,False,2,March,5,7,August
+Calendar arithmetic: Six months from March is,0,first_half,8,target,3,False,2,March,6,8,September
+Calendar arithmetic: Seven months from March is,0,first_half,9,target,3,False,2,March,7,9,October
+Calendar arithmetic: Eight months from March is,0,first_half,10,target,3,False,2,March,8,10,November
+Calendar arithmetic: Nine months from March is,0,first_half,11,target,3,False,2,March,9,11,December
+Calendar arithmetic: Ten months from March is,1,first_half,0,target,3,False,2,March,10,0,January
+Calendar arithmetic: Eleven months from March is,1,first_half,1,target,3,False,2,March,11,1,February
+Calendar arithmetic: Twelve months from March is,1,first_half,2,target,3,False,2,March,12,2,March
+Calendar arithmetic: One month from April is,1,first_half,4,target,3,False,3,April,1,4,May
+Calendar arithmetic: Two months from April is,1,first_half,5,target,3,False,3,April,2,5,June
+Calendar arithmetic: Three months from April is,0,first_half,6,target,3,False,3,April,3,6,July
+Calendar arithmetic: Four months from April is,0,first_half,7,target,3,False,3,April,4,7,August
+Calendar arithmetic: Five months from April is,0,first_half,8,target,3,False,3,April,5,8,September
+Calendar arithmetic: Six months from April is,0,first_half,9,target,3,False,3,April,6,9,October
+Calendar arithmetic: Seven months from April is,0,first_half,10,target,3,False,3,April,7,10,November
+Calendar arithmetic: Eight months from April is,0,first_half,11,target,3,False,3,April,8,11,December
+Calendar arithmetic: Nine months from April is,1,first_half,0,target,3,False,3,April,9,0,January
+Calendar arithmetic: Ten months from April is,1,first_half,1,target,3,False,3,April,10,1,February
+Calendar arithmetic: Eleven months from April is,1,first_half,2,target,3,False,3,April,11,2,March
+Calendar arithmetic: Twelve months from April is,1,first_half,3,target,3,False,3,April,12,3,April
+Calendar arithmetic: One month from May is,1,first_half,5,target,3,False,4,May,1,5,June
+Calendar arithmetic: Two months from May is,0,first_half,6,target,3,False,4,May,2,6,July
+Calendar arithmetic: Three months from May is,0,first_half,7,target,3,False,4,May,3,7,August
+Calendar arithmetic: Four months from May is,0,first_half,8,target,3,False,4,May,4,8,September
+Calendar arithmetic: Five months from May is,0,first_half,9,target,3,False,4,May,5,9,October
+Calendar arithmetic: Six months from May is,0,first_half,10,target,3,False,4,May,6,10,November
+Calendar arithmetic: Seven months from May is,0,first_half,11,target,3,False,4,May,7,11,December
+Calendar arithmetic: Eight months from May is,1,first_half,0,target,3,False,4,May,8,0,January
+Calendar arithmetic: Nine months from May is,1,first_half,1,target,3,False,4,May,9,1,February
+Calendar arithmetic: Ten months from May is,1,first_half,2,target,3,False,4,May,10,2,March
+Calendar arithmetic: Eleven months from May is,1,first_half,3,target,3,False,4,May,11,3,April
+Calendar arithmetic: Twelve months from May is,1,first_half,4,target,3,False,4,May,12,4,May
+Calendar arithmetic: One month from June is,0,first_half,6,target,3,False,5,June,1,6,July
+Calendar arithmetic: Two months from June is,0,first_half,7,target,3,False,5,June,2,7,August
+Calendar arithmetic: Three months from June is,0,first_half,8,target,3,False,5,June,3,8,September
+Calendar arithmetic: Four months from June is,0,first_half,9,target,3,False,5,June,4,9,October
+Calendar arithmetic: Five months from June is,0,first_half,10,target,3,False,5,June,5,10,November
+Calendar arithmetic: Six months from June is,0,first_half,11,target,3,False,5,June,6,11,December
+Calendar arithmetic: Seven months from June is,1,first_half,0,target,3,False,5,June,7,0,January
+Calendar arithmetic: Eight months from June is,1,first_half,1,target,3,False,5,June,8,1,February
+Calendar arithmetic: Nine months from June is,1,first_half,2,target,3,False,5,June,9,2,March
+Calendar arithmetic: Ten months from June is,1,first_half,3,target,3,False,5,June,10,3,April
+Calendar arithmetic: Eleven months from June is,1,first_half,4,target,3,False,5,June,11,4,May
+Calendar arithmetic: Twelve months from June is,1,first_half,5,target,3,False,5,June,12,5,June
+Calendar arithmetic: One month from July is,0,first_half,7,target,3,False,6,July,1,7,August
+Calendar arithmetic: Two months from July is,0,first_half,8,target,3,False,6,July,2,8,September
+Calendar arithmetic: Three months from July is,0,first_half,9,target,3,False,6,July,3,9,October
+Calendar arithmetic: Four months from July is,0,first_half,10,target,3,False,6,July,4,10,November
+Calendar arithmetic: Five months from July is,0,first_half,11,target,3,False,6,July,5,11,December
+Calendar arithmetic: Six months from July is,1,first_half,0,target,3,False,6,July,6,0,January
+Calendar arithmetic: Seven months from July is,1,first_half,1,target,3,False,6,July,7,1,February
+Calendar arithmetic: Eight months from July is,1,first_half,2,target,3,False,6,July,8,2,March
+Calendar arithmetic: Nine months from July is,1,first_half,3,target,3,False,6,July,9,3,April
+Calendar arithmetic: Ten months from July is,1,first_half,4,target,3,False,6,July,10,4,May
+Calendar arithmetic: Eleven months from July is,1,first_half,5,target,3,False,6,July,11,5,June
+Calendar arithmetic: Twelve months from July is,0,first_half,6,target,3,False,6,July,12,6,July
+Calendar arithmetic: One month from August is,0,first_half,8,target,3,False,7,August,1,8,September
+Calendar arithmetic: Two months from August is,0,first_half,9,target,3,False,7,August,2,9,October
+Calendar arithmetic: Three months from August is,0,first_half,10,target,3,False,7,August,3,10,November
+Calendar arithmetic: Four months from August is,0,first_half,11,target,3,False,7,August,4,11,December
+Calendar arithmetic: Five months from August is,1,first_half,0,target,3,False,7,August,5,0,January
+Calendar arithmetic: Six months from August is,1,first_half,1,target,3,False,7,August,6,1,February
+Calendar arithmetic: Seven months from August is,1,first_half,2,target,3,False,7,August,7,2,March
+Calendar arithmetic: Eight months from August is,1,first_half,3,target,3,False,7,August,8,3,April
+Calendar arithmetic: Nine months from August is,1,first_half,4,target,3,False,7,August,9,4,May
+Calendar arithmetic: Ten months from August is,1,first_half,5,target,3,False,7,August,10,5,June
+Calendar arithmetic: Eleven months from August is,0,first_half,6,target,3,False,7,August,11,6,July
+Calendar arithmetic: Twelve months from August is,0,first_half,7,target,3,False,7,August,12,7,August
+Calendar arithmetic: One month from September is,0,first_half,9,target,3,False,8,September,1,9,October
+Calendar arithmetic: Two months from September is,0,first_half,10,target,3,False,8,September,2,10,November
+Calendar arithmetic: Three months from September is,0,first_half,11,target,3,False,8,September,3,11,December
+Calendar arithmetic: Four months from September is,1,first_half,0,target,3,False,8,September,4,0,January
+Calendar arithmetic: Five months from September is,1,first_half,1,target,3,False,8,September,5,1,February
+Calendar arithmetic: Six months from September is,1,first_half,2,target,3,False,8,September,6,2,March
+Calendar arithmetic: Seven months from September is,1,first_half,3,target,3,False,8,September,7,3,April
+Calendar arithmetic: Eight months from September is,1,first_half,4,target,3,False,8,September,8,4,May
+Calendar arithmetic: Nine months from September is,1,first_half,5,target,3,False,8,September,9,5,June
+Calendar arithmetic: Ten months from September is,0,first_half,6,target,3,False,8,September,10,6,July
+Calendar arithmetic: Eleven months from September is,0,first_half,7,target,3,False,8,September,11,7,August
+Calendar arithmetic: Twelve months from September is,0,first_half,8,target,3,False,8,September,12,8,September
+Calendar arithmetic: One month from October is,0,first_half,10,target,3,False,9,October,1,10,November
+Calendar arithmetic: Two months from October is,0,first_half,11,target,3,False,9,October,2,11,December
+Calendar arithmetic: Three months from October is,1,first_half,0,target,3,False,9,October,3,0,January
+Calendar arithmetic: Four months from October is,1,first_half,1,target,3,False,9,October,4,1,February
+Calendar arithmetic: Five months from October is,1,first_half,2,target,3,False,9,October,5,2,March
+Calendar arithmetic: Six months from October is,1,first_half,3,target,3,False,9,October,6,3,April
+Calendar arithmetic: Seven months from October is,1,first_half,4,target,3,False,9,October,7,4,May
+Calendar arithmetic: Eight months from October is,1,first_half,5,target,3,False,9,October,8,5,June
+Calendar arithmetic: Nine months from October is,0,first_half,6,target,3,False,9,October,9,6,July
+Calendar arithmetic: Ten months from October is,0,first_half,7,target,3,False,9,October,10,7,August
+Calendar arithmetic: Eleven months from October is,0,first_half,8,target,3,False,9,October,11,8,September
+Calendar arithmetic: Twelve months from October is,0,first_half,9,target,3,False,9,October,12,9,October
+Calendar arithmetic: One month from November is,0,first_half,11,target,3,False,10,November,1,11,December
+Calendar arithmetic: Two months from November is,1,first_half,0,target,3,False,10,November,2,0,January
+Calendar arithmetic: Three months from November is,1,first_half,1,target,3,False,10,November,3,1,February
+Calendar arithmetic: Four months from November is,1,first_half,2,target,3,False,10,November,4,2,March
+Calendar arithmetic: Five months from November is,1,first_half,3,target,3,False,10,November,5,3,April
+Calendar arithmetic: Six months from November is,1,first_half,4,target,3,False,10,November,6,4,May
+Calendar arithmetic: Seven months from November is,1,first_half,5,target,3,False,10,November,7,5,June
+Calendar arithmetic: Eight months from November is,0,first_half,6,target,3,False,10,November,8,6,July
+Calendar arithmetic: Nine months from November is,0,first_half,7,target,3,False,10,November,9,7,August
+Calendar arithmetic: Ten months from November is,0,first_half,8,target,3,False,10,November,10,8,September
+Calendar arithmetic: Eleven months from November is,0,first_half,9,target,3,False,10,November,11,9,October
+Calendar arithmetic: Twelve months from November is,0,first_half,10,target,3,False,10,November,12,10,November
+Calendar arithmetic: One month from December is,1,first_half,0,target,3,False,11,December,1,0,January
+Calendar arithmetic: Two months from December is,1,first_half,1,target,3,False,11,December,2,1,February
+Calendar arithmetic: Three months from December is,1,first_half,2,target,3,False,11,December,3,2,March
+Calendar arithmetic: Four months from December is,1,first_half,3,target,3,False,11,December,4,3,April
+Calendar arithmetic: Five months from December is,1,first_half,4,target,3,False,11,December,5,4,May
+Calendar arithmetic: Six months from December is,1,first_half,5,target,3,False,11,December,6,5,June
+Calendar arithmetic: Seven months from December is,0,first_half,6,target,3,False,11,December,7,6,July
+Calendar arithmetic: Eight months from December is,0,first_half,7,target,3,False,11,December,8,7,August
+Calendar arithmetic: Nine months from December is,0,first_half,8,target,3,False,11,December,9,8,September
+Calendar arithmetic: Ten months from December is,0,first_half,9,target,3,False,11,December,10,9,October
+Calendar arithmetic: Eleven months from December is,0,first_half,10,target,3,False,11,December,11,10,November
+Calendar arithmetic: Twelve months from December is,0,first_half,11,target,3,False,11,December,12,11,December
+"Let's count months. Starting in January, one month later it is",1,first_half,1,target,4,False,0,January,1,1,February
+"Let's count months. Starting in January, two months later it is",1,first_half,2,target,4,False,0,January,2,2,March
+"Let's count months. Starting in January, three months later it is",1,first_half,3,target,4,False,0,January,3,3,April
+"Let's count months. Starting in January, four months later it is",1,first_half,4,target,4,False,0,January,4,4,May
+"Let's count months. Starting in January, five months later it is",1,first_half,5,target,4,False,0,January,5,5,June
+"Let's count months. Starting in January, six months later it is",0,first_half,6,target,4,False,0,January,6,6,July
+"Let's count months. Starting in January, seven months later it is",0,first_half,7,target,4,False,0,January,7,7,August
+"Let's count months. Starting in January, eight months later it is",0,first_half,8,target,4,False,0,January,8,8,September
+"Let's count months. Starting in January, nine months later it is",0,first_half,9,target,4,False,0,January,9,9,October
+"Let's count months. Starting in January, ten months later it is",0,first_half,10,target,4,False,0,January,10,10,November
+"Let's count months. Starting in January, eleven months later it is",0,first_half,11,target,4,False,0,January,11,11,December
+"Let's count months. Starting in January, twelve months later it is",1,first_half,0,target,4,False,0,January,12,0,January
+"Let's count months. Starting in February, one month later it is",1,first_half,2,target,4,False,1,February,1,2,March
+"Let's count months. Starting in February, two months later it is",1,first_half,3,target,4,False,1,February,2,3,April
+"Let's count months. Starting in February, three months later it is",1,first_half,4,target,4,False,1,February,3,4,May
+"Let's count months. Starting in February, four months later it is",1,first_half,5,target,4,False,1,February,4,5,June
+"Let's count months. Starting in February, five months later it is",0,first_half,6,target,4,False,1,February,5,6,July
+"Let's count months. Starting in February, six months later it is",0,first_half,7,target,4,False,1,February,6,7,August
+"Let's count months. Starting in February, seven months later it is",0,first_half,8,target,4,False,1,February,7,8,September
+"Let's count months. Starting in February, eight months later it is",0,first_half,9,target,4,False,1,February,8,9,October
+"Let's count months. Starting in February, nine months later it is",0,first_half,10,target,4,False,1,February,9,10,November
+"Let's count months. Starting in February, ten months later it is",0,first_half,11,target,4,False,1,February,10,11,December
+"Let's count months. Starting in February, eleven months later it is",1,first_half,0,target,4,False,1,February,11,0,January
+"Let's count months. Starting in February, twelve months later it is",1,first_half,1,target,4,False,1,February,12,1,February
+"Let's count months. Starting in March, one month later it is",1,first_half,3,target,4,False,2,March,1,3,April
+"Let's count months. Starting in March, two months later it is",1,first_half,4,target,4,False,2,March,2,4,May
+"Let's count months. Starting in March, three months later it is",1,first_half,5,target,4,False,2,March,3,5,June
+"Let's count months. Starting in March, four months later it is",0,first_half,6,target,4,False,2,March,4,6,July
+"Let's count months. Starting in March, five months later it is",0,first_half,7,target,4,False,2,March,5,7,August
+"Let's count months. Starting in March, six months later it is",0,first_half,8,target,4,False,2,March,6,8,September
+"Let's count months. Starting in March, seven months later it is",0,first_half,9,target,4,False,2,March,7,9,October
+"Let's count months. Starting in March, eight months later it is",0,first_half,10,target,4,False,2,March,8,10,November
+"Let's count months. Starting in March, nine months later it is",0,first_half,11,target,4,False,2,March,9,11,December
+"Let's count months. Starting in March, ten months later it is",1,first_half,0,target,4,False,2,March,10,0,January
+"Let's count months. Starting in March, eleven months later it is",1,first_half,1,target,4,False,2,March,11,1,February
+"Let's count months. Starting in March, twelve months later it is",1,first_half,2,target,4,False,2,March,12,2,March
+"Let's count months. Starting in April, one month later it is",1,first_half,4,target,4,False,3,April,1,4,May
+"Let's count months. Starting in April, two months later it is",1,first_half,5,target,4,False,3,April,2,5,June
+"Let's count months. Starting in April, three months later it is",0,first_half,6,target,4,False,3,April,3,6,July
+"Let's count months. Starting in April, four months later it is",0,first_half,7,target,4,False,3,April,4,7,August
+"Let's count months. Starting in April, five months later it is",0,first_half,8,target,4,False,3,April,5,8,September
+"Let's count months. Starting in April, six months later it is",0,first_half,9,target,4,False,3,April,6,9,October
+"Let's count months. Starting in April, seven months later it is",0,first_half,10,target,4,False,3,April,7,10,November
+"Let's count months. Starting in April, eight months later it is",0,first_half,11,target,4,False,3,April,8,11,December
+"Let's count months. Starting in April, nine months later it is",1,first_half,0,target,4,False,3,April,9,0,January
+"Let's count months. Starting in April, ten months later it is",1,first_half,1,target,4,False,3,April,10,1,February
+"Let's count months. Starting in April, eleven months later it is",1,first_half,2,target,4,False,3,April,11,2,March
+"Let's count months. Starting in April, twelve months later it is",1,first_half,3,target,4,False,3,April,12,3,April
+"Let's count months. Starting in May, one month later it is",1,first_half,5,target,4,False,4,May,1,5,June
+"Let's count months. Starting in May, two months later it is",0,first_half,6,target,4,False,4,May,2,6,July
+"Let's count months. Starting in May, three months later it is",0,first_half,7,target,4,False,4,May,3,7,August
+"Let's count months. Starting in May, four months later it is",0,first_half,8,target,4,False,4,May,4,8,September
+"Let's count months. Starting in May, five months later it is",0,first_half,9,target,4,False,4,May,5,9,October
+"Let's count months. Starting in May, six months later it is",0,first_half,10,target,4,False,4,May,6,10,November
+"Let's count months. Starting in May, seven months later it is",0,first_half,11,target,4,False,4,May,7,11,December
+"Let's count months. Starting in May, eight months later it is",1,first_half,0,target,4,False,4,May,8,0,January
+"Let's count months. Starting in May, nine months later it is",1,first_half,1,target,4,False,4,May,9,1,February
+"Let's count months. Starting in May, ten months later it is",1,first_half,2,target,4,False,4,May,10,2,March
+"Let's count months. Starting in May, eleven months later it is",1,first_half,3,target,4,False,4,May,11,3,April
+"Let's count months. Starting in May, twelve months later it is",1,first_half,4,target,4,False,4,May,12,4,May
+"Let's count months. Starting in June, one month later it is",0,first_half,6,target,4,False,5,June,1,6,July
+"Let's count months. Starting in June, two months later it is",0,first_half,7,target,4,False,5,June,2,7,August
+"Let's count months. Starting in June, three months later it is",0,first_half,8,target,4,False,5,June,3,8,September
+"Let's count months. Starting in June, four months later it is",0,first_half,9,target,4,False,5,June,4,9,October
+"Let's count months. Starting in June, five months later it is",0,first_half,10,target,4,False,5,June,5,10,November
+"Let's count months. Starting in June, six months later it is",0,first_half,11,target,4,False,5,June,6,11,December
+"Let's count months. Starting in June, seven months later it is",1,first_half,0,target,4,False,5,June,7,0,January
+"Let's count months. Starting in June, eight months later it is",1,first_half,1,target,4,False,5,June,8,1,February
+"Let's count months. Starting in June, nine months later it is",1,first_half,2,target,4,False,5,June,9,2,March
+"Let's count months. Starting in June, ten months later it is",1,first_half,3,target,4,False,5,June,10,3,April
+"Let's count months. Starting in June, eleven months later it is",1,first_half,4,target,4,False,5,June,11,4,May
+"Let's count months. Starting in June, twelve months later it is",1,first_half,5,target,4,False,5,June,12,5,June
+"Let's count months. Starting in July, one month later it is",0,first_half,7,target,4,False,6,July,1,7,August
+"Let's count months. Starting in July, two months later it is",0,first_half,8,target,4,False,6,July,2,8,September
+"Let's count months. Starting in July, three months later it is",0,first_half,9,target,4,False,6,July,3,9,October
+"Let's count months. Starting in July, four months later it is",0,first_half,10,target,4,False,6,July,4,10,November
+"Let's count months. Starting in July, five months later it is",0,first_half,11,target,4,False,6,July,5,11,December
+"Let's count months. Starting in July, six months later it is",1,first_half,0,target,4,False,6,July,6,0,January
+"Let's count months. Starting in July, seven months later it is",1,first_half,1,target,4,False,6,July,7,1,February
+"Let's count months. Starting in July, eight months later it is",1,first_half,2,target,4,False,6,July,8,2,March
+"Let's count months. Starting in July, nine months later it is",1,first_half,3,target,4,False,6,July,9,3,April
+"Let's count months. Starting in July, ten months later it is",1,first_half,4,target,4,False,6,July,10,4,May
+"Let's count months. Starting in July, eleven months later it is",1,first_half,5,target,4,False,6,July,11,5,June
+"Let's count months. Starting in July, twelve months later it is",0,first_half,6,target,4,False,6,July,12,6,July
+"Let's count months. Starting in August, one month later it is",0,first_half,8,target,4,False,7,August,1,8,September
+"Let's count months. Starting in August, two months later it is",0,first_half,9,target,4,False,7,August,2,9,October
+"Let's count months. Starting in August, three months later it is",0,first_half,10,target,4,False,7,August,3,10,November
+"Let's count months. Starting in August, four months later it is",0,first_half,11,target,4,False,7,August,4,11,December
+"Let's count months. Starting in August, five months later it is",1,first_half,0,target,4,False,7,August,5,0,January
+"Let's count months. Starting in August, six months later it is",1,first_half,1,target,4,False,7,August,6,1,February
+"Let's count months. Starting in August, seven months later it is",1,first_half,2,target,4,False,7,August,7,2,March
+"Let's count months. Starting in August, eight months later it is",1,first_half,3,target,4,False,7,August,8,3,April
+"Let's count months. Starting in August, nine months later it is",1,first_half,4,target,4,False,7,August,9,4,May
+"Let's count months. Starting in August, ten months later it is",1,first_half,5,target,4,False,7,August,10,5,June
+"Let's count months. Starting in August, eleven months later it is",0,first_half,6,target,4,False,7,August,11,6,July
+"Let's count months. Starting in August, twelve months later it is",0,first_half,7,target,4,False,7,August,12,7,August
+"Let's count months. Starting in September, one month later it is",0,first_half,9,target,4,False,8,September,1,9,October
+"Let's count months. Starting in September, two months later it is",0,first_half,10,target,4,False,8,September,2,10,November
+"Let's count months. Starting in September, three months later it is",0,first_half,11,target,4,False,8,September,3,11,December
+"Let's count months. Starting in September, four months later it is",1,first_half,0,target,4,False,8,September,4,0,January
+"Let's count months. Starting in September, five months later it is",1,first_half,1,target,4,False,8,September,5,1,February
+"Let's count months. Starting in September, six months later it is",1,first_half,2,target,4,False,8,September,6,2,March
+"Let's count months. Starting in September, seven months later it is",1,first_half,3,target,4,False,8,September,7,3,April
+"Let's count months. Starting in September, eight months later it is",1,first_half,4,target,4,False,8,September,8,4,May
+"Let's count months. Starting in September, nine months later it is",1,first_half,5,target,4,False,8,September,9,5,June
+"Let's count months. Starting in September, ten months later it is",0,first_half,6,target,4,False,8,September,10,6,July
+"Let's count months. Starting in September, eleven months later it is",0,first_half,7,target,4,False,8,September,11,7,August
+"Let's count months. Starting in September, twelve months later it is",0,first_half,8,target,4,False,8,September,12,8,September
+"Let's count months. Starting in October, one month later it is",0,first_half,10,target,4,False,9,October,1,10,November
+"Let's count months. Starting in October, two months later it is",0,first_half,11,target,4,False,9,October,2,11,December
+"Let's count months. Starting in October, three months later it is",1,first_half,0,target,4,False,9,October,3,0,January
+"Let's count months. Starting in October, four months later it is",1,first_half,1,target,4,False,9,October,4,1,February
+"Let's count months. Starting in October, five months later it is",1,first_half,2,target,4,False,9,October,5,2,March
+"Let's count months. Starting in October, six months later it is",1,first_half,3,target,4,False,9,October,6,3,April
+"Let's count months. Starting in October, seven months later it is",1,first_half,4,target,4,False,9,October,7,4,May
+"Let's count months. Starting in October, eight months later it is",1,first_half,5,target,4,False,9,October,8,5,June
+"Let's count months. Starting in October, nine months later it is",0,first_half,6,target,4,False,9,October,9,6,July
+"Let's count months. Starting in October, ten months later it is",0,first_half,7,target,4,False,9,October,10,7,August
+"Let's count months. Starting in October, eleven months later it is",0,first_half,8,target,4,False,9,October,11,8,September
+"Let's count months. Starting in October, twelve months later it is",0,first_half,9,target,4,False,9,October,12,9,October
+"Let's count months. Starting in November, one month later it is",0,first_half,11,target,4,False,10,November,1,11,December
+"Let's count months. Starting in November, two months later it is",1,first_half,0,target,4,False,10,November,2,0,January
+"Let's count months. Starting in November, three months later it is",1,first_half,1,target,4,False,10,November,3,1,February
+"Let's count months. Starting in November, four months later it is",1,first_half,2,target,4,False,10,November,4,2,March
+"Let's count months. Starting in November, five months later it is",1,first_half,3,target,4,False,10,November,5,3,April
+"Let's count months. Starting in November, six months later it is",1,first_half,4,target,4,False,10,November,6,4,May
+"Let's count months. Starting in November, seven months later it is",1,first_half,5,target,4,False,10,November,7,5,June
+"Let's count months. Starting in November, eight months later it is",0,first_half,6,target,4,False,10,November,8,6,July
+"Let's count months. Starting in November, nine months later it is",0,first_half,7,target,4,False,10,November,9,7,August
+"Let's count months. Starting in November, ten months later it is",0,first_half,8,target,4,False,10,November,10,8,September
+"Let's count months. Starting in November, eleven months later it is",0,first_half,9,target,4,False,10,November,11,9,October
+"Let's count months. Starting in November, twelve months later it is",0,first_half,10,target,4,False,10,November,12,10,November
+"Let's count months. Starting in December, one month later it is",1,first_half,0,target,4,False,11,December,1,0,January
+"Let's count months. Starting in December, two months later it is",1,first_half,1,target,4,False,11,December,2,1,February
+"Let's count months. Starting in December, three months later it is",1,first_half,2,target,4,False,11,December,3,2,March
+"Let's count months. Starting in December, four months later it is",1,first_half,3,target,4,False,11,December,4,3,April
+"Let's count months. Starting in December, five months later it is",1,first_half,4,target,4,False,11,December,5,4,May
+"Let's count months. Starting in December, six months later it is",1,first_half,5,target,4,False,11,December,6,5,June
+"Let's count months. Starting in December, seven months later it is",0,first_half,6,target,4,False,11,December,7,6,July
+"Let's count months. Starting in December, eight months later it is",0,first_half,7,target,4,False,11,December,8,7,August
+"Let's count months. Starting in December, nine months later it is",0,first_half,8,target,4,False,11,December,9,8,September
+"Let's count months. Starting in December, ten months later it is",0,first_half,9,target,4,False,11,December,10,9,October
+"Let's count months. Starting in December, eleven months later it is",0,first_half,10,target,4,False,11,December,11,10,November
+"Let's count months. Starting in December, twelve months later it is",0,first_half,11,target,4,False,11,December,12,11,December
+A quick question about the calendar. One month after January comes,1,first_half,1,target,5,False,0,January,1,1,February
+A quick question about the calendar. Two months after January comes,1,first_half,2,target,5,False,0,January,2,2,March
+A quick question about the calendar. Three months after January comes,1,first_half,3,target,5,False,0,January,3,3,April
+A quick question about the calendar. Four months after January comes,1,first_half,4,target,5,False,0,January,4,4,May
+A quick question about the calendar. Five months after January comes,1,first_half,5,target,5,False,0,January,5,5,June
+A quick question about the calendar. Six months after January comes,0,first_half,6,target,5,False,0,January,6,6,July
+A quick question about the calendar. Seven months after January comes,0,first_half,7,target,5,False,0,January,7,7,August
+A quick question about the calendar. Eight months after January comes,0,first_half,8,target,5,False,0,January,8,8,September
+A quick question about the calendar. Nine months after January comes,0,first_half,9,target,5,False,0,January,9,9,October
+A quick question about the calendar. Ten months after January comes,0,first_half,10,target,5,False,0,January,10,10,November
+A quick question about the calendar. Eleven months after January comes,0,first_half,11,target,5,False,0,January,11,11,December
+A quick question about the calendar. Twelve months after January comes,1,first_half,0,target,5,False,0,January,12,0,January
+A quick question about the calendar. One month after February comes,1,first_half,2,target,5,False,1,February,1,2,March
+A quick question about the calendar. Two months after February comes,1,first_half,3,target,5,False,1,February,2,3,April
+A quick question about the calendar. Three months after February comes,1,first_half,4,target,5,False,1,February,3,4,May
+A quick question about the calendar. Four months after February comes,1,first_half,5,target,5,False,1,February,4,5,June
+A quick question about the calendar. Five months after February comes,0,first_half,6,target,5,False,1,February,5,6,July
+A quick question about the calendar. Six months after February comes,0,first_half,7,target,5,False,1,February,6,7,August
+A quick question about the calendar. Seven months after February comes,0,first_half,8,target,5,False,1,February,7,8,September
+A quick question about the calendar. Eight months after February comes,0,first_half,9,target,5,False,1,February,8,9,October
+A quick question about the calendar. Nine months after February comes,0,first_half,10,target,5,False,1,February,9,10,November
+A quick question about the calendar. Ten months after February comes,0,first_half,11,target,5,False,1,February,10,11,December
+A quick question about the calendar. Eleven months after February comes,1,first_half,0,target,5,False,1,February,11,0,January
+A quick question about the calendar. Twelve months after February comes,1,first_half,1,target,5,False,1,February,12,1,February
+A quick question about the calendar. One month after March comes,1,first_half,3,target,5,False,2,March,1,3,April
+A quick question about the calendar. Two months after March comes,1,first_half,4,target,5,False,2,March,2,4,May
+A quick question about the calendar. Three months after March comes,1,first_half,5,target,5,False,2,March,3,5,June
+A quick question about the calendar. Four months after March comes,0,first_half,6,target,5,False,2,March,4,6,July
+A quick question about the calendar. Five months after March comes,0,first_half,7,target,5,False,2,March,5,7,August
+A quick question about the calendar. Six months after March comes,0,first_half,8,target,5,False,2,March,6,8,September
+A quick question about the calendar. Seven months after March comes,0,first_half,9,target,5,False,2,March,7,9,October
+A quick question about the calendar. Eight months after March comes,0,first_half,10,target,5,False,2,March,8,10,November
+A quick question about the calendar. Nine months after March comes,0,first_half,11,target,5,False,2,March,9,11,December
+A quick question about the calendar. Ten months after March comes,1,first_half,0,target,5,False,2,March,10,0,January
+A quick question about the calendar. Eleven months after March comes,1,first_half,1,target,5,False,2,March,11,1,February
+A quick question about the calendar. Twelve months after March comes,1,first_half,2,target,5,False,2,March,12,2,March
+A quick question about the calendar. One month after April comes,1,first_half,4,target,5,False,3,April,1,4,May
+A quick question about the calendar. Two months after April comes,1,first_half,5,target,5,False,3,April,2,5,June
+A quick question about the calendar. Three months after April comes,0,first_half,6,target,5,False,3,April,3,6,July
+A quick question about the calendar. Four months after April comes,0,first_half,7,target,5,False,3,April,4,7,August
+A quick question about the calendar. Five months after April comes,0,first_half,8,target,5,False,3,April,5,8,September
+A quick question about the calendar. Six months after April comes,0,first_half,9,target,5,False,3,April,6,9,October
+A quick question about the calendar. Seven months after April comes,0,first_half,10,target,5,False,3,April,7,10,November
+A quick question about the calendar. Eight months after April comes,0,first_half,11,target,5,False,3,April,8,11,December
+A quick question about the calendar. Nine months after April comes,1,first_half,0,target,5,False,3,April,9,0,January
+A quick question about the calendar. Ten months after April comes,1,first_half,1,target,5,False,3,April,10,1,February
+A quick question about the calendar. Eleven months after April comes,1,first_half,2,target,5,False,3,April,11,2,March
+A quick question about the calendar. Twelve months after April comes,1,first_half,3,target,5,False,3,April,12,3,April
+A quick question about the calendar. One month after May comes,1,first_half,5,target,5,False,4,May,1,5,June
+A quick question about the calendar. Two months after May comes,0,first_half,6,target,5,False,4,May,2,6,July
+A quick question about the calendar. Three months after May comes,0,first_half,7,target,5,False,4,May,3,7,August
+A quick question about the calendar. Four months after May comes,0,first_half,8,target,5,False,4,May,4,8,September
+A quick question about the calendar. Five months after May comes,0,first_half,9,target,5,False,4,May,5,9,October
+A quick question about the calendar. Six months after May comes,0,first_half,10,target,5,False,4,May,6,10,November
+A quick question about the calendar. Seven months after May comes,0,first_half,11,target,5,False,4,May,7,11,December
+A quick question about the calendar. Eight months after May comes,1,first_half,0,target,5,False,4,May,8,0,January
+A quick question about the calendar. Nine months after May comes,1,first_half,1,target,5,False,4,May,9,1,February
+A quick question about the calendar. Ten months after May comes,1,first_half,2,target,5,False,4,May,10,2,March
+A quick question about the calendar. Eleven months after May comes,1,first_half,3,target,5,False,4,May,11,3,April
+A quick question about the calendar. Twelve months after May comes,1,first_half,4,target,5,False,4,May,12,4,May
+A quick question about the calendar. One month after June comes,0,first_half,6,target,5,False,5,June,1,6,July
+A quick question about the calendar. Two months after June comes,0,first_half,7,target,5,False,5,June,2,7,August
+A quick question about the calendar. Three months after June comes,0,first_half,8,target,5,False,5,June,3,8,September
+A quick question about the calendar. Four months after June comes,0,first_half,9,target,5,False,5,June,4,9,October
+A quick question about the calendar. Five months after June comes,0,first_half,10,target,5,False,5,June,5,10,November
+A quick question about the calendar. Six months after June comes,0,first_half,11,target,5,False,5,June,6,11,December
+A quick question about the calendar. Seven months after June comes,1,first_half,0,target,5,False,5,June,7,0,January
+A quick question about the calendar. Eight months after June comes,1,first_half,1,target,5,False,5,June,8,1,February
+A quick question about the calendar. Nine months after June comes,1,first_half,2,target,5,False,5,June,9,2,March
+A quick question about the calendar. Ten months after June comes,1,first_half,3,target,5,False,5,June,10,3,April
+A quick question about the calendar. Eleven months after June comes,1,first_half,4,target,5,False,5,June,11,4,May
+A quick question about the calendar. Twelve months after June comes,1,first_half,5,target,5,False,5,June,12,5,June
+A quick question about the calendar. One month after July comes,0,first_half,7,target,5,False,6,July,1,7,August
+A quick question about the calendar. Two months after July comes,0,first_half,8,target,5,False,6,July,2,8,September
+A quick question about the calendar. Three months after July comes,0,first_half,9,target,5,False,6,July,3,9,October
+A quick question about the calendar. Four months after July comes,0,first_half,10,target,5,False,6,July,4,10,November
+A quick question about the calendar. Five months after July comes,0,first_half,11,target,5,False,6,July,5,11,December
+A quick question about the calendar. Six months after July comes,1,first_half,0,target,5,False,6,July,6,0,January
+A quick question about the calendar. Seven months after July comes,1,first_half,1,target,5,False,6,July,7,1,February
+A quick question about the calendar. Eight months after July comes,1,first_half,2,target,5,False,6,July,8,2,March
+A quick question about the calendar. Nine months after July comes,1,first_half,3,target,5,False,6,July,9,3,April
+A quick question about the calendar. Ten months after July comes,1,first_half,4,target,5,False,6,July,10,4,May
+A quick question about the calendar. Eleven months after July comes,1,first_half,5,target,5,False,6,July,11,5,June
+A quick question about the calendar. Twelve months after July comes,0,first_half,6,target,5,False,6,July,12,6,July
+A quick question about the calendar. One month after August comes,0,first_half,8,target,5,False,7,August,1,8,September
+A quick question about the calendar. Two months after August comes,0,first_half,9,target,5,False,7,August,2,9,October
+A quick question about the calendar. Three months after August comes,0,first_half,10,target,5,False,7,August,3,10,November
+A quick question about the calendar. Four months after August comes,0,first_half,11,target,5,False,7,August,4,11,December
+A quick question about the calendar. Five months after August comes,1,first_half,0,target,5,False,7,August,5,0,January
+A quick question about the calendar. Six months after August comes,1,first_half,1,target,5,False,7,August,6,1,February
+A quick question about the calendar. Seven months after August comes,1,first_half,2,target,5,False,7,August,7,2,March
+A quick question about the calendar. Eight months after August comes,1,first_half,3,target,5,False,7,August,8,3,April
+A quick question about the calendar. Nine months after August comes,1,first_half,4,target,5,False,7,August,9,4,May
+A quick question about the calendar. Ten months after August comes,1,first_half,5,target,5,False,7,August,10,5,June
+A quick question about the calendar. Eleven months after August comes,0,first_half,6,target,5,False,7,August,11,6,July
+A quick question about the calendar. Twelve months after August comes,0,first_half,7,target,5,False,7,August,12,7,August
+A quick question about the calendar. One month after September comes,0,first_half,9,target,5,False,8,September,1,9,October
+A quick question about the calendar. Two months after September comes,0,first_half,10,target,5,False,8,September,2,10,November
+A quick question about the calendar. Three months after September comes,0,first_half,11,target,5,False,8,September,3,11,December
+A quick question about the calendar. Four months after September comes,1,first_half,0,target,5,False,8,September,4,0,January
+A quick question about the calendar. Five months after September comes,1,first_half,1,target,5,False,8,September,5,1,February
+A quick question about the calendar. Six months after September comes,1,first_half,2,target,5,False,8,September,6,2,March
+A quick question about the calendar. Seven months after September comes,1,first_half,3,target,5,False,8,September,7,3,April
+A quick question about the calendar. Eight months after September comes,1,first_half,4,target,5,False,8,September,8,4,May
+A quick question about the calendar. Nine months after September comes,1,first_half,5,target,5,False,8,September,9,5,June
+A quick question about the calendar. Ten months after September comes,0,first_half,6,target,5,False,8,September,10,6,July
+A quick question about the calendar. Eleven months after September comes,0,first_half,7,target,5,False,8,September,11,7,August
+A quick question about the calendar. Twelve months after September comes,0,first_half,8,target,5,False,8,September,12,8,September
+A quick question about the calendar. One month after October comes,0,first_half,10,target,5,False,9,October,1,10,November
+A quick question about the calendar. Two months after October comes,0,first_half,11,target,5,False,9,October,2,11,December
+A quick question about the calendar. Three months after October comes,1,first_half,0,target,5,False,9,October,3,0,January
+A quick question about the calendar. Four months after October comes,1,first_half,1,target,5,False,9,October,4,1,February
+A quick question about the calendar. Five months after October comes,1,first_half,2,target,5,False,9,October,5,2,March
+A quick question about the calendar. Six months after October comes,1,first_half,3,target,5,False,9,October,6,3,April
+A quick question about the calendar. Seven months after October comes,1,first_half,4,target,5,False,9,October,7,4,May
+A quick question about the calendar. Eight months after October comes,1,first_half,5,target,5,False,9,October,8,5,June
+A quick question about the calendar. Nine months after October comes,0,first_half,6,target,5,False,9,October,9,6,July
+A quick question about the calendar. Ten months after October comes,0,first_half,7,target,5,False,9,October,10,7,August
+A quick question about the calendar. Eleven months after October comes,0,first_half,8,target,5,False,9,October,11,8,September
+A quick question about the calendar. Twelve months after October comes,0,first_half,9,target,5,False,9,October,12,9,October
+A quick question about the calendar. One month after November comes,0,first_half,11,target,5,False,10,November,1,11,December
+A quick question about the calendar. Two months after November comes,1,first_half,0,target,5,False,10,November,2,0,January
+A quick question about the calendar. Three months after November comes,1,first_half,1,target,5,False,10,November,3,1,February
+A quick question about the calendar. Four months after November comes,1,first_half,2,target,5,False,10,November,4,2,March
+A quick question about the calendar. Five months after November comes,1,first_half,3,target,5,False,10,November,5,3,April
+A quick question about the calendar. Six months after November comes,1,first_half,4,target,5,False,10,November,6,4,May
+A quick question about the calendar. Seven months after November comes,1,first_half,5,target,5,False,10,November,7,5,June
+A quick question about the calendar. Eight months after November comes,0,first_half,6,target,5,False,10,November,8,6,July
+A quick question about the calendar. Nine months after November comes,0,first_half,7,target,5,False,10,November,9,7,August
+A quick question about the calendar. Ten months after November comes,0,first_half,8,target,5,False,10,November,10,8,September
+A quick question about the calendar. Eleven months after November comes,0,first_half,9,target,5,False,10,November,11,9,October
+A quick question about the calendar. Twelve months after November comes,0,first_half,10,target,5,False,10,November,12,10,November
+A quick question about the calendar. One month after December comes,1,first_half,0,target,5,False,11,December,1,0,January
+A quick question about the calendar. Two months after December comes,1,first_half,1,target,5,False,11,December,2,1,February
+A quick question about the calendar. Three months after December comes,1,first_half,2,target,5,False,11,December,3,2,March
+A quick question about the calendar. Four months after December comes,1,first_half,3,target,5,False,11,December,4,3,April
+A quick question about the calendar. Five months after December comes,1,first_half,4,target,5,False,11,December,5,4,May
+A quick question about the calendar. Six months after December comes,1,first_half,5,target,5,False,11,December,6,5,June
+A quick question about the calendar. Seven months after December comes,0,first_half,6,target,5,False,11,December,7,6,July
+A quick question about the calendar. Eight months after December comes,0,first_half,7,target,5,False,11,December,8,7,August
+A quick question about the calendar. Nine months after December comes,0,first_half,8,target,5,False,11,December,9,8,September
+A quick question about the calendar. Ten months after December comes,0,first_half,9,target,5,False,11,December,10,9,October
+A quick question about the calendar. Eleven months after December comes,0,first_half,10,target,5,False,11,December,11,10,November
+A quick question about the calendar. Twelve months after December comes,0,first_half,11,target,5,False,11,December,12,11,December
+Think about the months of the year. One month from January is,1,first_half,1,target,6,False,0,January,1,1,February
+Think about the months of the year. Two months from January is,1,first_half,2,target,6,False,0,January,2,2,March
+Think about the months of the year. Three months from January is,1,first_half,3,target,6,False,0,January,3,3,April
+Think about the months of the year. Four months from January is,1,first_half,4,target,6,False,0,January,4,4,May
+Think about the months of the year. Five months from January is,1,first_half,5,target,6,False,0,January,5,5,June
+Think about the months of the year. Six months from January is,0,first_half,6,target,6,False,0,January,6,6,July
+Think about the months of the year. Seven months from January is,0,first_half,7,target,6,False,0,January,7,7,August
+Think about the months of the year. Eight months from January is,0,first_half,8,target,6,False,0,January,8,8,September
+Think about the months of the year. Nine months from January is,0,first_half,9,target,6,False,0,January,9,9,October
+Think about the months of the year. Ten months from January is,0,first_half,10,target,6,False,0,January,10,10,November
+Think about the months of the year. Eleven months from January is,0,first_half,11,target,6,False,0,January,11,11,December
+Think about the months of the year. Twelve months from January is,1,first_half,0,target,6,False,0,January,12,0,January
+Think about the months of the year. One month from February is,1,first_half,2,target,6,False,1,February,1,2,March
+Think about the months of the year. Two months from February is,1,first_half,3,target,6,False,1,February,2,3,April
+Think about the months of the year. Three months from February is,1,first_half,4,target,6,False,1,February,3,4,May
+Think about the months of the year. Four months from February is,1,first_half,5,target,6,False,1,February,4,5,June
+Think about the months of the year. Five months from February is,0,first_half,6,target,6,False,1,February,5,6,July
+Think about the months of the year. Six months from February is,0,first_half,7,target,6,False,1,February,6,7,August
+Think about the months of the year. Seven months from February is,0,first_half,8,target,6,False,1,February,7,8,September
+Think about the months of the year. Eight months from February is,0,first_half,9,target,6,False,1,February,8,9,October
+Think about the months of the year. Nine months from February is,0,first_half,10,target,6,False,1,February,9,10,November
+Think about the months of the year. Ten months from February is,0,first_half,11,target,6,False,1,February,10,11,December
+Think about the months of the year. Eleven months from February is,1,first_half,0,target,6,False,1,February,11,0,January
+Think about the months of the year. Twelve months from February is,1,first_half,1,target,6,False,1,February,12,1,February
+Think about the months of the year. One month from March is,1,first_half,3,target,6,False,2,March,1,3,April
+Think about the months of the year. Two months from March is,1,first_half,4,target,6,False,2,March,2,4,May
+Think about the months of the year. Three months from March is,1,first_half,5,target,6,False,2,March,3,5,June
+Think about the months of the year. Four months from March is,0,first_half,6,target,6,False,2,March,4,6,July
+Think about the months of the year. Five months from March is,0,first_half,7,target,6,False,2,March,5,7,August
+Think about the months of the year. Six months from March is,0,first_half,8,target,6,False,2,March,6,8,September
+Think about the months of the year. Seven months from March is,0,first_half,9,target,6,False,2,March,7,9,October
+Think about the months of the year. Eight months from March is,0,first_half,10,target,6,False,2,March,8,10,November
+Think about the months of the year. Nine months from March is,0,first_half,11,target,6,False,2,March,9,11,December
+Think about the months of the year. Ten months from March is,1,first_half,0,target,6,False,2,March,10,0,January
+Think about the months of the year. Eleven months from March is,1,first_half,1,target,6,False,2,March,11,1,February
+Think about the months of the year. Twelve months from March is,1,first_half,2,target,6,False,2,March,12,2,March
+Think about the months of the year. One month from April is,1,first_half,4,target,6,False,3,April,1,4,May
+Think about the months of the year. Two months from April is,1,first_half,5,target,6,False,3,April,2,5,June
+Think about the months of the year. Three months from April is,0,first_half,6,target,6,False,3,April,3,6,July
+Think about the months of the year. Four months from April is,0,first_half,7,target,6,False,3,April,4,7,August
+Think about the months of the year. Five months from April is,0,first_half,8,target,6,False,3,April,5,8,September
+Think about the months of the year. Six months from April is,0,first_half,9,target,6,False,3,April,6,9,October
+Think about the months of the year. Seven months from April is,0,first_half,10,target,6,False,3,April,7,10,November
+Think about the months of the year. Eight months from April is,0,first_half,11,target,6,False,3,April,8,11,December
+Think about the months of the year. Nine months from April is,1,first_half,0,target,6,False,3,April,9,0,January
+Think about the months of the year. Ten months from April is,1,first_half,1,target,6,False,3,April,10,1,February
+Think about the months of the year. Eleven months from April is,1,first_half,2,target,6,False,3,April,11,2,March
+Think about the months of the year. Twelve months from April is,1,first_half,3,target,6,False,3,April,12,3,April
+Think about the months of the year. One month from May is,1,first_half,5,target,6,False,4,May,1,5,June
+Think about the months of the year. Two months from May is,0,first_half,6,target,6,False,4,May,2,6,July
+Think about the months of the year. Three months from May is,0,first_half,7,target,6,False,4,May,3,7,August
+Think about the months of the year. Four months from May is,0,first_half,8,target,6,False,4,May,4,8,September
+Think about the months of the year. Five months from May is,0,first_half,9,target,6,False,4,May,5,9,October
+Think about the months of the year. Six months from May is,0,first_half,10,target,6,False,4,May,6,10,November
+Think about the months of the year. Seven months from May is,0,first_half,11,target,6,False,4,May,7,11,December
+Think about the months of the year. Eight months from May is,1,first_half,0,target,6,False,4,May,8,0,January
+Think about the months of the year. Nine months from May is,1,first_half,1,target,6,False,4,May,9,1,February
+Think about the months of the year. Ten months from May is,1,first_half,2,target,6,False,4,May,10,2,March
+Think about the months of the year. Eleven months from May is,1,first_half,3,target,6,False,4,May,11,3,April
+Think about the months of the year. Twelve months from May is,1,first_half,4,target,6,False,4,May,12,4,May
+Think about the months of the year. One month from June is,0,first_half,6,target,6,False,5,June,1,6,July
+Think about the months of the year. Two months from June is,0,first_half,7,target,6,False,5,June,2,7,August
+Think about the months of the year. Three months from June is,0,first_half,8,target,6,False,5,June,3,8,September
+Think about the months of the year. Four months from June is,0,first_half,9,target,6,False,5,June,4,9,October
+Think about the months of the year. Five months from June is,0,first_half,10,target,6,False,5,June,5,10,November
+Think about the months of the year. Six months from June is,0,first_half,11,target,6,False,5,June,6,11,December
+Think about the months of the year. Seven months from June is,1,first_half,0,target,6,False,5,June,7,0,January
+Think about the months of the year. Eight months from June is,1,first_half,1,target,6,False,5,June,8,1,February
+Think about the months of the year. Nine months from June is,1,first_half,2,target,6,False,5,June,9,2,March
+Think about the months of the year. Ten months from June is,1,first_half,3,target,6,False,5,June,10,3,April
+Think about the months of the year. Eleven months from June is,1,first_half,4,target,6,False,5,June,11,4,May
+Think about the months of the year. Twelve months from June is,1,first_half,5,target,6,False,5,June,12,5,June
+Think about the months of the year. One month from July is,0,first_half,7,target,6,False,6,July,1,7,August
+Think about the months of the year. Two months from July is,0,first_half,8,target,6,False,6,July,2,8,September
+Think about the months of the year. Three months from July is,0,first_half,9,target,6,False,6,July,3,9,October
+Think about the months of the year. Four months from July is,0,first_half,10,target,6,False,6,July,4,10,November
+Think about the months of the year. Five months from July is,0,first_half,11,target,6,False,6,July,5,11,December
+Think about the months of the year. Six months from July is,1,first_half,0,target,6,False,6,July,6,0,January
+Think about the months of the year. Seven months from July is,1,first_half,1,target,6,False,6,July,7,1,February
+Think about the months of the year. Eight months from July is,1,first_half,2,target,6,False,6,July,8,2,March
+Think about the months of the year. Nine months from July is,1,first_half,3,target,6,False,6,July,9,3,April
+Think about the months of the year. Ten months from July is,1,first_half,4,target,6,False,6,July,10,4,May
+Think about the months of the year. Eleven months from July is,1,first_half,5,target,6,False,6,July,11,5,June
+Think about the months of the year. Twelve months from July is,0,first_half,6,target,6,False,6,July,12,6,July
+Think about the months of the year. One month from August is,0,first_half,8,target,6,False,7,August,1,8,September
+Think about the months of the year. Two months from August is,0,first_half,9,target,6,False,7,August,2,9,October
+Think about the months of the year. Three months from August is,0,first_half,10,target,6,False,7,August,3,10,November
+Think about the months of the year. Four months from August is,0,first_half,11,target,6,False,7,August,4,11,December
+Think about the months of the year. Five months from August is,1,first_half,0,target,6,False,7,August,5,0,January
+Think about the months of the year. Six months from August is,1,first_half,1,target,6,False,7,August,6,1,February
+Think about the months of the year. Seven months from August is,1,first_half,2,target,6,False,7,August,7,2,March
+Think about the months of the year. Eight months from August is,1,first_half,3,target,6,False,7,August,8,3,April
+Think about the months of the year. Nine months from August is,1,first_half,4,target,6,False,7,August,9,4,May
+Think about the months of the year. Ten months from August is,1,first_half,5,target,6,False,7,August,10,5,June
+Think about the months of the year. Eleven months from August is,0,first_half,6,target,6,False,7,August,11,6,July
+Think about the months of the year. Twelve months from August is,0,first_half,7,target,6,False,7,August,12,7,August
+Think about the months of the year. One month from September is,0,first_half,9,target,6,False,8,September,1,9,October
+Think about the months of the year. Two months from September is,0,first_half,10,target,6,False,8,September,2,10,November
+Think about the months of the year. Three months from September is,0,first_half,11,target,6,False,8,September,3,11,December
+Think about the months of the year. Four months from September is,1,first_half,0,target,6,False,8,September,4,0,January
+Think about the months of the year. Five months from September is,1,first_half,1,target,6,False,8,September,5,1,February
+Think about the months of the year. Six months from September is,1,first_half,2,target,6,False,8,September,6,2,March
+Think about the months of the year. Seven months from September is,1,first_half,3,target,6,False,8,September,7,3,April
+Think about the months of the year. Eight months from September is,1,first_half,4,target,6,False,8,September,8,4,May
+Think about the months of the year. Nine months from September is,1,first_half,5,target,6,False,8,September,9,5,June
+Think about the months of the year. Ten months from September is,0,first_half,6,target,6,False,8,September,10,6,July
+Think about the months of the year. Eleven months from September is,0,first_half,7,target,6,False,8,September,11,7,August
+Think about the months of the year. Twelve months from September is,0,first_half,8,target,6,False,8,September,12,8,September
+Think about the months of the year. One month from October is,0,first_half,10,target,6,False,9,October,1,10,November
+Think about the months of the year. Two months from October is,0,first_half,11,target,6,False,9,October,2,11,December
+Think about the months of the year. Three months from October is,1,first_half,0,target,6,False,9,October,3,0,January
+Think about the months of the year. Four months from October is,1,first_half,1,target,6,False,9,October,4,1,February
+Think about the months of the year. Five months from October is,1,first_half,2,target,6,False,9,October,5,2,March
+Think about the months of the year. Six months from October is,1,first_half,3,target,6,False,9,October,6,3,April
+Think about the months of the year. Seven months from October is,1,first_half,4,target,6,False,9,October,7,4,May
+Think about the months of the year. Eight months from October is,1,first_half,5,target,6,False,9,October,8,5,June
+Think about the months of the year. Nine months from October is,0,first_half,6,target,6,False,9,October,9,6,July
+Think about the months of the year. Ten months from October is,0,first_half,7,target,6,False,9,October,10,7,August
+Think about the months of the year. Eleven months from October is,0,first_half,8,target,6,False,9,October,11,8,September
+Think about the months of the year. Twelve months from October is,0,first_half,9,target,6,False,9,October,12,9,October
+Think about the months of the year. One month from November is,0,first_half,11,target,6,False,10,November,1,11,December
+Think about the months of the year. Two months from November is,1,first_half,0,target,6,False,10,November,2,0,January
+Think about the months of the year. Three months from November is,1,first_half,1,target,6,False,10,November,3,1,February
+Think about the months of the year. Four months from November is,1,first_half,2,target,6,False,10,November,4,2,March
+Think about the months of the year. Five months from November is,1,first_half,3,target,6,False,10,November,5,3,April
+Think about the months of the year. Six months from November is,1,first_half,4,target,6,False,10,November,6,4,May
+Think about the months of the year. Seven months from November is,1,first_half,5,target,6,False,10,November,7,5,June
+Think about the months of the year. Eight months from November is,0,first_half,6,target,6,False,10,November,8,6,July
+Think about the months of the year. Nine months from November is,0,first_half,7,target,6,False,10,November,9,7,August
+Think about the months of the year. Ten months from November is,0,first_half,8,target,6,False,10,November,10,8,September
+Think about the months of the year. Eleven months from November is,0,first_half,9,target,6,False,10,November,11,9,October
+Think about the months of the year. Twelve months from November is,0,first_half,10,target,6,False,10,November,12,10,November
+Think about the months of the year. One month from December is,1,first_half,0,target,6,False,11,December,1,0,January
+Think about the months of the year. Two months from December is,1,first_half,1,target,6,False,11,December,2,1,February
+Think about the months of the year. Three months from December is,1,first_half,2,target,6,False,11,December,3,2,March
+Think about the months of the year. Four months from December is,1,first_half,3,target,6,False,11,December,4,3,April
+Think about the months of the year. Five months from December is,1,first_half,4,target,6,False,11,December,5,4,May
+Think about the months of the year. Six months from December is,1,first_half,5,target,6,False,11,December,6,5,June
+Think about the months of the year. Seven months from December is,0,first_half,6,target,6,False,11,December,7,6,July
+Think about the months of the year. Eight months from December is,0,first_half,7,target,6,False,11,December,8,7,August
+Think about the months of the year. Nine months from December is,0,first_half,8,target,6,False,11,December,9,8,September
+Think about the months of the year. Ten months from December is,0,first_half,9,target,6,False,11,December,10,9,October
+Think about the months of the year. Eleven months from December is,0,first_half,10,target,6,False,11,December,11,10,November
+Think about the months of the year. Twelve months from December is,0,first_half,11,target,6,False,11,December,12,11,December
+"Month puzzle: if it is January now, then in one month it will be",1,first_half,1,target,7,False,0,January,1,1,February
+"Month puzzle: if it is January now, then in two months it will be",1,first_half,2,target,7,False,0,January,2,2,March
+"Month puzzle: if it is January now, then in three months it will be",1,first_half,3,target,7,False,0,January,3,3,April
+"Month puzzle: if it is January now, then in four months it will be",1,first_half,4,target,7,False,0,January,4,4,May
+"Month puzzle: if it is January now, then in five months it will be",1,first_half,5,target,7,False,0,January,5,5,June
+"Month puzzle: if it is January now, then in six months it will be",0,first_half,6,target,7,False,0,January,6,6,July
+"Month puzzle: if it is January now, then in seven months it will be",0,first_half,7,target,7,False,0,January,7,7,August
+"Month puzzle: if it is January now, then in eight months it will be",0,first_half,8,target,7,False,0,January,8,8,September
+"Month puzzle: if it is January now, then in nine months it will be",0,first_half,9,target,7,False,0,January,9,9,October
+"Month puzzle: if it is January now, then in ten months it will be",0,first_half,10,target,7,False,0,January,10,10,November
+"Month puzzle: if it is January now, then in eleven months it will be",0,first_half,11,target,7,False,0,January,11,11,December
+"Month puzzle: if it is January now, then in twelve months it will be",1,first_half,0,target,7,False,0,January,12,0,January
+"Month puzzle: if it is February now, then in one month it will be",1,first_half,2,target,7,False,1,February,1,2,March
+"Month puzzle: if it is February now, then in two months it will be",1,first_half,3,target,7,False,1,February,2,3,April
+"Month puzzle: if it is February now, then in three months it will be",1,first_half,4,target,7,False,1,February,3,4,May
+"Month puzzle: if it is February now, then in four months it will be",1,first_half,5,target,7,False,1,February,4,5,June
+"Month puzzle: if it is February now, then in five months it will be",0,first_half,6,target,7,False,1,February,5,6,July
+"Month puzzle: if it is February now, then in six months it will be",0,first_half,7,target,7,False,1,February,6,7,August
+"Month puzzle: if it is February now, then in seven months it will be",0,first_half,8,target,7,False,1,February,7,8,September
+"Month puzzle: if it is February now, then in eight months it will be",0,first_half,9,target,7,False,1,February,8,9,October
+"Month puzzle: if it is February now, then in nine months it will be",0,first_half,10,target,7,False,1,February,9,10,November
+"Month puzzle: if it is February now, then in ten months it will be",0,first_half,11,target,7,False,1,February,10,11,December
+"Month puzzle: if it is February now, then in eleven months it will be",1,first_half,0,target,7,False,1,February,11,0,January
+"Month puzzle: if it is February now, then in twelve months it will be",1,first_half,1,target,7,False,1,February,12,1,February
+"Month puzzle: if it is March now, then in one month it will be",1,first_half,3,target,7,False,2,March,1,3,April
+"Month puzzle: if it is March now, then in two months it will be",1,first_half,4,target,7,False,2,March,2,4,May
+"Month puzzle: if it is March now, then in three months it will be",1,first_half,5,target,7,False,2,March,3,5,June
+"Month puzzle: if it is March now, then in four months it will be",0,first_half,6,target,7,False,2,March,4,6,July
+"Month puzzle: if it is March now, then in five months it will be",0,first_half,7,target,7,False,2,March,5,7,August
+"Month puzzle: if it is March now, then in six months it will be",0,first_half,8,target,7,False,2,March,6,8,September
+"Month puzzle: if it is March now, then in seven months it will be",0,first_half,9,target,7,False,2,March,7,9,October
+"Month puzzle: if it is March now, then in eight months it will be",0,first_half,10,target,7,False,2,March,8,10,November
+"Month puzzle: if it is March now, then in nine months it will be",0,first_half,11,target,7,False,2,March,9,11,December
+"Month puzzle: if it is March now, then in ten months it will be",1,first_half,0,target,7,False,2,March,10,0,January
+"Month puzzle: if it is March now, then in eleven months it will be",1,first_half,1,target,7,False,2,March,11,1,February
+"Month puzzle: if it is March now, then in twelve months it will be",1,first_half,2,target,7,False,2,March,12,2,March
+"Month puzzle: if it is April now, then in one month it will be",1,first_half,4,target,7,False,3,April,1,4,May
+"Month puzzle: if it is April now, then in two months it will be",1,first_half,5,target,7,False,3,April,2,5,June
+"Month puzzle: if it is April now, then in three months it will be",0,first_half,6,target,7,False,3,April,3,6,July
+"Month puzzle: if it is April now, then in four months it will be",0,first_half,7,target,7,False,3,April,4,7,August
+"Month puzzle: if it is April now, then in five months it will be",0,first_half,8,target,7,False,3,April,5,8,September
+"Month puzzle: if it is April now, then in six months it will be",0,first_half,9,target,7,False,3,April,6,9,October
+"Month puzzle: if it is April now, then in seven months it will be",0,first_half,10,target,7,False,3,April,7,10,November
+"Month puzzle: if it is April now, then in eight months it will be",0,first_half,11,target,7,False,3,April,8,11,December
+"Month puzzle: if it is April now, then in nine months it will be",1,first_half,0,target,7,False,3,April,9,0,January
+"Month puzzle: if it is April now, then in ten months it will be",1,first_half,1,target,7,False,3,April,10,1,February
+"Month puzzle: if it is April now, then in eleven months it will be",1,first_half,2,target,7,False,3,April,11,2,March
+"Month puzzle: if it is April now, then in twelve months it will be",1,first_half,3,target,7,False,3,April,12,3,April
+"Month puzzle: if it is May now, then in one month it will be",1,first_half,5,target,7,False,4,May,1,5,June
+"Month puzzle: if it is May now, then in two months it will be",0,first_half,6,target,7,False,4,May,2,6,July
+"Month puzzle: if it is May now, then in three months it will be",0,first_half,7,target,7,False,4,May,3,7,August
+"Month puzzle: if it is May now, then in four months it will be",0,first_half,8,target,7,False,4,May,4,8,September
+"Month puzzle: if it is May now, then in five months it will be",0,first_half,9,target,7,False,4,May,5,9,October
+"Month puzzle: if it is May now, then in six months it will be",0,first_half,10,target,7,False,4,May,6,10,November
+"Month puzzle: if it is May now, then in seven months it will be",0,first_half,11,target,7,False,4,May,7,11,December
+"Month puzzle: if it is May now, then in eight months it will be",1,first_half,0,target,7,False,4,May,8,0,January
+"Month puzzle: if it is May now, then in nine months it will be",1,first_half,1,target,7,False,4,May,9,1,February
+"Month puzzle: if it is May now, then in ten months it will be",1,first_half,2,target,7,False,4,May,10,2,March
+"Month puzzle: if it is May now, then in eleven months it will be",1,first_half,3,target,7,False,4,May,11,3,April
+"Month puzzle: if it is May now, then in twelve months it will be",1,first_half,4,target,7,False,4,May,12,4,May
+"Month puzzle: if it is June now, then in one month it will be",0,first_half,6,target,7,False,5,June,1,6,July
+"Month puzzle: if it is June now, then in two months it will be",0,first_half,7,target,7,False,5,June,2,7,August
+"Month puzzle: if it is June now, then in three months it will be",0,first_half,8,target,7,False,5,June,3,8,September
+"Month puzzle: if it is June now, then in four months it will be",0,first_half,9,target,7,False,5,June,4,9,October
+"Month puzzle: if it is June now, then in five months it will be",0,first_half,10,target,7,False,5,June,5,10,November
+"Month puzzle: if it is June now, then in six months it will be",0,first_half,11,target,7,False,5,June,6,11,December
+"Month puzzle: if it is June now, then in seven months it will be",1,first_half,0,target,7,False,5,June,7,0,January
+"Month puzzle: if it is June now, then in eight months it will be",1,first_half,1,target,7,False,5,June,8,1,February
+"Month puzzle: if it is June now, then in nine months it will be",1,first_half,2,target,7,False,5,June,9,2,March
+"Month puzzle: if it is June now, then in ten months it will be",1,first_half,3,target,7,False,5,June,10,3,April
+"Month puzzle: if it is June now, then in eleven months it will be",1,first_half,4,target,7,False,5,June,11,4,May
+"Month puzzle: if it is June now, then in twelve months it will be",1,first_half,5,target,7,False,5,June,12,5,June
+"Month puzzle: if it is July now, then in one month it will be",0,first_half,7,target,7,False,6,July,1,7,August
+"Month puzzle: if it is July now, then in two months it will be",0,first_half,8,target,7,False,6,July,2,8,September
+"Month puzzle: if it is July now, then in three months it will be",0,first_half,9,target,7,False,6,July,3,9,October
+"Month puzzle: if it is July now, then in four months it will be",0,first_half,10,target,7,False,6,July,4,10,November
+"Month puzzle: if it is July now, then in five months it will be",0,first_half,11,target,7,False,6,July,5,11,December
+"Month puzzle: if it is July now, then in six months it will be",1,first_half,0,target,7,False,6,July,6,0,January
+"Month puzzle: if it is July now, then in seven months it will be",1,first_half,1,target,7,False,6,July,7,1,February
+"Month puzzle: if it is July now, then in eight months it will be",1,first_half,2,target,7,False,6,July,8,2,March
+"Month puzzle: if it is July now, then in nine months it will be",1,first_half,3,target,7,False,6,July,9,3,April
+"Month puzzle: if it is July now, then in ten months it will be",1,first_half,4,target,7,False,6,July,10,4,May
+"Month puzzle: if it is July now, then in eleven months it will be",1,first_half,5,target,7,False,6,July,11,5,June
+"Month puzzle: if it is July now, then in twelve months it will be",0,first_half,6,target,7,False,6,July,12,6,July
+"Month puzzle: if it is August now, then in one month it will be",0,first_half,8,target,7,False,7,August,1,8,September
+"Month puzzle: if it is August now, then in two months it will be",0,first_half,9,target,7,False,7,August,2,9,October
+"Month puzzle: if it is August now, then in three months it will be",0,first_half,10,target,7,False,7,August,3,10,November
+"Month puzzle: if it is August now, then in four months it will be",0,first_half,11,target,7,False,7,August,4,11,December
+"Month puzzle: if it is August now, then in five months it will be",1,first_half,0,target,7,False,7,August,5,0,January
+"Month puzzle: if it is August now, then in six months it will be",1,first_half,1,target,7,False,7,August,6,1,February
+"Month puzzle: if it is August now, then in seven months it will be",1,first_half,2,target,7,False,7,August,7,2,March
+"Month puzzle: if it is August now, then in eight months it will be",1,first_half,3,target,7,False,7,August,8,3,April
+"Month puzzle: if it is August now, then in nine months it will be",1,first_half,4,target,7,False,7,August,9,4,May
+"Month puzzle: if it is August now, then in ten months it will be",1,first_half,5,target,7,False,7,August,10,5,June
+"Month puzzle: if it is August now, then in eleven months it will be",0,first_half,6,target,7,False,7,August,11,6,July
+"Month puzzle: if it is August now, then in twelve months it will be",0,first_half,7,target,7,False,7,August,12,7,August
+"Month puzzle: if it is September now, then in one month it will be",0,first_half,9,target,7,False,8,September,1,9,October
+"Month puzzle: if it is September now, then in two months it will be",0,first_half,10,target,7,False,8,September,2,10,November
+"Month puzzle: if it is September now, then in three months it will be",0,first_half,11,target,7,False,8,September,3,11,December
+"Month puzzle: if it is September now, then in four months it will be",1,first_half,0,target,7,False,8,September,4,0,January
+"Month puzzle: if it is September now, then in five months it will be",1,first_half,1,target,7,False,8,September,5,1,February
+"Month puzzle: if it is September now, then in six months it will be",1,first_half,2,target,7,False,8,September,6,2,March
+"Month puzzle: if it is September now, then in seven months it will be",1,first_half,3,target,7,False,8,September,7,3,April
+"Month puzzle: if it is September now, then in eight months it will be",1,first_half,4,target,7,False,8,September,8,4,May
+"Month puzzle: if it is September now, then in nine months it will be",1,first_half,5,target,7,False,8,September,9,5,June
+"Month puzzle: if it is September now, then in ten months it will be",0,first_half,6,target,7,False,8,September,10,6,July
+"Month puzzle: if it is September now, then in eleven months it will be",0,first_half,7,target,7,False,8,September,11,7,August
+"Month puzzle: if it is September now, then in twelve months it will be",0,first_half,8,target,7,False,8,September,12,8,September
+"Month puzzle: if it is October now, then in one month it will be",0,first_half,10,target,7,False,9,October,1,10,November
+"Month puzzle: if it is October now, then in two months it will be",0,first_half,11,target,7,False,9,October,2,11,December
+"Month puzzle: if it is October now, then in three months it will be",1,first_half,0,target,7,False,9,October,3,0,January
+"Month puzzle: if it is October now, then in four months it will be",1,first_half,1,target,7,False,9,October,4,1,February
+"Month puzzle: if it is October now, then in five months it will be",1,first_half,2,target,7,False,9,October,5,2,March
+"Month puzzle: if it is October now, then in six months it will be",1,first_half,3,target,7,False,9,October,6,3,April
+"Month puzzle: if it is October now, then in seven months it will be",1,first_half,4,target,7,False,9,October,7,4,May
+"Month puzzle: if it is October now, then in eight months it will be",1,first_half,5,target,7,False,9,October,8,5,June
+"Month puzzle: if it is October now, then in nine months it will be",0,first_half,6,target,7,False,9,October,9,6,July
+"Month puzzle: if it is October now, then in ten months it will be",0,first_half,7,target,7,False,9,October,10,7,August
+"Month puzzle: if it is October now, then in eleven months it will be",0,first_half,8,target,7,False,9,October,11,8,September
+"Month puzzle: if it is October now, then in twelve months it will be",0,first_half,9,target,7,False,9,October,12,9,October
+"Month puzzle: if it is November now, then in one month it will be",0,first_half,11,target,7,False,10,November,1,11,December
+"Month puzzle: if it is November now, then in two months it will be",1,first_half,0,target,7,False,10,November,2,0,January
+"Month puzzle: if it is November now, then in three months it will be",1,first_half,1,target,7,False,10,November,3,1,February
+"Month puzzle: if it is November now, then in four months it will be",1,first_half,2,target,7,False,10,November,4,2,March
+"Month puzzle: if it is November now, then in five months it will be",1,first_half,3,target,7,False,10,November,5,3,April
+"Month puzzle: if it is November now, then in six months it will be",1,first_half,4,target,7,False,10,November,6,4,May
+"Month puzzle: if it is November now, then in seven months it will be",1,first_half,5,target,7,False,10,November,7,5,June
+"Month puzzle: if it is November now, then in eight months it will be",0,first_half,6,target,7,False,10,November,8,6,July
+"Month puzzle: if it is November now, then in nine months it will be",0,first_half,7,target,7,False,10,November,9,7,August
+"Month puzzle: if it is November now, then in ten months it will be",0,first_half,8,target,7,False,10,November,10,8,September
+"Month puzzle: if it is November now, then in eleven months it will be",0,first_half,9,target,7,False,10,November,11,9,October
+"Month puzzle: if it is November now, then in twelve months it will be",0,first_half,10,target,7,False,10,November,12,10,November
+"Month puzzle: if it is December now, then in one month it will be",1,first_half,0,target,7,False,11,December,1,0,January
+"Month puzzle: if it is December now, then in two months it will be",1,first_half,1,target,7,False,11,December,2,1,February
+"Month puzzle: if it is December now, then in three months it will be",1,first_half,2,target,7,False,11,December,3,2,March
+"Month puzzle: if it is December now, then in four months it will be",1,first_half,3,target,7,False,11,December,4,3,April
+"Month puzzle: if it is December now, then in five months it will be",1,first_half,4,target,7,False,11,December,5,4,May
+"Month puzzle: if it is December now, then in six months it will be",1,first_half,5,target,7,False,11,December,6,5,June
+"Month puzzle: if it is December now, then in seven months it will be",0,first_half,6,target,7,False,11,December,7,6,July
+"Month puzzle: if it is December now, then in eight months it will be",0,first_half,7,target,7,False,11,December,8,7,August
+"Month puzzle: if it is December now, then in nine months it will be",0,first_half,8,target,7,False,11,December,9,8,September
+"Month puzzle: if it is December now, then in ten months it will be",0,first_half,9,target,7,False,11,December,10,9,October
+"Month puzzle: if it is December now, then in eleven months it will be",0,first_half,10,target,7,False,11,December,11,10,November
+"Month puzzle: if it is December now, then in twelve months it will be",0,first_half,11,target,7,False,11,December,12,11,December
